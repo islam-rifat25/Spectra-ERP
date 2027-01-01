@@ -1,0 +1,584 @@
+﻿/*
+ * SPECTRA EXPENSE COLOR KPI V1
+ *
+ * Bangladesh Taka:
+ * \09F3
+ */
+
+.spectra-expense-kpis {
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(
+            5,
+            minmax(0, 1fr)
+        ) !important;
+
+    gap: 14px !important;
+
+    margin-bottom: 19px !important;
+}
+
+
+.spectra-expense-kpi.MuiPaper-root {
+    --expense-accent: #ff7a18;
+    --expense-rgb: 255, 122, 24;
+
+    position: relative;
+
+    overflow: hidden;
+
+    min-width: 0;
+    min-height: 105px;
+
+    padding:
+        18px
+        17px
+        16px
+        78px !important;
+
+    border:
+        1px solid
+        rgba(
+            var(--expense-rgb),
+            0.38
+        ) !important;
+
+    border-radius:
+        16px !important;
+
+    background:
+        radial-gradient(
+            circle at 0% 50%,
+            rgba(
+                var(--expense-rgb),
+                0.13
+            ),
+            transparent 54%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(21,29,39,0.98),
+            rgba(12,18,26,0.98)
+        ) !important;
+
+    box-shadow:
+        inset
+        0
+        1px
+        0
+        rgba(255,255,255,0.045),
+
+        0
+        12px
+        28px
+        rgba(0,0,0,0.22),
+
+        0
+        0
+        19px
+        rgba(
+            var(--expense-rgb),
+            0.045
+        ) !important;
+
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease;
+}
+
+
+.spectra-expense-kpi.MuiPaper-root:hover {
+    transform:
+        translateY(-3px);
+
+    border-color:
+        rgba(
+            var(--expense-rgb),
+            0.70
+        ) !important;
+
+    box-shadow:
+        inset
+        0
+        1px
+        0
+        rgba(255,255,255,0.055),
+
+        0
+        16px
+        34px
+        rgba(0,0,0,0.28),
+
+        0
+        0
+        25px
+        rgba(
+            var(--expense-rgb),
+            0.10
+        ) !important;
+}
+
+
+/* ============================================
+   COLORFUL ICON BADGE
+============================================ */
+
+.spectra-expense-kpi::before {
+    position: absolute;
+
+    left: 17px;
+    top: 50%;
+
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+
+    transform:
+        translateY(-50%);
+
+    border:
+        1px solid
+        rgba(
+            var(--expense-rgb),
+            0.58
+        );
+
+    border-radius:
+        12px;
+
+    color:
+        var(--expense-accent);
+
+    background:
+        rgba(
+            var(--expense-rgb),
+            0.11
+        );
+
+    box-shadow:
+        inset
+        0
+        0
+        18px
+        rgba(
+            var(--expense-rgb),
+            0.06
+        ),
+
+        0
+        0
+        16px
+        rgba(
+            var(--expense-rgb),
+            0.10
+        );
+
+    font-size: 23px;
+    font-weight: 900;
+
+    line-height: 1;
+}
+
+
+/* subtle bottom glow */
+
+.spectra-expense-kpi::after {
+    content: "";
+
+    position: absolute;
+
+    left: 15px;
+    right: 15px;
+    bottom: 0;
+
+    height: 2px;
+
+    border-radius:
+        999px
+        999px
+        0
+        0;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--expense-accent),
+            transparent
+        );
+
+    box-shadow:
+        0
+        0
+        15px
+        rgba(
+            var(--expense-rgb),
+            0.42
+        );
+}
+
+
+/* ============================================
+   LABEL
+============================================ */
+
+.spectra-expense-kpi
+.MuiTypography-root:first-of-type {
+    color:
+        #9da8b5 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        750 !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+/* ============================================
+   MONEY
+============================================ */
+
+.spectra-expense-kpi
+.MuiTypography-root:last-of-type {
+    margin-top:
+        7px !important;
+
+    overflow:
+        hidden;
+
+    color:
+        #ffffff !important;
+
+    font-size:
+        21px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1.15 !important;
+
+    white-space:
+        nowrap;
+
+    text-overflow:
+        ellipsis;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ============================================
+   TODAY - ORANGE
+============================================ */
+
+.spectra-expense-kpi-today {
+    --expense-accent:
+        #ff7a18 !important;
+
+    --expense-rgb:
+        255, 122, 24 !important;
+}
+
+
+.spectra-expense-kpi-today::before {
+    content:
+        "\25F7";
+}
+
+
+/* ============================================
+   THIS WEEK - CYAN
+============================================ */
+
+.spectra-expense-kpi-week {
+    --expense-accent:
+        #20d4e5 !important;
+
+    --expense-rgb:
+        32, 212, 229 !important;
+}
+
+
+.spectra-expense-kpi-week::before {
+    content:
+        "\2197";
+}
+
+
+/* ============================================
+   THIS MONTH - PURPLE
+============================================ */
+
+.spectra-expense-kpi-month {
+    --expense-accent:
+        #b66cff !important;
+
+    --expense-rgb:
+        182, 108, 255 !important;
+}
+
+
+.spectra-expense-kpi-month::before {
+    content:
+        "\25A5";
+}
+
+
+/* ============================================
+   THIS YEAR - GREEN
+============================================ */
+
+.spectra-expense-kpi-year {
+    --expense-accent:
+        #32d875 !important;
+
+    --expense-rgb:
+        50, 216, 117 !important;
+}
+
+
+.spectra-expense-kpi-year::before {
+    content:
+        "\25D4";
+}
+
+
+/* ============================================
+   TOTAL - BLUE
+============================================ */
+
+.spectra-expense-kpi-total {
+    --expense-accent:
+        #4d8dff !important;
+
+    --expense-rgb:
+        77, 141, 255 !important;
+}
+
+
+.spectra-expense-kpi-total::before {
+    content:
+        "\09F3";
+}
+
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+
+@media (max-width: 1450px) {
+
+    .spectra-expense-kpis {
+        grid-template-columns:
+            repeat(
+                3,
+                minmax(0,1fr)
+            ) !important;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-expense-kpis {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0,1fr)
+            ) !important;
+    }
+}
+
+
+@media (max-width: 560px) {
+
+    .spectra-expense-kpis {
+        grid-template-columns:
+            1fr !important;
+    }
+}
+
+
+/* SPECTRA EXPENSE FONT NORMALIZATION START */
+
+/* ============================================================
+   EXPENSES ? MAIN ERP FONT SYSTEM
+============================================================ */
+
+.spectra-expenses-page,
+.spectra-expenses-page .MuiTypography-root,
+.spectra-expenses-page .MuiButton-root,
+.spectra-expenses-page .MuiTableCell-root,
+.spectra-expenses-page .MuiInputBase-root,
+.spectra-expenses-page .MuiInputLabel-root,
+.spectra-expenses-page .MuiChip-root,
+.spectra-expenses-page .MuiMenuItem-root,
+.spectra-expenses-page .MuiFormLabel-root {
+    font-family:
+        var(
+            --spectra-font,
+            "Segoe UI Variable",
+            "Segoe UI",
+            Arial,
+            sans-serif
+        ) !important;
+}
+
+
+/* ============================================================
+   EXPENSE TABLE
+============================================================ */
+
+.spectra-expenses-page
+.MuiTableCell-head {
+    color:
+        #9AA6B4 !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        700 !important;
+
+    line-height:
+        1.2 !important;
+
+    letter-spacing:
+        0.15px !important;
+
+    text-transform:
+        none !important;
+}
+
+
+.spectra-expenses-page
+.MuiTableBody-root
+.MuiTableCell-root {
+    color:
+        #D7DEE7 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        450 !important;
+
+    line-height:
+        1.35 !important;
+}
+
+
+/* Expense number remains slightly stronger */
+.spectra-expenses-page
+.MuiTableBody-root
+.MuiTableCell-root:first-child {
+    color:
+        #F1F5F9 !important;
+
+    font-weight:
+        650 !important;
+}
+
+
+/* ============================================================
+   PAYMENT COLUMN
+============================================================ */
+
+.spectra-expense-payment-cell {
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        flex-start;
+
+    justify-content:
+        center;
+
+    gap:
+        2px;
+}
+
+
+.spectra-expense-payment-method.MuiTypography-root {
+    margin:
+        0 !important;
+
+    color:
+        #F1F5F9 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        650 !important;
+
+    line-height:
+        1.25 !important;
+}
+
+
+.spectra-expense-payment-source.MuiTypography-root {
+    margin:
+        0 !important;
+
+    color:
+        #7F8B99 !important;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        450 !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+/* ============================================================
+   AMOUNT
+============================================================ */
+
+.spectra-expenses-page
+.MuiTableBody-root
+.MuiTableCell-root {
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ============================================================
+   ACTION BUTTONS
+============================================================ */
+
+.spectra-expenses-page
+.MuiTableCell-root
+.MuiIconButton-root {
+    font-family:
+        var(
+            --spectra-font,
+            "Segoe UI Variable",
+            "Segoe UI",
+            Arial,
+            sans-serif
+        ) !important;
+}
+
+
+/* SPECTRA EXPENSE FONT NORMALIZATION END */
+
+
+

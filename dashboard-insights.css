@@ -1,0 +1,1559 @@
+﻿/* ============================================================
+   SPECTRA DASHBOARD INSIGHTS
+============================================================ */
+
+.spectra-insights-root {
+    width: 100%;
+    margin-top: 10px;
+    display: grid;
+    gap: 10px;
+}
+
+
+.spectra-insights-top,
+.spectra-insights-bottom {
+    display: grid;
+    gap: 10px;
+}
+
+
+.spectra-insights-top {
+    grid-template-columns:
+        minmax(0,1.25fr)
+        minmax(300px,1fr)
+        minmax(280px,.82fr);
+}
+
+
+.spectra-insights-bottom {
+    grid-template-columns:
+        minmax(0,1.12fr)
+        minmax(0,1.12fr)
+        minmax(290px,.78fr);
+}
+
+
+.spectra-insight-card {
+    position: relative;
+    min-width: 0;
+    min-height: 300px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(148,163,184,.14);
+
+    border-radius:
+        16px;
+
+    background:
+        radial-gradient(
+            circle at 0% 0%,
+            rgba(255,122,26,.035),
+            transparent 34%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(12,22,34,.99),
+            rgba(5,12,20,.995)
+        );
+
+    box-shadow:
+        0 16px 38px
+            rgba(0,0,0,.22),
+        inset 0 1px 0
+            rgba(255,255,255,.025);
+}
+
+
+.spectra-insight-card::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    top: 0;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,122,26,.30),
+            transparent
+        );
+}
+
+
+.spectra-insight-heading {
+    min-height: 54px;
+    padding: 12px 14px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    box-sizing: border-box;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.10);
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,122,26,.025),
+            transparent
+        );
+}
+
+
+.spectra-insight-title.MuiTypography-root {
+    color: #F8FAFC;
+    font-size: 13px;
+    line-height: 1.15;
+    font-weight: 900;
+}
+
+
+.spectra-insight-subtitle.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #74879A;
+
+    font-size: 8.7px;
+    font-weight: 650;
+}
+
+
+.spectra-insight-period {
+    flex: 0 0 auto;
+
+    padding: 6px 10px;
+
+    border:
+        1px solid
+        rgba(148,163,184,.13);
+
+    border-radius: 8px;
+
+    color: #AAB7C4;
+
+    background:
+        rgba(255,255,255,.025);
+
+    font-size: 8.5px;
+    font-weight: 750;
+}
+
+
+.spectra-view-all.MuiButton-root {
+    min-width: 0;
+    padding: 3px 4px;
+
+    color: #FF9A52;
+
+    font-size: 8.7px;
+    font-weight: 850;
+
+    text-transform: none;
+}
+
+
+.spectra-view-all
+.MuiButton-endIcon svg {
+    font-size: 14px;
+}
+
+
+/* ============================================================
+   SALES CHART
+============================================================ */
+
+.spectra-sales-chart {
+    position: relative;
+    height: 240px;
+    padding: 10px 12px 4px;
+    box-sizing: border-box;
+}
+
+
+.spectra-sales-chart svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+
+.spectra-chart-grid {
+    stroke:
+        rgba(148,163,184,.11);
+
+    stroke-width: 1;
+}
+
+
+.spectra-chart-axis-text,
+.spectra-chart-x-text {
+    fill: #718398;
+
+    font-size: 9px;
+
+    font-family:
+        inherit;
+}
+
+
+.spectra-sales-line {
+    fill: none;
+
+    stroke: #FF6A00;
+
+    stroke-width: 2.4;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+
+    filter:
+        drop-shadow(
+            0 0 4px
+            rgba(255,106,0,.28)
+        );
+}
+
+
+.spectra-sales-dot {
+    fill: #FF6A00;
+
+    stroke: #FFB173;
+
+    stroke-width: 1;
+}
+
+
+.spectra-chart-no-data {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 12px;
+
+    text-align: center;
+
+    color: #637589;
+
+    font-size: 8px !important;
+}
+
+
+/* ============================================================
+   RECENT ACTIVITIES
+============================================================ */
+
+.spectra-activity-list {
+    padding: 4px 11px 8px;
+}
+
+
+.spectra-activity-row {
+    min-height: 46px;
+
+    padding: 7px 3px;
+
+    display: grid;
+
+    grid-template-columns:
+        32px
+        1fr
+        auto;
+
+    align-items: center;
+
+    gap: 8px;
+
+    cursor: pointer;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.085);
+}
+
+
+.spectra-activity-row:last-child {
+    border-bottom: 0;
+}
+
+
+.spectra-activity-row:hover {
+    background:
+        rgba(255,122,26,.025);
+}
+
+
+.spectra-activity-icon {
+    width: 31px;
+    height: 31px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 8px;
+
+    border:
+        1px solid
+        rgba(148,163,184,.12);
+}
+
+
+.spectra-activity-icon svg {
+    font-size: 17px;
+}
+
+
+.spectra-activity-icon.invoice {
+    color: #61A9FF;
+    background: rgba(83,167,255,.08);
+}
+
+
+.spectra-activity-icon.work {
+    color: #FF8A38;
+    background: rgba(255,122,26,.08);
+}
+
+
+.spectra-activity-icon.customer {
+    color: #6EA8FF;
+    background: rgba(110,168,255,.08);
+}
+
+
+.spectra-activity-copy {
+    min-width: 0;
+}
+
+
+.spectra-activity-copy
+.MuiTypography-root:first-child {
+    color: #E8EEF5;
+
+    font-size: 9.6px;
+
+    font-weight: 780;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+.spectra-activity-copy
+.MuiTypography-root:last-child {
+    margin-top: 2px;
+
+    color: #718398;
+
+    font-size: 7.8px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+.spectra-activity-time {
+    color: #94A3B3;
+
+    font-size: 8px;
+
+    white-space: nowrap;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ============================================================
+   TOP CUSTOMERS
+============================================================ */
+
+.spectra-top-customer-list {
+    padding: 3px 12px 8px;
+}
+
+
+.spectra-top-customer-row {
+    min-height: 46px;
+
+    display: grid;
+
+    grid-template-columns:
+        26px
+        1fr
+        auto;
+
+    align-items: center;
+
+    gap: 7px;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.09);
+}
+
+
+.spectra-top-customer-row:last-child {
+    border-bottom: 0;
+}
+
+
+.spectra-customer-rank {
+    color: #8899AA;
+
+    font-size: 9px;
+
+    font-weight: 800;
+}
+
+
+.spectra-customer-name.MuiTypography-root {
+    min-width: 0;
+
+    color: #E7EDF4;
+
+    font-size: 9.8px;
+
+    font-weight: 750;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+.spectra-customer-sales.MuiTypography-root {
+    color: #D8E0E8;
+
+    font-size: 9.5px;
+
+    font-weight: 850;
+
+    white-space: nowrap;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ============================================================
+   DATA TABLES
+============================================================ */
+
+.spectra-table {
+    padding: 5px 12px 10px;
+}
+
+
+.spectra-table-head,
+.spectra-table-row {
+    min-width: 0;
+
+    display: grid;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+.spectra-table-head.work,
+.spectra-table-row.work {
+    grid-template-columns:
+        .72fr
+        1.05fr
+        1.22fr
+        .88fr
+        .90fr;
+}
+
+
+.spectra-table-head.invoice,
+.spectra-table-row.invoice {
+    grid-template-columns:
+        .92fr
+        1.05fr
+        .90fr
+        .82fr
+        .72fr;
+}
+
+
+.spectra-table-head {
+    min-height: 31px;
+
+    color: #8192A4;
+
+    font-size: 7.8px;
+
+    font-weight: 800;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.10);
+}
+
+
+.spectra-table-row {
+    min-height: 42px;
+
+    color: #AEBAC6;
+
+    font-size: 8px;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.075);
+}
+
+
+.spectra-table-row:last-child {
+    border-bottom: 0;
+}
+
+
+.spectra-table-row > span {
+    min-width: 0;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+.spectra-table-row
+.strong {
+    color: #E4EAF0;
+
+    font-weight: 800;
+}
+
+
+.spectra-table-row
+.amount {
+    color: #DCE4EB;
+
+    font-weight: 800;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ============================================================
+   STATUS
+============================================================ */
+
+.spectra-status {
+    display: inline-flex;
+
+    max-width: 100%;
+
+    padding: 3px 7px;
+
+    border-radius: 6px;
+
+    font-size: 7px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    border:
+        1px solid
+        rgba(148,163,184,.12);
+}
+
+
+.spectra-status.good {
+    color: #4BE28C;
+
+    background:
+        rgba(25,212,124,.09);
+
+    border-color:
+        rgba(25,212,124,.18);
+}
+
+
+.spectra-status.danger {
+    color: #FF7970;
+
+    background:
+        rgba(255,93,87,.09);
+
+    border-color:
+        rgba(255,93,87,.18);
+}
+
+
+.spectra-status.warning {
+    color: #F6B91A;
+
+    background:
+        rgba(246,185,26,.09);
+
+    border-color:
+        rgba(246,185,26,.18);
+}
+
+
+.spectra-status.info {
+    color: #6EA8FF;
+
+    background:
+        rgba(83,167,255,.09);
+
+    border-color:
+        rgba(83,167,255,.18);
+}
+
+
+.spectra-status.neutral {
+    color: #B2BFCC;
+
+    background:
+        rgba(255,255,255,.025);
+}
+
+
+/* ============================================================
+   FINANCIAL SUMMARY
+============================================================ */
+
+.spectra-financial-list {
+    padding: 5px 12px 9px;
+}
+
+
+.spectra-financial-row {
+    min-height: 39px;
+
+    display: grid;
+
+    grid-template-columns:
+        30px
+        1fr
+        auto;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.085);
+}
+
+
+.spectra-financial-row:last-child {
+    border-bottom: 0;
+}
+
+
+.spectra-financial-icon {
+    width: 28px;
+    height: 28px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 7px;
+
+    border:
+        1px solid
+        rgba(148,163,184,.10);
+}
+
+
+.spectra-financial-icon svg {
+    font-size: 16px;
+}
+
+
+.spectra-financial-icon.green {
+    color: #19D47C;
+    background: rgba(25,212,124,.07);
+}
+
+
+.spectra-financial-icon.red {
+    color: #FF665C;
+    background: rgba(255,102,92,.07);
+}
+
+
+.spectra-financial-icon.blue {
+    color: #61A9FF;
+    background: rgba(83,167,255,.07);
+}
+
+
+.spectra-financial-icon.orange {
+    color: #FF8A38;
+    background: rgba(255,122,26,.07);
+}
+
+
+.spectra-financial-row
+.MuiTypography-root {
+    color: #B4C0CC;
+
+    font-size: 8.8px;
+
+    font-weight: 720;
+}
+
+
+.spectra-financial-row strong {
+    font-size: 9.2px;
+
+    font-weight: 900;
+
+    white-space: nowrap;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+.spectra-financial-row
+strong.green {
+    color: #28D982;
+}
+
+
+.spectra-financial-row
+strong.red {
+    color: #FF665C;
+}
+
+
+.spectra-financial-row
+strong.blue {
+    color: #61A9FF;
+}
+
+
+.spectra-financial-row
+strong.orange {
+    color: #FF9A52;
+}
+
+
+/* ============================================================
+   EMPTY STATES
+============================================================ */
+
+.spectra-insight-empty {
+    min-height: 190px;
+
+    display: grid;
+
+    place-items: center;
+
+    text-align: center;
+
+    padding: 15px;
+
+    box-sizing: border-box;
+
+    color: #6F8194;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+
+.spectra-insight-empty.table-empty {
+    min-height: 190px;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1380px) {
+
+    .spectra-insights-top,
+    .spectra-insights-bottom {
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-insights-top,
+    .spectra-insights-bottom {
+        grid-template-columns:
+            1fr;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .spectra-table {
+        overflow-x: auto;
+    }
+
+
+    .spectra-table-head.work,
+    .spectra-table-row.work,
+    .spectra-table-head.invoice,
+    .spectra-table-row.invoice {
+        min-width: 620px;
+    }
+}
+
+
+/* SPECTRA_PNL_AND_SALES_FINAL_START */
+
+
+/* ============================================================
+   SALES OVERVIEW - BOTTOM AREA FIX
+============================================================ */
+
+.spectra-sales-chart {
+    position: relative !important;
+
+    display: block !important;
+
+    height: 258px !important;
+
+    padding:
+        8px 14px 20px !important;
+
+    box-sizing:
+        border-box !important;
+}
+
+
+.spectra-sales-chart svg {
+    display: block !important;
+
+    width: 100% !important;
+
+    height: 220px !important;
+
+    overflow: visible !important;
+}
+
+
+/* Empty message no longer overlaps x-axis */
+
+.spectra-chart-no-data.MuiTypography-root {
+    position: absolute !important;
+
+    left: 50% !important;
+    top: 48% !important;
+
+    transform:
+        translate(-50%, -50%) !important;
+
+    z-index: 10 !important;
+
+    margin: 0 !important;
+
+    padding:
+        6px 11px !important;
+
+    max-width:
+        calc(100% - 80px) !important;
+
+    white-space:
+        nowrap !important;
+
+    color:
+        #8190A2 !important;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        700 !important;
+
+    line-height:
+        1.2 !important;
+
+    text-align:
+        center !important;
+
+    border:
+        1px solid
+        rgba(148,163,184,.10) !important;
+
+    border-radius:
+        999px !important;
+
+    background:
+        rgba(8,18,29,.88) !important;
+
+    box-shadow:
+        0 8px 24px
+        rgba(0,0,0,.18) !important;
+
+    backdrop-filter:
+        blur(8px) !important;
+
+    pointer-events:
+        none !important;
+}
+
+
+.spectra-chart-x-text {
+    fill:
+        #7E8DA0 !important;
+
+    font-size:
+        8.8px !important;
+
+    font-weight:
+        650 !important;
+}
+
+
+/* ============================================================
+   PROFIT & LOSS OVERVIEW
+============================================================ */
+
+.spectra-pnl-overview {
+    overflow:
+        hidden !important;
+}
+
+
+.spectra-pnl-chart {
+    position:
+        relative;
+
+    min-height:
+        240px;
+
+    padding:
+        12px 14px 14px;
+
+    box-sizing:
+        border-box;
+}
+
+
+/* ============================================================
+   SUMMARY VALUES
+============================================================ */
+
+.spectra-pnl-summary {
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0,1fr)
+        );
+
+    gap:
+        8px;
+
+    margin-bottom:
+        11px;
+}
+
+
+.spectra-pnl-stat {
+    min-width:
+        0;
+
+    padding:
+        8px 9px;
+
+    border:
+        1px solid
+        rgba(148,163,184,.09);
+
+    border-radius:
+        10px;
+
+    background:
+        rgba(255,255,255,.018);
+}
+
+
+.spectra-pnl-stat span {
+    display:
+        block;
+
+    margin-bottom:
+        4px;
+
+    color:
+        #7E8C9D;
+
+    font-size:
+        8.3px;
+
+    font-weight:
+        750;
+
+    letter-spacing:
+        .015em;
+}
+
+
+.spectra-pnl-stat strong {
+    display:
+        block;
+
+    overflow:
+        hidden;
+
+    text-overflow:
+        ellipsis;
+
+    color:
+        #F5F8FC;
+
+    font-size:
+        12px;
+
+    font-weight:
+        900;
+
+    white-space:
+        nowrap;
+}
+
+
+.spectra-pnl-stat.income {
+    border-color:
+        rgba(61,220,132,.16);
+
+    background:
+        rgba(61,220,132,.035);
+}
+
+
+.spectra-pnl-stat.income strong {
+    color:
+        #52E394;
+}
+
+
+.spectra-pnl-stat.expense {
+    border-color:
+        rgba(255,91,91,.15);
+
+    background:
+        rgba(255,91,91,.03);
+}
+
+
+.spectra-pnl-stat.expense strong {
+    color:
+        #FF7272;
+}
+
+
+.spectra-pnl-stat.profit {
+    border-color:
+        rgba(255,122,26,.20);
+
+    background:
+        rgba(255,122,26,.04);
+}
+
+
+.spectra-pnl-stat.profit strong {
+    color:
+        #FF9C4A;
+}
+
+
+.spectra-pnl-stat.loss {
+    border-color:
+        rgba(255,91,91,.22);
+
+    background:
+        rgba(255,91,91,.05);
+}
+
+
+.spectra-pnl-stat.loss strong {
+    color:
+        #FF6767;
+}
+
+
+/* ============================================================
+   P&L CHART
+============================================================ */
+
+.spectra-pnl-bars {
+    position:
+        relative;
+
+    height:
+        146px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0,1fr)
+        );
+
+    align-items:
+        end;
+
+    gap:
+        18px;
+
+    padding:
+        10px 22px 0;
+
+    border-bottom:
+        1px solid
+        rgba(148,163,184,.13);
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            rgba(148,163,184,.07) 0,
+            rgba(148,163,184,.07) 1px,
+            transparent 1px,
+            transparent 34px
+        );
+}
+
+
+.spectra-pnl-column {
+    height:
+        100%;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    justify-content:
+        flex-end;
+
+    min-width:
+        0;
+}
+
+
+.spectra-pnl-value {
+    width:
+        100%;
+
+    min-height:
+        16px;
+
+    margin-bottom:
+        5px;
+
+    overflow:
+        hidden;
+
+    text-align:
+        center;
+
+    text-overflow:
+        ellipsis;
+
+    white-space:
+        nowrap;
+
+    color:
+        #AAB7C6;
+
+    font-size:
+        8.4px;
+
+    font-weight:
+        800;
+}
+
+
+.spectra-pnl-value.income {
+    color:
+        #52E394;
+}
+
+
+.spectra-pnl-value.expense,
+.spectra-pnl-value.loss {
+    color:
+        #FF7272;
+}
+
+
+.spectra-pnl-value.profit {
+    color:
+        #FF9C4A;
+}
+
+
+.spectra-pnl-bar-track {
+    width:
+        48px;
+
+    height:
+        96px;
+
+    display:
+        flex;
+
+    align-items:
+        flex-end;
+
+    overflow:
+        hidden;
+
+    border:
+        1px solid
+        rgba(148,163,184,.08);
+
+    border-radius:
+        9px 9px 3px 3px;
+
+    background:
+        rgba(255,255,255,.022);
+
+    box-shadow:
+        inset 0 4px 12px
+        rgba(0,0,0,.18);
+}
+
+
+.spectra-pnl-bar-fill {
+    width:
+        100%;
+
+    border-radius:
+        8px 8px 2px 2px;
+
+    transition:
+        height 350ms ease;
+}
+
+
+.spectra-pnl-bar-fill.income {
+    background:
+        linear-gradient(
+            180deg,
+            #56E99A,
+            #22A95F
+        );
+
+    box-shadow:
+        0 0 14px
+        rgba(61,220,132,.17);
+}
+
+
+.spectra-pnl-bar-fill.expense {
+    background:
+        linear-gradient(
+            180deg,
+            #FF7979,
+            #C73E3E
+        );
+
+    box-shadow:
+        0 0 14px
+        rgba(255,91,91,.14);
+}
+
+
+.spectra-pnl-bar-fill.profit {
+    background:
+        linear-gradient(
+            180deg,
+            #FFAA60,
+            #F06A00
+        );
+
+    box-shadow:
+        0 0 16px
+        rgba(255,122,26,.18);
+}
+
+
+.spectra-pnl-bar-fill.loss {
+    background:
+        linear-gradient(
+            180deg,
+            #FF6868,
+            #A92D2D
+        );
+
+    box-shadow:
+        0 0 16px
+        rgba(255,72,72,.18);
+}
+
+
+.spectra-pnl-label {
+    margin-top:
+        6px;
+
+    color:
+        #8998A9;
+
+    font-size:
+        8.6px;
+
+    font-weight:
+        750;
+
+    text-align:
+        center;
+
+    white-space:
+        nowrap;
+}
+
+
+/* ============================================================
+   EMPTY P&L
+============================================================ */
+
+.spectra-pnl-empty {
+    min-height:
+        205px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    padding:
+        15px;
+
+    color:
+        #78889A;
+
+    font-size:
+        9px;
+
+    font-weight:
+        700;
+
+    text-align:
+        center;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1100px) {
+
+    .spectra-pnl-summary {
+        gap:
+            6px;
+    }
+
+
+    .spectra-pnl-bar-track {
+        width:
+            42px;
+    }
+
+
+    .spectra-pnl-bars {
+        gap:
+            10px;
+
+        padding-left:
+            10px;
+
+        padding-right:
+            10px;
+    }
+
+
+    .spectra-chart-no-data.MuiTypography-root {
+        white-space:
+            normal !important;
+    }
+}
+
+
+/* SPECTRA_PNL_AND_SALES_FINAL_END */
+
+
+/* SPECTRA_THREE_BOTTOM_CARDS_START */
+
+
+/* ============================================================
+   PENDING WORK ORDERS | RECENT INVOICES | APPROVAL & CONTROL
+============================================================ */
+
+.spectra-insights-bottom {
+
+    display:
+        grid !important;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0, 1fr)
+        ) !important;
+
+    gap:
+        12px !important;
+
+    align-items:
+        stretch !important;
+}
+
+
+/* DIRECT CARDS = EQUAL WIDTH */
+
+.spectra-insights-bottom
+> .spectra-insight-card {
+
+    width:
+        100% !important;
+
+    min-width:
+        0 !important;
+
+    max-width:
+        none !important;
+
+    grid-column:
+        auto !important;
+
+    align-self:
+        stretch !important;
+
+    box-sizing:
+        border-box !important;
+}
+
+
+/* APPROVAL CARD SAME HEIGHT BEHAVIOUR */
+
+.spectra-approval-control-inline {
+
+    display:
+        flex !important;
+
+    flex-direction:
+        column !important;
+
+    height:
+        100% !important;
+
+    min-width:
+        0 !important;
+}
+
+
+/* OLD DASHBOARD APPROVAL PANEL = HIDDEN */
+
+.spectra-approval-compact-final {
+
+    display:
+        none !important;
+}
+
+
+/* TABLE CONTENT MUST NOT FORCE CARD WIDTH */
+
+.spectra-insights-bottom
+.spectra-insight-card {
+
+    overflow:
+        hidden !important;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1150px) {
+
+    .spectra-insights-bottom {
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            ) !important;
+    }
+
+
+    .spectra-approval-control-inline {
+
+        grid-column:
+            1 / -1 !important;
+    }
+}
+
+
+@media (max-width: 760px) {
+
+    .spectra-insights-bottom {
+
+        grid-template-columns:
+            1fr !important;
+    }
+
+
+    .spectra-approval-control-inline {
+
+        grid-column:
+            auto !important;
+    }
+}
+
+
+/* SPECTRA_THREE_BOTTOM_CARDS_END */
+
+

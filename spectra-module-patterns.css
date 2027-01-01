@@ -1,0 +1,1177 @@
+/*
+ * SPECTRA ERP PHASE 2B
+ * Shared visual pattern for established modules.
+ */
+
+/* Module page geometry */
+
+:is(
+    .spectra-crm,
+    .spectra-wo-page,
+    .spectra-inv-page,
+    .spectra-payments-page,
+    .spectra-assets-page,
+    .spectra-suppliers-v1,
+    .spectra-settings-page
+) {
+    width: 100%;
+    min-width: 0;
+    min-height: 100%;
+
+    padding:
+        24px 24px 72px !important;
+
+    color:
+        var(--spectra-text);
+}
+
+/* Module heading */
+
+:is(
+    .spectra-crm-heading,
+    .spectra-wo-heading,
+    .spectra-inv-heading,
+    .spectra-payments-header,
+    .spectra-assets-heading,
+    .spectra-suppliers-head-v1,
+    .spectra-settings-heading
+) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 16px !important;
+
+    margin:
+        0 0 20px !important;
+}
+
+:is(
+    .spectra-assets-heading-actions,
+    .spectra-suppliers-head-actions-v1,
+    .spectra-settings-heading-actions
+) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: wrap !important;
+
+    gap: 8px !important;
+}
+
+/* Eyebrow */
+
+:is(
+    .spectra-crm-eyebrow,
+    .spectra-wo-eyebrow,
+    .spectra-inv-eyebrow,
+    .spectra-assets-eyebrow,
+    .spectra-suppliers-eyebrow-v1,
+    .spectra-settings-eyebrow
+).MuiTypography-root {
+    margin:
+        0 0 5px !important;
+
+    color:
+        var(--spectra-orange) !important;
+
+    font-size:
+        11px !important;
+
+    line-height:
+        1.2 !important;
+
+    font-weight:
+        850 !important;
+
+    letter-spacing:
+        1.1px !important;
+
+    text-transform:
+        uppercase !important;
+}
+
+/* Main title */
+
+:is(
+    .spectra-crm-title,
+    .spectra-wo-title,
+    .spectra-inv-title,
+    .spectra-payments-title,
+    .spectra-assets-title,
+    .spectra-suppliers-title-v1,
+    .spectra-settings-title
+).MuiTypography-root {
+    margin:
+        0 !important;
+
+    color:
+        var(--spectra-text) !important;
+
+    font-size:
+        clamp(25px, 2vw, 32px) !important;
+
+    line-height:
+        1.08 !important;
+
+    font-weight:
+        850 !important;
+
+    letter-spacing:
+        -0.025em !important;
+}
+
+/* Subtitle */
+
+:is(
+    .spectra-crm-subtitle,
+    .spectra-wo-subtitle,
+    .spectra-inv-subtitle,
+    .spectra-payments-subtitle,
+    .spectra-assets-subtitle,
+    .spectra-suppliers-subtitle-v1,
+    .spectra-settings-subtitle
+).MuiTypography-root {
+    margin:
+        6px 0 0 !important;
+
+    color:
+        var(--spectra-muted) !important;
+
+    font-size:
+        12.5px !important;
+
+    line-height:
+        1.55 !important;
+
+    font-weight:
+        500 !important;
+}
+
+/* Primary action buttons */
+
+:is(
+    .spectra-crm-add-button,
+    .spectra-wo-add,
+    .spectra-inv-add,
+    .spectra-payment-primary,
+    .spectra-assets-add,
+    .spectra-settings-save
+).MuiButton-root,
+.spectra-suppliers-head-actions-v1
+> .MuiButton-contained {
+    min-height:
+        40px !important;
+
+    padding:
+        8px 18px !important;
+
+    border:
+        1px solid
+        var(--spectra-orange) !important;
+
+    border-radius:
+        var(--spectra-radius-md) !important;
+
+    background:
+        var(--spectra-orange) !important;
+
+    color:
+        var(--spectra-background) !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.2 !important;
+
+    text-transform:
+        none !important;
+
+    box-shadow:
+        none !important;
+
+    transition:
+        transform 160ms ease,
+        background-color 160ms ease,
+        box-shadow 160ms ease !important;
+}
+
+:is(
+    .spectra-crm-add-button,
+    .spectra-wo-add,
+    .spectra-inv-add,
+    .spectra-payment-primary,
+    .spectra-assets-add,
+    .spectra-settings-save
+).MuiButton-root:hover,
+.spectra-suppliers-head-actions-v1
+> .MuiButton-contained:hover {
+    border-color:
+        var(--spectra-orange-hover) !important;
+
+    background:
+        var(--spectra-orange-hover) !important;
+
+    box-shadow:
+        var(--spectra-shadow-sm) !important;
+
+    transform:
+        translateY(-1px);
+}
+
+:is(
+    .spectra-crm-add-button,
+    .spectra-wo-add,
+    .spectra-inv-add,
+    .spectra-payment-primary,
+    .spectra-assets-add,
+    .spectra-settings-save
+).MuiButton-root:focus-visible,
+.spectra-suppliers-head-actions-v1
+> .MuiButton-contained:focus-visible {
+    outline:
+        none !important;
+
+    box-shadow:
+        0 0 0 3px
+        var(--spectra-orange-soft) !important;
+}
+
+/* Refresh buttons */
+
+:is(
+    .spectra-assets-refresh,
+    .spectra-settings-refresh
+).MuiButton-root,
+.spectra-suppliers-head-actions-v1
+> .MuiButton-outlined:nth-of-type(2) {
+    min-height:
+        40px !important;
+
+    padding:
+        8px 16px !important;
+
+    border:
+        1px solid
+        rgba(59,130,246,0.70) !important;
+
+    border-radius:
+        var(--spectra-radius-md) !important;
+
+    background:
+        rgba(59,130,246,0.06) !important;
+
+    color:
+        #60A5FA !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        750 !important;
+
+    text-transform:
+        none !important;
+
+    box-shadow:
+        none !important;
+}
+
+:is(
+    .spectra-assets-refresh,
+    .spectra-settings-refresh
+).MuiButton-root:hover,
+.spectra-suppliers-head-actions-v1
+> .MuiButton-outlined:nth-of-type(2):hover {
+    border-color:
+        #60A5FA !important;
+
+    background:
+        rgba(59,130,246,0.12) !important;
+
+    color:
+        #93C5FD !important;
+}
+
+/* Main panels */
+
+:is(
+    .spectra-crm-panel,
+    .spectra-wo-panel,
+    .spectra-inv-table-panel,
+    .spectra-payment-ledger,
+    .spectra-assets-register,
+    .spectra-suppliers-table-v1,
+    .spectra-settings-panel
+).MuiPaper-root {
+    overflow:
+        hidden;
+
+    border:
+        1px solid
+        var(--spectra-border-strong) !important;
+
+    border-radius:
+        var(--spectra-radius-lg) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            var(--spectra-surface-raised),
+            var(--spectra-surface)
+        ) !important;
+
+    background-clip:
+        padding-box !important;
+
+    box-shadow:
+        var(--spectra-shadow-sm) !important;
+}
+
+/* Toolbars */
+
+:is(
+    .spectra-crm-toolbar,
+    .spectra-wo-toolbar,
+    .spectra-inv-toolbar,
+    .spectra-payment-toolbar,
+    .spectra-assets-toolbar,
+    .spectra-suppliers-filter-v1
+) {
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 10px !important;
+
+    min-height:
+        68px;
+
+    padding:
+        14px 16px !important;
+
+    border-bottom:
+        1px solid
+        var(--spectra-divider) !important;
+
+    background:
+        rgba(255,255,255,0.012) !important;
+}
+
+/* Toolbar inputs */
+
+:is(
+    .spectra-crm-toolbar,
+    .spectra-wo-toolbar,
+    .spectra-inv-toolbar,
+    .spectra-payment-toolbar,
+    .spectra-assets-toolbar,
+    .spectra-suppliers-filter-v1
+) .MuiOutlinedInput-root {
+    min-height:
+        40px;
+
+    border-radius:
+        var(--spectra-radius-md) !important;
+
+    background:
+        rgba(8,13,19,0.46) !important;
+}
+
+:is(
+    .spectra-crm-toolbar,
+    .spectra-wo-toolbar,
+    .spectra-inv-toolbar,
+    .spectra-payment-toolbar,
+    .spectra-assets-toolbar,
+    .spectra-suppliers-filter-v1
+) .MuiOutlinedInput-notchedOutline {
+    border-color:
+        var(--spectra-border-strong) !important;
+}
+
+:is(
+    .spectra-crm-toolbar,
+    .spectra-wo-toolbar,
+    .spectra-inv-toolbar,
+    .spectra-payment-toolbar,
+    .spectra-assets-toolbar,
+    .spectra-suppliers-filter-v1
+) .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(255,106,0,0.55) !important;
+}
+
+:is(
+    .spectra-crm-toolbar,
+    .spectra-wo-toolbar,
+    .spectra-inv-toolbar,
+    .spectra-payment-toolbar,
+    .spectra-assets-toolbar,
+    .spectra-suppliers-filter-v1
+) .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        var(--spectra-orange) !important;
+
+    border-width:
+        1px !important;
+}
+
+/* Table cells */
+
+:is(
+    .spectra-crm-table,
+    .spectra-wo-table,
+    .spectra-inv-table-panel,
+    .spectra-payment-ledger,
+    .spectra-assets-table-wrap,
+    .spectra-suppliers-table-v1
+) .MuiTableCell-root {
+    padding:
+        12px 14px !important;
+
+    border-bottom:
+        1px solid
+        var(--spectra-divider) !important;
+
+    color:
+        var(--spectra-text-secondary);
+
+    font-size:
+        12px;
+}
+
+/* Table headings */
+
+:is(
+    .spectra-crm-table,
+    .spectra-wo-table,
+    .spectra-inv-table-panel,
+    .spectra-payment-ledger,
+    .spectra-assets-table-wrap,
+    .spectra-suppliers-table-v1
+) .MuiTableCell-head {
+    height:
+        42px;
+
+    background:
+        rgba(255,255,255,0.025) !important;
+
+    color:
+        var(--spectra-muted) !important;
+
+    font-size:
+        11px !important;
+
+    line-height:
+        1.2 !important;
+
+    font-weight:
+        800 !important;
+
+    letter-spacing:
+        0.02em !important;
+
+    white-space:
+        nowrap;
+}
+
+/* Table hover */
+
+:is(
+    .spectra-crm-table,
+    .spectra-wo-table,
+    .spectra-inv-table-panel,
+    .spectra-payment-ledger,
+    .spectra-assets-table-wrap,
+    .spectra-suppliers-table-v1
+) .MuiTableBody-root
+.MuiTableRow-root:hover {
+    background:
+        rgba(255,106,0,0.045) !important;
+}
+
+/* KPI geometry */
+
+:is(
+    .spectra-payment-kpi,
+    .spectra-assets-kpi
+).MuiPaper-root,
+.spectra-suppliers-kpis-v1
+> .MuiPaper-root {
+    min-height:
+        104px;
+
+    border-radius:
+        var(--spectra-radius-lg) !important;
+
+    box-shadow:
+        none !important;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+    :is(
+        .spectra-crm,
+        .spectra-wo-page,
+        .spectra-inv-page,
+        .spectra-payments-page,
+        .spectra-assets-page,
+        .spectra-suppliers-v1,
+        .spectra-settings-page
+    ) {
+        padding-left:
+            18px !important;
+
+        padding-right:
+            18px !important;
+    }
+
+    :is(
+        .spectra-crm-heading,
+        .spectra-wo-heading,
+        .spectra-inv-heading,
+        .spectra-payments-header,
+        .spectra-assets-heading,
+        .spectra-suppliers-head-v1,
+        .spectra-settings-heading
+    ) {
+        align-items:
+            flex-start !important;
+
+        flex-wrap:
+            wrap !important;
+    }
+}
+
+@media (max-width: 760px) {
+    :is(
+        .spectra-crm,
+        .spectra-wo-page,
+        .spectra-inv-page,
+        .spectra-payments-page,
+        .spectra-assets-page,
+        .spectra-suppliers-v1,
+        .spectra-settings-page
+    ) {
+        padding:
+            16px 14px 64px !important;
+    }
+
+    :is(
+        .spectra-crm-heading,
+        .spectra-wo-heading,
+        .spectra-inv-heading,
+        .spectra-payments-header,
+        .spectra-assets-heading,
+        .spectra-suppliers-head-v1,
+        .spectra-settings-heading
+    ) {
+        display:
+            grid !important;
+
+        grid-template-columns:
+            minmax(0,1fr) !important;
+    }
+
+    :is(
+        .spectra-assets-heading-actions,
+        .spectra-suppliers-head-actions-v1,
+        .spectra-settings-heading-actions
+    ) {
+        justify-content:
+            flex-start !important;
+    }
+
+    :is(
+        .spectra-crm-toolbar,
+        .spectra-wo-toolbar,
+        .spectra-inv-toolbar,
+        .spectra-payment-toolbar,
+        .spectra-assets-toolbar,
+        .spectra-suppliers-filter-v1
+    ) {
+        align-items:
+            stretch !important;
+
+        flex-direction:
+            column !important;
+    }
+}
+
+/* SPECTRA_PHASE2C_INLINE_MODULES_START */
+
+/* Partners, Expenses and Finance share one visual language. */
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+) {
+    color: #f5f7fa;
+}
+
+/* Page-header geometry */
+.spectra-partners-page > .MuiBox-root:first-child,
+.spectra-expenses-page > .MuiBox-root:first-child,
+.spectra-finance-page > .MuiBox-root:first-child {
+    min-height: 76px;
+    margin-bottom: 20px;
+    align-items: flex-end;
+}
+
+/* Eyebrow labels */
+.spectra-partners-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:first-child,
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:first-child {
+    color: #ff7417 !important;
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.85px !important;
+    text-transform: uppercase;
+}
+
+/* Module titles */
+.spectra-partners-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:nth-child(2),
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:nth-child(2),
+.spectra-expenses-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:first-child {
+    margin-top: 5px !important;
+    color: #f7f9fc !important;
+    font-size: 28px !important;
+    font-weight: 850 !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.35px !important;
+}
+
+/* Module descriptions */
+.spectra-partners-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:nth-child(3),
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:nth-child(3),
+.spectra-expenses-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:nth-child(2) {
+    margin-top: 6px !important;
+    color: #8b96a6 !important;
+    font-size: 12.5px !important;
+    line-height: 1.5 !important;
+}
+
+/* Expense primary action */
+.spectra-expenses-page
+    > .MuiBox-root:first-child
+    > .MuiButton-root {
+    min-height: 40px;
+    padding: 8px 18px;
+    border: 1px solid #ff7417;
+    border-radius: 10px;
+    color: #0b0f14;
+    background: linear-gradient(135deg, #ff841f, #ff6512);
+    box-shadow:
+        0 8px 20px rgba(255, 101, 18, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    font-size: 12.5px;
+    font-weight: 850;
+    text-transform: none;
+}
+
+.spectra-expenses-page
+    > .MuiBox-root:first-child
+    > .MuiButton-root:hover {
+    border-color: #ff9a45;
+    background: linear-gradient(135deg, #ff963d, #ff711d);
+    transform: translateY(-1px);
+}
+
+/* Finance header actions */
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:last-child
+    .MuiButton-root {
+    min-height: 40px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 750;
+    text-transform: none;
+}
+
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:last-child
+    .MuiButton-contained {
+    border: 1px solid #ff7417;
+    color: #0b0f14;
+    background: linear-gradient(135deg, #ff841f, #ff6512);
+}
+
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:last-child
+    .MuiButton-outlined {
+    border-color: rgba(148, 163, 184, 0.25);
+    color: #cbd5e1;
+    background: rgba(15, 23, 34, 0.62);
+}
+
+.spectra-finance-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:last-child
+    .MuiButton-outlined:hover {
+    border-color: #38c9f4;
+    color: #72e1ff;
+    background: rgba(25, 189, 242, 0.08);
+}
+
+/* Preserve the previously approved Partner pill buttons. */
+.spectra-partners-page
+    > .MuiBox-root:first-child
+    > .MuiBox-root:last-child {
+    gap: 9px;
+}
+
+/* Shared toolbar and table surfaces */
+.spectra-expenses-page > .MuiPaper-root,
+.spectra-expenses-page > .MuiTableContainer-root {
+    border-color: rgba(148, 163, 184, 0.16) !important;
+    border-radius: 14px !important;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 29, 42, 0.96),
+            rgba(9, 15, 24, 0.98)
+        ) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.025),
+        0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+.spectra-partners-page
+    > .MuiPaper-root
+    .MuiTableContainer-root {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 29, 42, 0.96),
+            rgba(9, 15, 24, 0.98)
+        );
+}
+
+/* Shared table header */
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiTableHead-root
+.MuiTableCell-root {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    border-bottom:
+        1px solid rgba(148, 163, 184, 0.16) !important;
+    color: #aab6c8 !important;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(29, 39, 53, 0.96),
+            rgba(18, 26, 37, 0.94)
+        ) !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+}
+
+/* Shared table body */
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiTableBody-root
+.MuiTableCell-root {
+    border-bottom:
+        1px solid rgba(148, 163, 184, 0.08);
+    color: #d5dbe4;
+    font-size: 12px;
+}
+
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiTableBody-root
+.MuiTableRow-root {
+    transition:
+        background-color 150ms ease,
+        box-shadow 150ms ease;
+}
+
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiTableBody-root
+.MuiTableRow-root:hover
+> .MuiTableCell-root {
+    background: rgba(255, 116, 23, 0.045);
+}
+
+/* Shared inputs */
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiOutlinedInput-root {
+    border-radius: 10px;
+    background: rgba(9, 16, 26, 0.58);
+}
+
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color: rgba(148, 163, 184, 0.36);
+}
+
+:where(
+    .spectra-partners-page,
+    .spectra-expenses-page,
+    .spectra-finance-page
+)
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #ff7417;
+    box-shadow: 0 0 0 3px rgba(255, 116, 23, 0.1);
+}
+
+@media (max-width: 760px) {
+    .spectra-partners-page > .MuiBox-root:first-child,
+    .spectra-expenses-page > .MuiBox-root:first-child,
+    .spectra-finance-page > .MuiBox-root:first-child {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .spectra-partners-page
+        > .MuiBox-root:first-child
+        > .MuiBox-root:last-child,
+    .spectra-finance-page
+        > .MuiBox-root:first-child
+        > .MuiBox-root:last-child {
+        width: 100%;
+    }
+
+    .spectra-partners-page
+        > .MuiBox-root:first-child
+        .MuiButton-root,
+    .spectra-expenses-page
+        > .MuiBox-root:first-child
+        .MuiButton-root {
+        flex: 1 1 auto;
+    }
+}
+
+/* SPECTRA_PHASE2C_INLINE_MODULES_END */
+
+/* SPECTRA_PHASE2C2_FINANCE_PANELS_START */
+
+/* Main Accounts, Cheque Register and Movements panels */
+.spectra-finance-page > .MuiPaper-root {
+    margin-top: 20px !important;
+    border:
+        1px solid rgba(148, 163, 184, 0.16) !important;
+    border-radius: 14px !important;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 29, 42, 0.97),
+            rgba(8, 15, 24, 0.99)
+        ) !important;
+    background-clip: padding-box !important;
+    box-shadow:
+        0 16px 38px rgba(0, 0, 0, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.025) !important;
+}
+
+/* Accounts heading */
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiTypography-root:first-child {
+    color: #f5f7fa !important;
+    font-size: 15.5px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.1px !important;
+}
+
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiTypography-root:nth-child(2) {
+    margin-top: 5px !important;
+    color: #8491a2 !important;
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+}
+
+/* Account cards grid */
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiBox-root {
+    gap: 12px !important;
+}
+
+/* Cash, Bank and Mobile Banking cards */
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiBox-root
+    > .MuiPaper-root {
+    position: relative;
+    overflow: hidden;
+    min-height: 144px;
+    border-radius: 12px !important;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 24, 35, 0.98),
+            rgba(8, 15, 24, 0.98)
+        ) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.025),
+        0 10px 24px rgba(0, 0, 0, 0.12);
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease;
+}
+
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiBox-root
+    > .MuiPaper-root::after {
+    position: absolute;
+    right: -28px;
+    bottom: -48px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 116, 23, 0.075),
+            transparent 68%
+        );
+    content: "";
+    pointer-events: none;
+}
+
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiBox-root
+    > .MuiPaper-root:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.04),
+        0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Account badges */
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiBox-root
+    > .MuiPaper-root
+    > .MuiChip-root {
+    height: 25px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+/* Account Edit and Deactivate buttons */
+.spectra-finance-page
+    > .MuiPaper-root:not(:has(> .MuiTableContainer-root))
+    > .MuiBox-root
+    > .MuiPaper-root
+    .MuiButton-root {
+    min-height: 30px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 10.5px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+/* Cheque and movement panels */
+.spectra-finance-page
+    > .MuiPaper-root:has(> .MuiTableContainer-root) {
+    overflow: hidden;
+}
+
+/* Cheque and movement panel headers */
+.spectra-finance-page
+    > .MuiPaper-root:has(> .MuiTableContainer-root)
+    > .MuiBox-root:first-child {
+    min-height: 64px;
+    padding: 14px 16px !important;
+    border-bottom:
+        1px solid rgba(148, 163, 184, 0.14) !important;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(27, 37, 50, 0.78),
+            rgba(16, 24, 35, 0.52)
+        );
+}
+
+/* Cheque title */
+.spectra-finance-page
+    > .MuiPaper-root:has(> .MuiTableContainer-root)
+    > .MuiBox-root:first-child
+    > .MuiTypography-root:first-child {
+    color: #f5f7fa !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+}
+
+/* Movement title inside icon-and-copy wrapper */
+.spectra-finance-page
+    > .MuiPaper-root:has(> .MuiTableContainer-root)
+    > .MuiBox-root:first-child
+    > .MuiBox-root
+    > .MuiTypography-root:first-child {
+    color: #f5f7fa !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+}
+
+/* Panel descriptions */
+.spectra-finance-page
+    > .MuiPaper-root:has(> .MuiTableContainer-root)
+    > .MuiBox-root:first-child
+    .MuiTypography-root:nth-child(2) {
+    margin-top: 4px !important;
+    color: #8491a2 !important;
+    font-size: 10.5px !important;
+    line-height: 1.45 !important;
+}
+
+/* Finance register tables */
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root {
+    width: 100%;
+    overflow-x: auto;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: rgba(8, 15, 24, 0.42);
+    scrollbar-color:
+        rgba(255, 116, 23, 0.42)
+        rgba(15, 23, 34, 0.5);
+    scrollbar-width: thin;
+}
+
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root::-webkit-scrollbar-track {
+    background: rgba(15, 23, 34, 0.5);
+}
+
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: rgba(255, 116, 23, 0.42);
+}
+
+/* Register action buttons */
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root
+    .MuiButton-root {
+    min-height: 30px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 10.5px;
+    font-weight: 750;
+}
+
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root
+    .MuiIconButton-root {
+    width: 32px;
+    height: 30px;
+    border-radius: 8px;
+}
+
+/* Clear empty-state presentation */
+.spectra-finance-page
+    > .MuiPaper-root
+    > .MuiTableContainer-root
+    .MuiTableBody-root
+    .MuiTableRow-root:only-child
+    .MuiTableCell-root[colspan] {
+    height: 90px;
+    color: #738195 !important;
+    font-size: 11.5px;
+}
+
+/* Responsive Finance panels */
+@media (max-width: 760px) {
+    .spectra-finance-page > .MuiPaper-root {
+        margin-top: 16px !important;
+        border-radius: 12px !important;
+    }
+
+    .spectra-finance-page
+        > .MuiPaper-root:not(:has(> .MuiTableContainer-root)) {
+        padding: 14px !important;
+    }
+
+    .spectra-finance-page
+        > .MuiPaper-root:has(> .MuiTableContainer-root)
+        > .MuiBox-root:first-child {
+        padding: 12px 14px !important;
+    }
+}
+
+/* SPECTRA_PHASE2C2_FINANCE_PANELS_END */

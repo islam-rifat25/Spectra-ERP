@@ -1,0 +1,526 @@
+.spectra-approval-page {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+
+    padding-bottom: 36px;
+}
+
+
+.spectra-business-approval-section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 4px;
+}
+
+
+.spectra-business-approval-summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: min(100%, 280px);
+    padding: 14px 16px;
+    border: 1px solid rgba(55, 199, 255, 0.24);
+    border-radius: 14px;
+    color: #37c7ff;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 36, 51, 0.72),
+            rgba(8, 15, 24, 0.94)
+        );
+}
+
+
+.spectra-business-approval-summary small {
+    display: block;
+    color: #8f99a6;
+    font-size: 10px;
+}
+
+
+.spectra-business-approval-summary strong {
+    display: block;
+    margin-top: 2px;
+    color: #fff;
+    font-size: 22px;
+}
+
+
+.spectra-approval-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 18px;
+}
+
+
+.spectra-approval-eyebrow.MuiTypography-root {
+    color: #FF7F1A;
+
+    font-size: 9px;
+    font-weight: 750;
+
+    letter-spacing: 1.2px;
+}
+
+
+.spectra-approval-title.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #FFFFFF;
+
+    font-size: 27px;
+    font-weight: 720;
+}
+
+
+.spectra-approval-subtitle.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #8F99A6;
+
+    font-size: 11px;
+}
+
+
+.spectra-approval-refresh.MuiButton-root {
+    color: #FFFFFF;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.12);
+
+    border-radius: 11px;
+
+    background:
+        rgba(255,255,255,0.045);
+
+    text-transform: none;
+}
+
+
+.spectra-approval-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0,260px)
+        );
+
+    gap: 12px;
+}
+
+
+.spectra-approval-stat.MuiPaper-root {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 16px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.13);
+
+    border-radius: 15px;
+
+    color: #FF7F1A;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(31,41,54,0.46),
+            rgba(9,15,22,0.29)
+        );
+
+    backdrop-filter:
+        blur(28px)
+        saturate(165%);
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.11),
+        0 16px 35px
+            rgba(0,0,0,0.18);
+}
+
+
+.spectra-approval-stat
+.MuiTypography-root {
+    color: #929CA8;
+
+    font-size: 10px;
+}
+
+
+.spectra-approval-stat strong {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #FFFFFF;
+
+    font-size: 21px;
+}
+
+
+.spectra-approval-panel.MuiPaper-root {
+    position: relative;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.13);
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30,40,52,0.42),
+            rgba(8,14,21,0.28)
+        );
+
+    backdrop-filter:
+        blur(32px)
+        saturate(170%);
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.12),
+        0 22px 50px
+            rgba(0,0,0,0.22);
+}
+
+
+.spectra-approval-panel.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            118deg,
+            rgba(255,255,255,0.12),
+            rgba(255,255,255,0.035)
+                13%,
+            transparent 29%
+        );
+}
+
+
+.spectra-approval-panel
+.MuiTableCell-root {
+    position: relative;
+
+    color: #B8C0CA;
+
+    border-color:
+        rgba(255,255,255,0.06);
+
+    font-size: 10px;
+}
+
+
+.spectra-approval-panel
+.MuiTableCell-head {
+    color: #8C96A2;
+
+    background:
+        rgba(10,16,23,0.62);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+}
+
+
+.spectra-approval-name.MuiTypography-root {
+    color: #FFFFFF;
+
+    font-size: 11px;
+    font-weight: 650;
+}
+
+
+.spectra-approval-username.MuiTypography-root,
+.spectra-approval-contact.MuiTypography-root {
+    color: #7F8995;
+
+    font-size: 9px;
+}
+
+
+.spectra-approval-pending.MuiChip-root {
+    color: #FF9A47;
+
+    border:
+        1px solid
+        rgba(255,126,28,0.24);
+
+    background:
+        rgba(255,106,0,0.09);
+
+    font-size: 8px;
+}
+
+
+.spectra-approval-role {
+    min-width: 135px;
+}
+
+
+.spectra-approval-designation {
+    min-width: 175px;
+}
+
+
+.spectra-approval-role
+.MuiOutlinedInput-root,
+.spectra-approval-designation
+.MuiOutlinedInput-root {
+    color: #FFFFFF;
+
+    background:
+        rgba(255,255,255,0.035);
+
+    border-radius: 9px;
+}
+
+
+.spectra-approval-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 7px;
+}
+
+
+.spectra-approval-approve.MuiButton-root {
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF821F,
+            #FF5D00
+        );
+
+    text-transform: none;
+}
+
+
+.spectra-approval-reject.MuiButton-root {
+    color: #FF7570;
+
+    border:
+        1px solid
+        rgba(255,93,87,0.22);
+
+    background:
+        rgba(255,93,87,0.06);
+
+    text-transform: none;
+}
+
+
+.spectra-approval-empty {
+    min-height: 220px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    color: #4CD98E;
+}
+
+
+.spectra-approval-empty
+.MuiTypography-root {
+    color: #7F8995;
+
+    font-size: 11px;
+}
+/* CUSTOMER APPROVAL WORKFLOW UI */
+
+.spectra-customer-approval-section {
+    margin-top: 28px;
+}
+
+.spectra-customer-approval-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 16px;
+}
+
+.spectra-customer-approval-kicker {
+    color: #ff6a00 !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.1px !important;
+}
+
+.spectra-customer-approval-title {
+    margin-top: 4px !important;
+    color: #ffffff !important;
+    font-size: 21px !important;
+    font-weight: 750 !important;
+}
+
+.spectra-customer-approval-copy {
+    margin-top: 5px !important;
+    color: #8b949e !important;
+    font-size: 13px !important;
+}
+
+.spectra-customer-approval-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.spectra-customer-approval-stat.MuiPaper-root {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 16px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.055),
+            rgba(255,255,255,0.018)
+        );
+
+    color: #c9cdd3;
+}
+
+.spectra-customer-approval-stat > svg {
+    color: #ff6a00;
+}
+
+.spectra-customer-approval-stat.danger > svg {
+    color: #ef4444;
+}
+
+.spectra-customer-approval-stat span {
+    display: block;
+    color: #8b949e;
+    font-size: 12px;
+}
+
+.spectra-customer-approval-stat strong {
+    display: block;
+    margin-top: 2px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.spectra-customer-approval-panel.MuiPaper-root {
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.08);
+
+    border-radius: 16px;
+
+    background:
+        rgba(17,22,29,0.92);
+}
+
+.spectra-customer-request-chip.MuiChip-root {
+    font-weight: 800;
+    letter-spacing: 0.25px;
+}
+
+.spectra-customer-request-chip.add.MuiChip-root {
+    color: #ffb06f;
+    background: rgba(255,106,0,0.12);
+}
+
+.spectra-customer-request-chip.edit.MuiChip-root {
+    color: #93c5fd;
+    background: rgba(59,130,246,0.12);
+}
+
+.spectra-customer-request-chip.delete.MuiChip-root {
+    color: #fca5a5;
+    background: rgba(239,68,68,0.12);
+}
+
+.spectra-customer-request-id {
+    margin-top: 6px !important;
+    color: #717b87 !important;
+    font-size: 11px !important;
+}
+
+.spectra-customer-change-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 210px;
+    max-width: 320px;
+}
+
+.spectra-customer-change-line {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 8px;
+
+    font-size: 11.5px;
+}
+
+.spectra-customer-change-line span {
+    color: #7f8995;
+}
+
+.spectra-customer-change-line strong {
+    overflow: hidden;
+
+    color: #d7dce2;
+    font-weight: 600;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.spectra-customer-change-more {
+    color: #ff8a33 !important;
+    font-size: 11px !important;
+}
+
+@media (max-width: 1000px) {
+
+    .spectra-customer-approval-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .spectra-customer-approval-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

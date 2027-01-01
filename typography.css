@@ -1,0 +1,97 @@
+/* ============================================================
+   SPECTRA ERP - GLOBAL TYPOGRAPHY
+   ============================================================ */
+
+:root {
+    --spectra-font:
+        "Segoe UI Variable Text",
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+
+html,
+body,
+#root,
+button,
+input,
+textarea,
+select,
+label,
+table,
+th,
+td,
+span,
+div,
+p,
+a {
+    font-family: var(--spectra-font) !important;
+
+    font-stretch: normal !important;
+
+    font-kerning: normal;
+
+    font-feature-settings:
+        "kern" 1,
+        "liga" 1;
+}
+
+
+.MuiTypography-root,
+.MuiButton-root,
+.MuiInputBase-root,
+.MuiInputBase-input,
+.MuiFormLabel-root,
+.MuiMenuItem-root,
+.MuiTableCell-root,
+.MuiChip-root,
+.MuiTooltip-tooltip {
+    font-family: var(--spectra-font) !important;
+
+    font-stretch: normal !important;
+}
+
+
+/* Normal text should not look horizontally stretched */
+
+.MuiTypography-root,
+button,
+input,
+textarea,
+select {
+    letter-spacing: 0 !important;
+}
+
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.spectra-panel-title,
+.spectra-target-welcome-title {
+    font-family: var(--spectra-font) !important;
+
+    font-stretch: normal !important;
+
+    letter-spacing: -0.018em !important;
+}
+
+
+/* Buttons remain sharp and compact */
+
+.MuiButton-root {
+    letter-spacing: -0.005em !important;
+}
+
+
+/* Inputs */
+
+.MuiInputBase-input {
+    letter-spacing: 0 !important;
+}

@@ -1,0 +1,279 @@
+﻿
+/* ============================================================
+   SPECTRA PRAYER FORCE FINAL
+   Loaded AFTER dashboard.css
+============================================================ */
+
+
+/* ============================================================
+   1. ALL PRAYER NAMES = WHITE
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row
+.spectra-exec-prayer-name.MuiTypography-root {
+
+    color: #FFFFFF !important;
+
+    opacity: 1 !important;
+
+    text-shadow: none !important;
+}
+
+
+/* ============================================================
+   2. ALL PRAYER TIMES = WHITE BY DEFAULT
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row
+.spectra-exec-prayer-time.MuiTypography-root {
+
+    color: #FFFFFF !important;
+
+    opacity: 1 !important;
+
+    font-weight: 900 !important;
+
+    text-shadow: none !important;
+}
+
+
+/* ============================================================
+   3. ALL PRAYER ICON BOXES = NEUTRAL
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon {
+
+    color: #FFFFFF !important;
+
+    border-color:
+        rgba(148,163,184,0.20) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.055),
+            rgba(255,255,255,0.018)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,0.045) !important;
+}
+
+
+/* icon glyph itself */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon
+.MuiSvgIcon-root,
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon
+svg {
+
+    color: #FFFFFF !important;
+
+    fill: currentColor !important;
+}
+
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon
+svg path {
+
+    fill: currentColor !important;
+}
+
+
+/* ============================================================
+   4. NORMAL ROWS
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row:not(.active) {
+
+    border-color:
+        rgba(148,163,184,0.14) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(16,28,41,0.94),
+            rgba(9,19,30,0.97)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,0.018) !important;
+}
+
+
+/* ============================================================
+   5. ACTIVE / NEXT PRAYER ROW
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row.active {
+
+    border-color:
+        rgba(255,122,26,0.30) !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,122,26,0.075),
+            rgba(13,25,38,0.97) 38%,
+            rgba(9,19,30,0.98)
+        ) !important;
+
+    box-shadow:
+        inset 3px 0 0
+            #FF7A1A,
+        inset 0 1px 0
+            rgba(255,255,255,0.025),
+        0 0 15px
+            rgba(255,122,26,0.035) !important;
+}
+
+
+/* ============================================================
+   6. ACTIVE PRAYER NAME STILL WHITE
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-name.MuiTypography-root {
+
+    color: #FFFFFF !important;
+
+    text-shadow: none !important;
+}
+
+
+/* ============================================================
+   7. ACTIVE PRAYER ICON STILL WHITE
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon {
+
+    color: #FFFFFF !important;
+
+    border-color:
+        rgba(255,255,255,0.18) !important;
+
+    background:
+        rgba(255,255,255,0.045) !important;
+}
+
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon
+.MuiSvgIcon-root,
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon
+svg {
+
+    color: #FFFFFF !important;
+
+    fill: currentColor !important;
+}
+
+
+/* ============================================================
+   8. ONLY ACTIVE / NEXT PRAYER TIME = ORANGE
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-prayer-list
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-time.MuiTypography-root {
+
+    color: #FF8A38 !important;
+
+    font-weight: 950 !important;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,122,26,0.18) !important;
+}
+
+
+/* ============================================================
+   9. NEXT PRAYER BADGE
+============================================================ */
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-next-prayer {
+
+    border-color:
+        rgba(255,122,26,0.55) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.17),
+            rgba(255,122,26,0.05)
+        ) !important;
+}
+
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-next-prayer
+.MuiTypography-root {
+
+    color: #FF9A52 !important;
+}
+
+
+html body #root
+.spectra-exec-prayer-panel
+.spectra-exec-next-prayer
+strong {
+
+    color: #FFFFFF !important;
+}
+
+
+/* ============================================================
+   SPECTRA PRAYER FORCE FINAL END
+============================================================ */
+

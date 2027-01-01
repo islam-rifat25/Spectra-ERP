@@ -1,0 +1,2593 @@
+.spectra-crm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    padding-top: 4px;
+    padding-bottom: 40px;
+
+    font-family:
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+
+/* ============================================================
+   HEADING
+============================================================ */
+
+.spectra-crm-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.spectra-crm-eyebrow.MuiTypography-root {
+    color: #FF7F1A;
+
+    font-size: 9px;
+    font-weight: 750;
+
+    letter-spacing: 1.2px;
+}
+
+.spectra-crm-title.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #FFFFFF;
+
+    font-size: 27px;
+    font-weight: 720;
+
+    letter-spacing: -0.4px;
+}
+
+.spectra-crm-subtitle.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #8E98A5;
+
+    font-size: 12px;
+}
+
+.spectra-crm-add-button.MuiButton-root {
+    min-width: 145px;
+    height: 42px;
+
+    border-radius: 11px;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF7F1A,
+            #FF5F00
+        );
+
+    box-shadow:
+        0 12px 28px rgba(255,106,0,0.20),
+        0 0 20px rgba(255,106,0,0.08);
+
+    font-size: 11px;
+    font-weight: 650;
+
+    text-transform: none;
+}
+
+
+/* ============================================================
+   STAT CARDS
+============================================================ */
+
+.spectra-crm-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            5,
+            minmax(0, 1fr)
+        );
+
+    gap: 10px;
+}
+
+.spectra-crm-stat.MuiPaper-root {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 88px;
+
+    padding: 13px;
+
+    overflow: hidden;
+
+    border:
+        1px solid rgba(255,255,255,0.10);
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(29,38,49,0.72),
+            rgba(10,16,23,0.62)
+        );
+
+    backdrop-filter:
+        blur(26px)
+        saturate(150%);
+
+    -webkit-backdrop-filter:
+        blur(26px)
+        saturate(150%);
+
+    box-shadow:
+        0 14px 32px rgba(0,0,0,0.20),
+        inset 0 1px 0 rgba(255,255,255,0.07);
+}
+
+.spectra-crm-stat.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            115deg,
+            rgba(255,255,255,0.13),
+            rgba(255,255,255,0.035) 12%,
+            transparent 28%
+        );
+}
+
+.spectra-crm-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    flex: 0 0 auto;
+
+    border-radius: 11px;
+
+    border:
+        1px solid currentColor;
+}
+
+.spectra-crm-stat-icon svg {
+    font-size: 21px;
+}
+
+.spectra-crm-stat.neutral
+.spectra-crm-stat-icon {
+    color: #7EAFFF;
+}
+
+.spectra-crm-stat.success
+.spectra-crm-stat-icon {
+    color: #3DDC84;
+}
+
+.spectra-crm-stat.danger
+.spectra-crm-stat-icon {
+    color: #FF5D57;
+}
+
+.spectra-crm-stat.orange
+.spectra-crm-stat-icon {
+    color: #FF7614;
+}
+
+.spectra-crm-stat-label.MuiTypography-root {
+    color: #9DA7B3;
+
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.spectra-crm-stat-value.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #FFFFFF;
+
+    font-size: 20px;
+    font-weight: 720;
+
+    line-height: 1;
+}
+
+.spectra-crm-stat.success
+.spectra-crm-stat-value.MuiTypography-root {
+    color: #3DDC84;
+}
+
+.spectra-crm-stat.danger
+.spectra-crm-stat-value.MuiTypography-root {
+    color: #FF5D57;
+}
+
+
+/* ============================================================
+   MAIN PANEL
+============================================================ */
+
+.spectra-crm-panel.MuiPaper-root {
+    position: relative;
+
+    overflow: hidden;
+
+    border:
+        1px solid rgba(255,255,255,0.11);
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(27,36,47,0.74),
+            rgba(10,16,23,0.65)
+        );
+
+    backdrop-filter:
+        blur(28px)
+        saturate(150%);
+
+    -webkit-backdrop-filter:
+        blur(28px)
+        saturate(150%);
+
+    box-shadow:
+        0 18px 42px rgba(0,0,0,0.22),
+        inset 0 1px 0 rgba(255,255,255,0.07);
+}
+
+.spectra-crm-panel.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            116deg,
+            rgba(255,255,255,0.10),
+            rgba(255,255,255,0.025) 12%,
+            transparent 27%
+        );
+}
+
+
+/* ============================================================
+   TOOLBAR
+============================================================ */
+
+.spectra-crm-toolbar {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.065);
+}
+
+.spectra-crm-search {
+    width: min(420px, 40%);
+}
+
+.spectra-crm-filter {
+    width: 155px;
+}
+
+.spectra-crm
+.MuiOutlinedInput-root {
+    color: #FFFFFF;
+
+    border-radius: 10px;
+
+    background:
+        rgba(255,255,255,0.032);
+}
+
+.spectra-crm
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(255,255,255,0.09);
+}
+
+.spectra-crm
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(255,106,0,0.30);
+}
+
+.spectra-crm
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #FF6A00;
+}
+
+.spectra-crm-result-count.MuiTypography-root {
+    margin-left: auto;
+
+    color: #7F8996;
+
+    font-size: 10px;
+}
+
+
+/* ============================================================
+   TABLE
+============================================================ */
+
+.spectra-crm-table-container {
+    position: relative;
+    z-index: 1;
+
+    max-height: 530px;
+}
+
+.spectra-crm-table
+.MuiTableCell-root {
+    border-color:
+        rgba(255,255,255,0.055);
+
+    color: #B9C1CB;
+
+    font-size: 11px;
+}
+
+.spectra-crm-table
+.MuiTableCell-head {
+    color: #8993A0;
+
+    background:
+        rgba(13,19,26,0.94);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 0.45px;
+
+    text-transform: uppercase;
+}
+
+.spectra-crm-table
+.MuiTableRow-root:hover {
+    background:
+        rgba(255,255,255,0.018);
+}
+
+.spectra-crm-customer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.spectra-crm-customer-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    border:
+        1px solid rgba(255,106,0,0.28);
+
+    border-radius: 10px;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FF7F1A,
+            #FF5C00
+        );
+
+    font-size: 11px;
+    font-weight: 750;
+
+    box-shadow:
+        0 0 18px rgba(255,106,0,0.10);
+}
+
+.spectra-crm-customer-name.MuiTypography-root {
+    color: #F4F6F8;
+
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.spectra-crm-customer-code.MuiTypography-root {
+    margin-top: 2px;
+
+    color: #737E8B;
+
+    font-size: 8px;
+}
+
+.spectra-crm-income.MuiTableCell-root {
+    color: #3DDC84;
+
+    font-weight: 700;
+}
+
+.spectra-crm-due.MuiTableCell-root {
+    color: #FF5D57;
+
+    font-weight: 700;
+}
+
+.spectra-crm-status.MuiChip-root {
+    height: 23px;
+
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.spectra-crm-status.active.MuiChip-root {
+    color: #55E899;
+
+    border:
+        1px solid rgba(61,220,132,0.20);
+
+    background:
+        rgba(61,220,132,0.09);
+}
+
+.spectra-crm-status.inactive.MuiChip-root {
+    color: #FF7772;
+
+    border:
+        1px solid rgba(255,93,87,0.20);
+
+    background:
+        rgba(255,93,87,0.08);
+}
+
+
+/* ============================================================
+   EMPTY STATE
+============================================================ */
+
+.spectra-crm-empty-cell.MuiTableCell-root {
+    height: 250px;
+}
+
+.spectra-crm-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.spectra-crm-empty > svg {
+    color: #55606E;
+
+    font-size: 38px;
+}
+
+.spectra-crm-empty-title.MuiTypography-root {
+    margin-top: 10px;
+
+    color: #CBD2DA;
+
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.spectra-crm-empty-copy.MuiTypography-root {
+    margin-top: 4px;
+
+    color: #687482;
+
+    font-size: 10px;
+}
+
+
+/* ============================================================
+   DIALOG
+============================================================ */
+
+.spectra-crm-dialog
+.MuiDialog-paper {
+    border:
+        1px solid rgba(255,255,255,0.12);
+
+    border-radius: 18px;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(25,33,43,0.97),
+            rgba(9,14,20,0.97)
+        );
+
+    box-shadow:
+        0 35px 90px rgba(0,0,0,0.60),
+        inset 0 1px 0 rgba(255,255,255,0.07);
+}
+
+.spectra-crm-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 14px;
+
+    padding-top: 8px;
+}
+
+.spectra-crm-form-wide {
+    grid-column: 1 / -1;
+}
+
+.spectra-crm-dialog
+.MuiInputLabel-root {
+    color: #8F99A6;
+}
+
+.spectra-crm-dialog
+.MuiOutlinedInput-root {
+    color: #FFFFFF;
+
+    background:
+        rgba(255,255,255,0.025);
+}
+
+.spectra-crm-alert {
+    border-radius: 11px;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1300px) {
+
+    .spectra-crm-stats {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+
+    .spectra-crm-stats {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .spectra-crm-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .spectra-crm-search {
+        width: 100%;
+    }
+
+    .spectra-crm-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spectra-crm-form-wide {
+        grid-column: auto;
+    }
+}
+/* ============================================================
+   CRM ULTRA GLASS POLISH
+   ============================================================ */
+
+
+/* ------------------------------------------------------------
+   TRANSPARENT STAT CARDS
+   ------------------------------------------------------------ */
+
+.spectra-crm-stat.MuiPaper-root {
+    position: relative;
+    isolation: isolate;
+
+    border:
+        1px solid rgba(255,255,255,0.13) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(36,47,60,0.42),
+            rgba(10,16,23,0.25)
+        ) !important;
+
+    backdrop-filter:
+        blur(30px)
+        saturate(165%) !important;
+
+    -webkit-backdrop-filter:
+        blur(30px)
+        saturate(165%) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        inset 0 -1px 0 rgba(255,255,255,0.025),
+        0 18px 40px rgba(0,0,0,0.18),
+        0 0 30px rgba(255,106,0,0.025) !important;
+}
+
+.spectra-crm-stat.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            118deg,
+            rgba(255,255,255,0.20) 0%,
+            rgba(255,255,255,0.075) 10%,
+            rgba(255,255,255,0.018) 20%,
+            transparent 35%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.075),
+            transparent 38%
+        ) !important;
+}
+
+.spectra-crm-stat.MuiPaper-root::after {
+    content: "";
+
+    position: absolute;
+
+    top: -55%;
+    left: -18%;
+
+    width: 58%;
+    height: 200%;
+
+    z-index: -1;
+    pointer-events: none;
+
+    transform:
+        rotate(20deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,0.085),
+            transparent
+        );
+
+    filter: blur(6px);
+
+    opacity: 0.72;
+}
+
+
+/* ------------------------------------------------------------
+   MAIN CUSTOMER TABLE GLASS
+   ------------------------------------------------------------ */
+
+.spectra-crm-panel.MuiPaper-root {
+    position: relative;
+    isolation: isolate;
+
+    border:
+        1px solid rgba(255,255,255,0.14) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(32,42,54,0.40),
+            rgba(8,14,20,0.24)
+        ) !important;
+
+    backdrop-filter:
+        blur(32px)
+        saturate(170%) !important;
+
+    -webkit-backdrop-filter:
+        blur(32px)
+        saturate(170%) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.13),
+        inset 0 -1px 0 rgba(255,255,255,0.025),
+        0 24px 55px rgba(0,0,0,0.22),
+        0 0 42px rgba(255,106,0,0.025) !important;
+}
+
+.spectra-crm-panel.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            112deg,
+            rgba(255,255,255,0.18) 0%,
+            rgba(255,255,255,0.060) 9%,
+            transparent 26%
+        ),
+        radial-gradient(
+            circle at 78% 0%,
+            rgba(255,255,255,0.07),
+            transparent 24%
+        ) !important;
+}
+
+.spectra-crm-panel.MuiPaper-root::after {
+    content: "";
+
+    position: absolute;
+
+    top: -110px;
+    left: 32%;
+
+    width: 260px;
+    height: 150px;
+
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        rgba(255,255,255,0.095);
+
+    filter:
+        blur(38px);
+
+    transform:
+        rotate(-8deg);
+
+    opacity: 0.58;
+}
+
+
+/* ------------------------------------------------------------
+   INPUTS / FILTERS GLASS
+   ------------------------------------------------------------ */
+
+.spectra-crm .MuiOutlinedInput-root {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.050),
+            rgba(255,255,255,0.018)
+        ) !important;
+
+    backdrop-filter:
+        blur(18px)
+        saturate(150%);
+
+    -webkit-backdrop-filter:
+        blur(18px)
+        saturate(150%);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.055);
+}
+
+
+/* ------------------------------------------------------------
+   ADD CUSTOMER - WHITER PREMIUM BUTTON
+   ------------------------------------------------------------ */
+
+.spectra-crm-add-button.MuiButton-root {
+    color: #0B0F14 !important;
+
+    border:
+        1px solid rgba(255,255,255,0.95) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F5F6F8 48%,
+            #E3E6EA 100%
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,1),
+        0 12px 30px rgba(0,0,0,0.26),
+        0 0 22px rgba(255,255,255,0.10) !important;
+
+    font-weight: 700 !important;
+
+    transition:
+        transform 160ms ease,
+        box-shadow 160ms ease,
+        background 160ms ease !important;
+}
+
+.spectra-crm-add-button.MuiButton-root:hover {
+    transform:
+        translateY(-2px);
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF,
+            #FFFFFF
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,1),
+        0 16px 34px rgba(0,0,0,0.30),
+        0 0 30px rgba(255,255,255,0.16) !important;
+}
+
+.spectra-crm-add-button.MuiButton-root .MuiSvgIcon-root {
+    color: #FF6A00 !important;
+}
+
+
+/* ------------------------------------------------------------
+   CUSTOMER TABLE HEADER TRANSPARENCY
+   ------------------------------------------------------------ */
+
+.spectra-crm-table
+.MuiTableCell-head {
+    background:
+        rgba(12,18,25,0.67) !important;
+
+    backdrop-filter:
+        blur(22px)
+        saturate(150%);
+
+    -webkit-backdrop-filter:
+        blur(22px)
+        saturate(150%);
+}
+
+
+/* ------------------------------------------------------------
+   DIALOG GLASS
+   ------------------------------------------------------------ */
+
+.spectra-crm-dialog
+.MuiDialog-paper {
+    border:
+        1px solid rgba(255,255,255,0.16) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(31,40,52,0.82),
+            rgba(8,13,19,0.74)
+        ) !important;
+
+    backdrop-filter:
+        blur(34px)
+        saturate(170%);
+
+    -webkit-backdrop-filter:
+        blur(34px)
+        saturate(170%);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        0 35px 90px rgba(0,0,0,0.62) !important;
+}
+
+/* ADD CUSTOMER BUTTON - ORANGE WITH WHITE TEXT */
+
+.spectra-crm-add-button.MuiButton-root {
+    color: #FFFFFF !important;
+
+    border:
+        1px solid rgba(255,140,55,0.72) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF7F1A 0%,
+            #FF6A00 52%,
+            #F45500 100%
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.24),
+        0 12px 30px rgba(255,106,0,0.24),
+        0 0 24px rgba(255,106,0,0.13) !important;
+
+    font-weight: 700 !important;
+}
+
+.spectra-crm-add-button.MuiButton-root .MuiSvgIcon-root {
+    color: #FFFFFF !important;
+}
+
+.spectra-crm-add-button.MuiButton-root:hover {
+    color: #FFFFFF !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF8A26 0%,
+            #FF7210 50%,
+            #FF5D00 100%
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.30),
+        0 15px 34px rgba(255,106,0,0.30),
+        0 0 30px rgba(255,106,0,0.18) !important;
+}
+
+/* ============================================================
+   CUSTOMER EDIT / DELETE ACTIONS
+   ============================================================ */
+
+.spectra-crm-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+}
+
+
+.spectra-crm-action.MuiIconButton-root {
+    width: 31px;
+    height: 31px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.09);
+
+    border-radius: 8px;
+
+    color: #AAB3BE;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    transition:
+        background 120ms ease,
+        border-color 120ms ease,
+        color 120ms ease;
+}
+
+
+.spectra-crm-action.MuiIconButton-root
+.MuiSvgIcon-root {
+    font-size: 16px;
+}
+
+
+.spectra-crm-action.edit.MuiIconButton-root:hover {
+    color: #FF9B48;
+
+    border-color:
+        rgba(255,106,0,0.32);
+
+    background:
+        rgba(255,106,0,0.08);
+}
+
+
+.spectra-crm-action.delete.MuiIconButton-root:hover {
+    color: #FF7070;
+
+    border-color:
+        rgba(255,80,80,0.30);
+
+    background:
+        rgba(255,80,80,0.07);
+}
+
+
+.spectra-crm-action.Mui-disabled {
+    opacity: 0.30;
+}
+
+
+.spectra-crm-delete-dialog
+.MuiDialog-paper {
+    min-width: 430px;
+
+    max-width:
+        calc(100vw - 32px);
+}
+
+
+.spectra-crm-delete-warning {
+    margin-top: 16px;
+}
+
+
+@media (max-width: 600px) {
+
+    .spectra-crm-delete-dialog
+    .MuiDialog-paper {
+        min-width: 0;
+    }
+}
+
+
+/* ============================================================
+   CUSTOMER AUDIT USERS
+============================================================ */
+
+.spectra-crm-audit-user {
+    min-width: 115px;
+
+    color: #cbd3dc !important;
+
+    font-size: 11.5px !important;
+    font-weight: 600 !important;
+
+    white-space: nowrap;
+}
+
+
+/* SPECTRA CRM MODULE NORMALIZATION START */
+
+/* ============================================================
+   SPECTRA CRM ? MATCH MAIN ERP DESIGN SYSTEM
+============================================================ */
+
+.spectra-crm {
+    --crm-bg:
+        #0D141C;
+
+    --crm-surface:
+        #101821;
+
+    --crm-surface-2:
+        #121C27;
+
+    --crm-border:
+        rgba(148, 163, 184, 0.16);
+
+    --crm-border-soft:
+        rgba(148, 163, 184, 0.10);
+
+    --crm-text:
+        #F1F5F9;
+
+    --crm-text-secondary:
+        #CBD5E1;
+
+    --crm-muted:
+        #8B98A7;
+
+    --crm-orange:
+        #F97316;
+
+    --crm-orange-hover:
+        #FB923C;
+
+    --crm-green:
+        #10B981;
+
+    --crm-red:
+        #EF4444;
+
+    color:
+        var(--crm-text);
+
+    font-family:
+        var(
+            --spectra-font,
+            "Segoe UI Variable",
+            "Segoe UI",
+            Arial,
+            sans-serif
+        ) !important;
+}
+
+
+/* ------------------------------------------------------------
+   FORCE SAME FONT THROUGH MUI COMPONENTS
+------------------------------------------------------------ */
+
+.spectra-crm .MuiTypography-root,
+.spectra-crm .MuiButton-root,
+.spectra-crm .MuiInputBase-root,
+.spectra-crm .MuiInputLabel-root,
+.spectra-crm .MuiMenuItem-root,
+.spectra-crm .MuiTableCell-root,
+.spectra-crm .MuiChip-root,
+.spectra-crm .MuiFormLabel-root {
+    font-family:
+        var(
+            --spectra-font,
+            "Segoe UI Variable",
+            "Segoe UI",
+            Arial,
+            sans-serif
+        ) !important;
+}
+
+
+/* ============================================================
+   PAGE HEADING
+============================================================ */
+
+.spectra-crm-eyebrow.MuiTypography-root {
+    color:
+        var(--crm-orange) !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.2 !important;
+
+    letter-spacing:
+        0.65px !important;
+}
+
+
+.spectra-crm-title.MuiTypography-root {
+    margin-top:
+        5px !important;
+
+    color:
+        #F8FAFC !important;
+
+    font-size:
+        28px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.12 !important;
+
+    letter-spacing:
+        -0.45px !important;
+}
+
+
+.spectra-crm-subtitle.MuiTypography-root {
+    margin-top:
+        6px !important;
+
+    color:
+        #8F9BA8 !important;
+
+    font-size:
+        12px !important;
+
+    font-weight:
+        450 !important;
+
+    line-height:
+        1.45 !important;
+}
+
+
+/* ============================================================
+   ADD CUSTOMER BUTTON
+============================================================ */
+
+.spectra-crm-add-button.MuiButton-root {
+    min-width:
+        142px !important;
+
+    height:
+        40px !important;
+
+    padding:
+        0 18px !important;
+
+    border:
+        1px solid rgba(249, 115, 22, 0.60) !important;
+
+    border-radius:
+        10px !important;
+
+    color:
+        #FFFFFF !important;
+
+    background:
+        #F97316 !important;
+
+    box-shadow:
+        0 8px 20px rgba(249, 115, 22, 0.20) !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        700 !important;
+
+    text-transform:
+        none !important;
+}
+
+
+.spectra-crm-add-button.MuiButton-root:hover {
+    background:
+        #FB7C20 !important;
+
+    border-color:
+        #FB923C !important;
+
+    box-shadow:
+        0 10px 24px rgba(249, 115, 22, 0.28) !important;
+}
+
+
+.spectra-crm-add-button
+.MuiSvgIcon-root {
+    font-size:
+        17px !important;
+}
+
+
+/* ============================================================
+   KPI CARDS
+============================================================ */
+
+.spectra-crm-stats {
+    gap:
+        10px !important;
+}
+
+
+.spectra-crm-stat.MuiPaper-root {
+    min-height:
+        82px !important;
+
+    padding:
+        14px !important;
+
+    gap:
+        12px !important;
+
+    border:
+        1px solid var(--crm-border) !important;
+
+    border-radius:
+        12px !important;
+
+    color:
+        var(--crm-text) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            #151E29 0%,
+            #101720 100%
+        ) !important;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255,255,255,0.025) !important;
+
+    backdrop-filter:
+        none !important;
+
+    -webkit-backdrop-filter:
+        none !important;
+}
+
+
+/* remove the bright glass glare */
+.spectra-crm-stat.MuiPaper-root::before {
+    opacity:
+        0.20 !important;
+}
+
+
+.spectra-crm-stat-icon {
+    width:
+        38px !important;
+
+    height:
+        38px !important;
+
+    border-radius:
+        9px !important;
+
+    background:
+        rgba(255,255,255,0.018) !important;
+}
+
+
+.spectra-crm-stat-icon svg {
+    font-size:
+        19px !important;
+}
+
+
+.spectra-crm-stat.neutral
+.spectra-crm-stat-icon {
+    color:
+        #60A5FA !important;
+}
+
+
+.spectra-crm-stat.success
+.spectra-crm-stat-icon {
+    color:
+        #10B981 !important;
+}
+
+
+.spectra-crm-stat.danger
+.spectra-crm-stat-icon {
+    color:
+        #EF4444 !important;
+}
+
+
+.spectra-crm-stat.orange
+.spectra-crm-stat-icon {
+    color:
+        #F97316 !important;
+}
+
+
+.spectra-crm-stat-label.MuiTypography-root {
+    color:
+        #8F9BA8 !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        550 !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+.spectra-crm-stat-value.MuiTypography-root {
+    margin-top:
+        4px !important;
+
+    color:
+        #F8FAFC !important;
+
+    font-size:
+        19px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.05 !important;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+.spectra-crm-stat.success
+.spectra-crm-stat-value.MuiTypography-root {
+    color:
+        #10B981 !important;
+}
+
+
+.spectra-crm-stat.danger
+.spectra-crm-stat-value.MuiTypography-root {
+    color:
+        #EF4444 !important;
+}
+
+
+/* ============================================================
+   MAIN CUSTOMER TABLE PANEL
+============================================================ */
+
+.spectra-crm-panel.MuiPaper-root {
+    border:
+        1px solid var(--crm-border) !important;
+
+    border-radius:
+        14px !important;
+
+    background:
+        #101720 !important;
+
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.18) !important;
+
+    backdrop-filter:
+        none !important;
+
+    -webkit-backdrop-filter:
+        none !important;
+}
+
+
+.spectra-crm-panel.MuiPaper-root::before {
+    display:
+        none !important;
+}
+
+
+/* ============================================================
+   SEARCH + FILTER TOOLBAR
+============================================================ */
+
+.spectra-crm-toolbar {
+    padding:
+        12px !important;
+
+    gap:
+        10px !important;
+
+    border-bottom:
+        1px solid var(--crm-border-soft) !important;
+
+    background:
+        #111A24 !important;
+}
+
+
+.spectra-crm
+.MuiOutlinedInput-root {
+    min-height:
+        38px;
+
+    color:
+        #E2E8F0 !important;
+
+    border-radius:
+        9px !important;
+
+    background:
+        #172230 !important;
+}
+
+
+.spectra-crm
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(148, 163, 184, 0.14) !important;
+}
+
+
+.spectra-crm
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(249, 115, 22, 0.42) !important;
+}
+
+
+.spectra-crm
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        #F97316 !important;
+}
+
+
+.spectra-crm
+.MuiInputBase-input {
+    font-size:
+        12px !important;
+
+    font-weight:
+        450 !important;
+}
+
+
+.spectra-crm
+.MuiInputBase-input::placeholder {
+    color:
+        #7F8B99 !important;
+
+    opacity:
+        1 !important;
+}
+
+
+.spectra-crm-result-count.MuiTypography-root {
+    color:
+        #84909E !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        500 !important;
+}
+
+
+/* ============================================================
+   TABLE
+============================================================ */
+
+.spectra-crm-table
+.MuiTableCell-root {
+    height:
+        54px;
+
+    padding:
+        10px 14px !important;
+
+    border-color:
+        rgba(148, 163, 184, 0.10) !important;
+
+    color:
+        #CBD5E1 !important;
+
+    font-size:
+        11.5px !important;
+
+    font-weight:
+        450 !important;
+
+    line-height:
+        1.35 !important;
+
+    vertical-align:
+        middle !important;
+}
+
+
+.spectra-crm-table
+.MuiTableCell-head {
+    height:
+        44px;
+
+    padding-top:
+        8px !important;
+
+    padding-bottom:
+        8px !important;
+
+    color:
+        #8895A5 !important;
+
+    background:
+        #0D141C !important;
+
+    font-size:
+        9.5px !important;
+
+    font-weight:
+        750 !important;
+
+    letter-spacing:
+        0.45px !important;
+
+    text-transform:
+        uppercase !important;
+}
+
+
+.spectra-crm-table
+.MuiTableBody-root
+.MuiTableRow-root {
+    background:
+        #101720 !important;
+}
+
+
+.spectra-crm-table
+.MuiTableBody-root
+.MuiTableRow-root:hover {
+    background:
+        #141F2A !important;
+}
+
+
+.spectra-crm-customer {
+    gap:
+        10px !important;
+}
+
+
+.spectra-crm-customer-avatar {
+    width:
+        32px !important;
+
+    height:
+        32px !important;
+
+    border:
+        1px solid rgba(249,115,22,0.34) !important;
+
+    border-radius:
+        9px !important;
+
+    color:
+        #FFFFFF !important;
+
+    background:
+        #F97316 !important;
+
+    box-shadow:
+        none !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        800 !important;
+}
+
+
+.spectra-crm-customer-name.MuiTypography-root {
+    color:
+        #F1F5F9 !important;
+
+    font-size:
+        11.5px !important;
+
+    font-weight:
+        650 !important;
+
+    line-height:
+        1.25 !important;
+}
+
+
+.spectra-crm-customer-code.MuiTypography-root {
+    margin-top:
+        3px !important;
+
+    color:
+        #758292 !important;
+
+    font-size:
+        8.5px !important;
+
+    font-weight:
+        500 !important;
+
+    letter-spacing:
+        0.15px;
+}
+
+
+.spectra-crm-income.MuiTableCell-root {
+    color:
+        #10B981 !important;
+
+    font-weight:
+        750 !important;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+.spectra-crm-due.MuiTableCell-root {
+    color:
+        #EF4444 !important;
+
+    font-weight:
+        750 !important;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ============================================================
+   STATUS CHIP
+============================================================ */
+
+.spectra-crm-status.MuiChip-root {
+    height:
+        22px !important;
+
+    border-radius:
+        999px !important;
+
+    font-size:
+        8.5px !important;
+
+    font-weight:
+        750 !important;
+}
+
+
+.spectra-crm-status.active.MuiChip-root {
+    color:
+        #34D399 !important;
+
+    border:
+        1px solid rgba(16,185,129,0.28) !important;
+
+    background:
+        rgba(16,185,129,0.10) !important;
+}
+
+
+.spectra-crm-status.inactive.MuiChip-root {
+    color:
+        #F87171 !important;
+
+    border:
+        1px solid rgba(239,68,68,0.28) !important;
+
+    background:
+        rgba(239,68,68,0.09) !important;
+}
+
+
+/* ============================================================
+   ACTION BUTTONS
+   Match Expenses / Work Orders compact action style
+============================================================ */
+
+.spectra-crm-table
+.MuiTableCell-root:last-child {
+    white-space:
+        nowrap !important;
+
+    text-align:
+        center !important;
+}
+
+
+.spectra-crm-table
+.MuiTableCell-root:last-child
+.MuiIconButton-root {
+    width:
+        30px !important;
+
+    height:
+        30px !important;
+
+    min-width:
+        30px !important;
+
+    margin:
+        0 3px !important;
+
+    padding:
+        0 !important;
+
+    border:
+        1px solid rgba(148, 163, 184, 0.18) !important;
+
+    border-radius:
+        8px !important;
+
+    color:
+        #94A3B8 !important;
+
+    background:
+        #111A24 !important;
+
+    transition:
+        border-color 120ms ease,
+        color 120ms ease,
+        background 120ms ease !important;
+}
+
+
+.spectra-crm-table
+.MuiTableCell-root:last-child
+.MuiIconButton-root
+.MuiSvgIcon-root {
+    font-size:
+        17px !important;
+}
+
+
+/* EDIT */
+.spectra-crm-table
+.MuiTableCell-root:last-child
+.MuiIconButton-root:first-of-type,
+.spectra-crm-table
+.MuiIconButton-root[aria-label*="edit" i],
+.spectra-crm-table
+.MuiIconButton-root[title*="edit" i] {
+    color:
+        #F97316 !important;
+
+    border-color:
+        rgba(249,115,22,0.40) !important;
+
+    background:
+        rgba(249,115,22,0.055) !important;
+}
+
+
+.spectra-crm-table
+.MuiTableCell-root:last-child
+.MuiIconButton-root:first-of-type:hover,
+.spectra-crm-table
+.MuiIconButton-root[aria-label*="edit" i]:hover,
+.spectra-crm-table
+.MuiIconButton-root[title*="edit" i]:hover {
+    color:
+        #FB923C !important;
+
+    border-color:
+        #F97316 !important;
+
+    background:
+        rgba(249,115,22,0.12) !important;
+}
+
+
+/* DELETE */
+.spectra-crm-table
+.MuiTableCell-root:last-child
+.MuiIconButton-root:last-of-type,
+.spectra-crm-table
+.MuiIconButton-root[aria-label*="delete" i],
+.spectra-crm-table
+.MuiIconButton-root[title*="delete" i],
+.spectra-crm-table
+.MuiIconButton-root[aria-label*="remove" i] {
+    color:
+        #EF4444 !important;
+
+    border-color:
+        rgba(239,68,68,0.38) !important;
+
+    background:
+        rgba(239,68,68,0.045) !important;
+}
+
+
+.spectra-crm-table
+.MuiTableCell-root:last-child
+.MuiIconButton-root:last-of-type:hover,
+.spectra-crm-table
+.MuiIconButton-root[aria-label*="delete" i]:hover,
+.spectra-crm-table
+.MuiIconButton-root[title*="delete" i]:hover,
+.spectra-crm-table
+.MuiIconButton-root[aria-label*="remove" i]:hover {
+    color:
+        #F87171 !important;
+
+    border-color:
+        #EF4444 !important;
+
+    background:
+        rgba(239,68,68,0.11) !important;
+}
+
+
+/* disabled actions */
+.spectra-crm-table
+.MuiIconButton-root.Mui-disabled {
+    color:
+        #536171 !important;
+
+    border-color:
+        rgba(148,163,184,0.10) !important;
+
+    background:
+        rgba(148,163,184,0.025) !important;
+
+    opacity:
+        0.65 !important;
+}
+
+
+/* ============================================================
+   CREATED / UPDATED BY
+============================================================ */
+
+.spectra-crm-table
+.MuiTableCell-root:nth-last-child(3),
+.spectra-crm-table
+.MuiTableCell-root:nth-last-child(2) {
+    color:
+        #AAB4C0 !important;
+
+    font-size:
+        10.5px !important;
+}
+
+
+/* ============================================================
+   DIALOG FONT CONSISTENCY
+============================================================ */
+
+.spectra-crm-dialog
+.MuiDialog-paper {
+    color:
+        #F1F5F9 !important;
+
+    background:
+        #101720 !important;
+
+    border:
+        1px solid rgba(148,163,184,0.16) !important;
+
+    border-radius:
+        14px !important;
+}
+
+
+.spectra-crm-dialog
+.MuiDialogTitle-root {
+    font-size:
+        18px !important;
+
+    font-weight:
+        750 !important;
+}
+
+
+.spectra-crm-dialog
+.MuiInputLabel-root {
+    color:
+        #8E9AA8 !important;
+
+    font-size:
+        12px !important;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1300px) {
+
+    .spectra-crm-title.MuiTypography-root {
+        font-size:
+            25px !important;
+    }
+
+    .spectra-crm-table
+    .MuiTableCell-root {
+        padding-left:
+            10px !important;
+
+        padding-right:
+            10px !important;
+    }
+}
+
+
+/* SPECTRA CRM MODULE NORMALIZATION END */
+
+
+
+/* SPECTRA CRM CANONICAL ACTION COLORS START */
+
+/* ============================================================
+   CUSTOMERS ? FINAL ACTION COLOR STANDARD
+
+   Actual JSX:
+   className="spectra-crm-action edit"
+   className="spectra-crm-action delete"
+============================================================ */
+
+
+/* ------------------------------------------------------------
+   SHARED ACTION BUTTON SHAPE
+------------------------------------------------------------ */
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action {
+
+    width:
+        31px !important;
+
+    height:
+        31px !important;
+
+    min-width:
+        31px !important;
+
+    padding:
+        0 !important;
+
+    border-radius:
+        9px !important;
+
+    box-shadow:
+        none !important;
+}
+
+
+/* ============================================================
+   EDIT = BLUE
+============================================================ */
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.edit {
+
+    color:
+        #60A5FA !important;
+
+    border:
+        1px solid
+        rgba(96,165,250,0.62) !important;
+
+    background:
+        rgba(59,130,246,0.075) !important;
+}
+
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.edit
+.MuiSvgIcon-root {
+
+    color:
+        #60A5FA !important;
+
+    fill:
+        currentColor !important;
+}
+
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.edit:hover {
+
+    color:
+        #93C5FD !important;
+
+    border-color:
+        #60A5FA !important;
+
+    background:
+        rgba(59,130,246,0.17) !important;
+}
+
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.edit:hover
+.MuiSvgIcon-root {
+
+    color:
+        #93C5FD !important;
+}
+
+
+/* ============================================================
+   DELETE = RED
+============================================================ */
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.delete {
+
+    color:
+        #EF5350 !important;
+
+    border:
+        1px solid
+        rgba(239,83,80,0.58) !important;
+
+    background:
+        rgba(239,83,80,0.06) !important;
+}
+
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.delete
+.MuiSvgIcon-root {
+
+    color:
+        #EF5350 !important;
+
+    fill:
+        currentColor !important;
+}
+
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.delete:hover {
+
+    color:
+        #FF7673 !important;
+
+    border-color:
+        #EF5350 !important;
+
+    background:
+        rgba(239,83,80,0.15) !important;
+}
+
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.delete:hover
+.MuiSvgIcon-root {
+
+    color:
+        #FF7673 !important;
+}
+
+
+/* ------------------------------------------------------------
+   DISABLED
+------------------------------------------------------------ */
+
+html body #root
+.spectra-crm
+.spectra-crm-actions
+.MuiIconButton-root.spectra-crm-action.Mui-disabled {
+
+    color:
+        #536171 !important;
+
+    border-color:
+        rgba(148,163,184,0.12) !important;
+
+    background:
+        rgba(148,163,184,0.025) !important;
+
+    opacity:
+        0.62 !important;
+}
+
+
+/* SPECTRA CRM CANONICAL ACTION COLORS END */
+
+
+
+/* INVOICE_QUICK_ADD_CUSTOMER_V1_5_1_LAYOUT */
+
+.spectra-crm-dialog .MuiDialog-paper {
+    padding: 0;
+}
+
+
+.spectra-crm-dialog .spectra-crm-form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+
+}
+
+
+.spectra-crm-dialog
+.spectra-crm-form-grid
+.MuiTextField-root {
+
+    width: 100%;
+
+}
+
+
+.spectra-crm-dialog
+.spectra-crm-form-wide {
+
+    grid-column:
+        1 / -1;
+
+}
+
+
+
+@media(max-width:900px){
+
+.spectra-crm-dialog
+.spectra-crm-form-grid {
+
+    grid-template-columns:
+        1fr;
+
+}
+
+}
+
+
+/* INVOICE_QUICK_ADD_CUSTOMER_V1_5_2_LAYOUT_FIX */
+
+.spectra-crm-dialog .MuiDialog-paper {
+    width: 900px;
+    max-width: 95vw;
+}
+
+
+.spectra-crm-dialog 
+.MuiDialogContent-root {
+
+    padding: 24px !important;
+
+}
+
+
+.spectra-crm-dialog 
+.spectra-crm-form-grid {
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2, minmax(320px, 1fr));
+
+    gap:18px;
+
+    width:100%;
+
+}
+
+
+.spectra-crm-dialog 
+.spectra-crm-form-grid > * {
+
+    min-width:0;
+
+}
+
+
+.spectra-crm-dialog 
+.MuiTextField-root {
+
+    width:100%;
+
+}
+
+
+.spectra-crm-dialog 
+.spectra-crm-form-wide {
+
+    grid-column:
+        1 / -1;
+
+}
+
+
+.spectra-crm-dialog 
+.MuiInputBase-root {
+
+    min-height:52px;
+
+}
+
+
+.spectra-crm-dialog 
+textarea {
+
+    min-height:90px !important;
+
+}
+
+
+@media(max-width:900px){
+
+.spectra-crm-dialog 
+.spectra-crm-form-grid {
+
+    grid-template-columns:
+        1fr;
+
+}
+
+}
+
+
+/* INVOICE_QUICK_ADD_CUSTOMER_V1_5_3_FINAL_LAYOUT */
+
+.spectra-crm-dialog
+.spectra-crm-form-grid {
+
+    grid-template-columns:
+        repeat(2, minmax(360px, 1fr));
+
+    gap:
+        16px;
+
+}
+
+
+.spectra-crm-dialog
+.spectra-crm-form-grid
+.MuiFormControl-root {
+
+    min-width:
+        0;
+
+    width:
+        100%;
+
+}
+
+
+.spectra-crm-dialog
+.spectra-crm-form-grid
+.MuiTextField-root {
+
+    min-width:
+        0;
+
+}
+
+
+.spectra-crm-dialog
+.spectra-crm-form-grid
+.spectra-crm-form-wide {
+
+    grid-column:
+        1 / -1;
+
+    width:
+        100%;
+
+}
+
+
+.spectra-crm-dialog
+.MuiInputLabel-root {
+
+    white-space:
+        nowrap;
+
+}
+
+
+.spectra-crm-dialog
+.MuiSelect-select {
+
+    min-height:
+        24px;
+
+}
+
+
+.spectra-crm-dialog
+.MuiDialogActions-root {
+
+    padding:
+        16px 24px 20px;
+
+}
+
+
+@media(max-width:950px){
+
+.spectra-crm-dialog
+.spectra-crm-form-grid {
+
+    grid-template-columns:
+        1fr;
+
+}
+
+}
+
+
+/* CUSTOMER FORM DIALOG FINAL GRID FIX */
+
+.spectra-crm-dialog .MuiDialog-paper {
+
+    width: 900px;
+    max-width: 95vw;
+
+}
+
+
+.spectra-crm-dialog .spectra-crm-form-grid {
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap:16px;
+
+    padding-top:8px;
+
+}
+
+
+.spectra-crm-dialog .MuiFormControl-root,
+.spectra-crm-dialog .MuiTextField-root {
+
+    width:100%;
+
+}
+
+
+.spectra-crm-dialog .MuiInputLabel-root {
+
+    background:#0D131A;
+
+    padding-left:4px;
+    padding-right:4px;
+
+}
+
+
+.spectra-crm-dialog .MuiInputBase-root {
+
+    min-height:52px;
+
+}
+
+
+.spectra-crm-dialog .spectra-crm-form-wide {
+
+    grid-column:
+        1 / -1;
+
+}
+
+
+.spectra-crm-dialog textarea {
+
+    min-height:90px !important;
+
+}
+
+
+.spectra-crm-dialog .MuiDialogActions-root {
+
+    padding:
+        16px 24px 20px;
+
+}
+
+
+@media(max-width:900px){
+
+.spectra-crm-dialog .spectra-crm-form-grid {
+
+    grid-template-columns:
+        1fr;
+
+}
+
+}
+
+
+/* CUSTOMER FORM DIALOG FINAL UI FIX */
+
+.spectra-customer-form-dialog .MuiDialog-paper {
+
+    width: 900px;
+    max-width: 95vw;
+
+}
+
+
+.spectra-customer-form-dialog .spectra-crm-form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    align-items: start;
+
+}
+
+
+.spectra-customer-form-dialog .MuiTextField-root,
+.spectra-customer-form-dialog .MuiFormControl-root {
+
+    width: 100%;
+
+}
+
+
+.spectra-customer-form-dialog .MuiInputLabel-root {
+
+    background:
+        #0D131A;
+
+    padding-left:
+        5px;
+
+    padding-right:
+        5px;
+
+}
+
+
+.spectra-customer-form-dialog .MuiInputBase-root {
+
+    min-height:
+        52px;
+
+}
+
+
+.spectra-customer-form-dialog .spectra-crm-form-wide {
+
+    grid-column:
+        1 / -1;
+
+}
+
+
+.spectra-customer-form-dialog textarea {
+
+    min-height:
+        90px !important;
+
+}
+
+
+.spectra-customer-form-dialog .MuiDialogActions-root {
+
+    padding:
+        16px 24px 20px;
+
+}
+
+
+@media(max-width:900px){
+
+.spectra-customer-form-dialog .spectra-crm-form-grid {
+
+    grid-template-columns:
+        1fr;
+
+}
+
+}
+
+
+/* SPECTRA_CUSTOMER_LABEL_BG_FIX_V1 */
+.spectra-customer-form-dialog .MuiInputLabel-root {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.spectra-customer-form-dialog .MuiInputLabel-root::before,
+.spectra-customer-form-dialog .MuiInputLabel-root::after {
+    content: none !important;
+    display: none !important;
+}
+/* END SPECTRA_CUSTOMER_LABEL_BG_FIX_V1 */

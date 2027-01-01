@@ -1,0 +1,825 @@
+/* SPECTRA EXACT PAYMENT CARD SHELL V5 */
+
+/*
+   PAYMENT MODULE IS THE VISUAL REFERENCE.
+
+   STYLE ONLY:
+   - no values changed
+   - no counts changed
+   - no labels changed
+   - no calculations changed
+   - no Taka values changed
+*/
+
+
+/* ==========================================================
+   ACCENT COLORS FOR FIXED-ORDER MODULES
+========================================================== */
+
+
+/* DASHBOARD */
+
+.spectra-target-kpi-grid > *:nth-child(1) {
+    --spectra-kpi-accent: #F97316;
+}
+
+.spectra-target-kpi-grid > *:nth-child(2) {
+    --spectra-kpi-accent: #A78BFA;
+}
+
+.spectra-target-kpi-grid > *:nth-child(3) {
+    --spectra-kpi-accent: #34D399;
+}
+
+.spectra-target-kpi-grid > *:nth-child(4) {
+    --spectra-kpi-accent: #60A5FA;
+}
+
+.spectra-target-kpi-grid > *:nth-child(5) {
+    --spectra-kpi-accent: #F97316;
+}
+
+.spectra-target-kpi-grid > *:nth-child(6) {
+    --spectra-kpi-accent: #F87171;
+}
+
+.spectra-target-kpi-grid > *:nth-child(7) {
+    --spectra-kpi-accent: #60A5FA;
+}
+
+.spectra-target-kpi-grid > *:nth-child(8) {
+    --spectra-kpi-accent: #FBBF24;
+}
+
+.spectra-target-kpi-grid > *:nth-child(9) {
+    --spectra-kpi-accent: #A78BFA;
+}
+
+.spectra-target-kpi-grid > *:nth-child(10) {
+    --spectra-kpi-accent: #F87171;
+}
+
+.spectra-target-kpi-grid > *:nth-child(11) {
+    --spectra-kpi-accent: #F97316;
+}
+
+.spectra-target-kpi-grid > *:nth-child(12) {
+    --spectra-kpi-accent: #34D399;
+}
+
+
+/* CUSTOMERS */
+
+.spectra-crm-stats > .spectra-crm-stat:nth-child(1) {
+    --spectra-kpi-accent: #60A5FA;
+}
+
+.spectra-crm-stats > .spectra-crm-stat:nth-child(2) {
+    --spectra-kpi-accent: #34D399;
+}
+
+.spectra-crm-stats > .spectra-crm-stat:nth-child(3) {
+    --spectra-kpi-accent: #34D399;
+}
+
+.spectra-crm-stats > .spectra-crm-stat:nth-child(4) {
+    --spectra-kpi-accent: #F87171;
+}
+
+.spectra-crm-stats > .spectra-crm-stat:nth-child(5) {
+    --spectra-kpi-accent: #F97316;
+}
+
+
+/* WORK ORDERS */
+
+.spectra-wo-stats > .spectra-wo-stat:nth-child(1) {
+    --spectra-kpi-accent: #F97316;
+}
+
+.spectra-wo-stats > .spectra-wo-stat:nth-child(2) {
+    --spectra-kpi-accent: #FBBF24;
+}
+
+.spectra-wo-stats > .spectra-wo-stat:nth-child(3) {
+    --spectra-kpi-accent: #A78BFA;
+}
+
+.spectra-wo-stats > .spectra-wo-stat:nth-child(4) {
+    --spectra-kpi-accent: #34D399;
+}
+
+.spectra-wo-stats > .spectra-wo-stat:nth-child(5) {
+    --spectra-kpi-accent: #60A5FA;
+}
+
+
+/* REPORT SUMMARY */
+
+.spectra-payment-report-summary:nth-child(1) {
+    --spectra-kpi-accent: #60A5FA;
+}
+
+.spectra-payment-report-summary:nth-child(2) {
+    --spectra-kpi-accent: #F87171;
+}
+
+.spectra-payment-report-summary:nth-child(3) {
+    --spectra-kpi-accent: #34D399;
+}
+
+.spectra-payment-report-summary:nth-child(4) {
+    --spectra-kpi-accent: #F97316;
+}
+
+.spectra-payment-report-summary:nth-child(5) {
+    --spectra-kpi-accent: #A78BFA;
+}
+
+
+/* ==========================================================
+   PAYMENT CARD SHELL
+========================================================== */
+
+.spectra-crm-stat,
+.spectra-wo-stat,
+.spectra-payment-like-card,
+.spectra-payment-report-summary,
+.spectra-target-kpi-grid > * {
+
+    position:
+        relative !important;
+
+    isolation:
+        isolate !important;
+
+    min-height:
+        92px !important;
+
+    border-radius:
+        14px !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 48%,
+            transparent
+        ) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 10%,
+                #101720
+            ) 0%,
+            #0D151F 48%,
+            #0A111A 100%
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 12%,
+                transparent
+            ),
+        0 8px 24px rgba(0,0,0,0.14) !important;
+
+    overflow:
+        hidden !important;
+
+    transition:
+        transform 150ms ease,
+        border-color 150ms ease,
+        box-shadow 150ms ease !important;
+}
+
+
+/* Payment-style lower accent line */
+
+.spectra-crm-stat::after,
+.spectra-wo-stat::after,
+.spectra-payment-like-card::after,
+.spectra-payment-report-summary::after,
+.spectra-target-kpi-grid > *::after {
+
+    content:
+        "" !important;
+
+    position:
+        absolute !important;
+
+    left:
+        12px !important;
+
+    right:
+        12px !important;
+
+    bottom:
+        0 !important;
+
+    height:
+        1px !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 75%,
+                transparent
+            ),
+            transparent
+        ) !important;
+
+    opacity:
+        0.55 !important;
+
+    pointer-events:
+        none !important;
+
+    z-index:
+        2 !important;
+}
+
+
+.spectra-crm-stat:hover,
+.spectra-wo-stat:hover,
+.spectra-payment-like-card:hover,
+.spectra-payment-report-summary:hover,
+.spectra-target-kpi-grid > *:hover {
+
+    transform:
+        translateY(-1px);
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 68%,
+            transparent
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 17%,
+                transparent
+            ),
+        0 10px 28px rgba(0,0,0,0.18) !important;
+}
+
+
+/* ==========================================================
+   CUSTOMER + WORK ORDER ICON TILE
+========================================================== */
+
+.spectra-crm-stat-icon,
+.spectra-wo-stat-icon {
+
+    width:
+        42px !important;
+
+    min-width:
+        42px !important;
+
+    height:
+        42px !important;
+
+    min-height:
+        42px !important;
+
+    flex:
+        0 0 42px !important;
+
+    border-radius:
+        12px !important;
+
+    display:
+        grid !important;
+
+    place-items:
+        center !important;
+
+    color:
+        var(--spectra-kpi-accent, #94A3B8) !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 58%,
+            transparent
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 13%,
+            transparent
+        ) !important;
+}
+
+
+.spectra-crm-stat-icon svg,
+.spectra-wo-stat-icon svg {
+
+    font-size:
+        21px !important;
+}
+
+
+/* ==========================================================
+   EMPLOYEES + ATTENDANCE
+========================================================== */
+
+.spectra-payment-like-card--move-icon-left {
+
+    padding:
+        14px 16px !important;
+
+    display:
+        flex !important;
+
+    align-items:
+        center !important;
+
+    justify-content:
+        flex-start !important;
+
+    gap:
+        13px !important;
+}
+
+
+.spectra-payment-like-card--move-icon-left
+> .MuiBox-root:last-child {
+
+    order:
+        -1 !important;
+
+    width:
+        42px !important;
+
+    min-width:
+        42px !important;
+
+    height:
+        42px !important;
+
+    min-height:
+        42px !important;
+
+    flex:
+        0 0 42px !important;
+
+    border-radius:
+        12px !important;
+
+    display:
+        grid !important;
+
+    place-items:
+        center !important;
+
+    color:
+        var(--spectra-kpi-accent, #94A3B8) !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 58%,
+            transparent
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 13%,
+            transparent
+        ) !important;
+}
+
+
+.spectra-payment-like-card--move-icon-left
+> .MuiBox-root:first-child {
+
+    flex:
+        1 1 auto !important;
+
+    min-width:
+        0 !important;
+}
+
+
+/* ==========================================================
+   PAYROLL
+========================================================== */
+
+.spectra-payment-like-card--payroll {
+
+    min-height:
+        92px !important;
+
+    padding:
+        14px 16px !important;
+
+    border-radius:
+        14px !important;
+}
+
+
+/*
+   Payroll already uses ::before as the icon tile.
+   Keep its content exactly as-is and change styling only.
+*/
+
+.spectra-payment-like-card--payroll::before {
+
+    color:
+        var(--spectra-kpi-accent, #94A3B8) !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 58%,
+            transparent
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 13%,
+            transparent
+        ) !important;
+
+    border-radius:
+        12px !important;
+}
+
+
+/* ==========================================================
+   REPORT SUMMARY
+========================================================== */
+
+.spectra-payment-report-summary {
+
+    min-height:
+        92px !important;
+
+    padding:
+        14px 18px !important;
+
+    border-radius:
+        14px !important;
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1100px) {
+
+    .spectra-crm-stat,
+    .spectra-wo-stat,
+    .spectra-payment-like-card,
+    .spectra-payment-report-summary,
+    .spectra-target-kpi-grid > * {
+
+        min-height:
+            88px !important;
+    }
+}
+
+
+/* SPECTRA CRM PAYMENT STYLE OVERRIDE V6 */
+/* Style only: Customers summary cards -> Payment-like shell */
+
+.spectra-crm-stats {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+}
+
+.spectra-crm-stat {
+    position: relative !important;
+    isolation: isolate !important;
+    min-height: 92px !important;
+    padding: 16px 18px !important;
+    border-radius: 14px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    overflow: hidden !important;
+
+    border: 1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 52%,
+            transparent
+        ) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 10%,
+                #101720
+            ) 0%,
+            #0C1521 52%,
+            #09111A 100%
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 10%,
+                transparent
+            ),
+        0 8px 22px rgba(0,0,0,0.14) !important;
+
+    transition:
+        transform 140ms ease,
+        border-color 140ms ease,
+        box-shadow 140ms ease !important;
+}
+
+.spectra-crm-stat::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 14px !important;
+    right: 14px !important;
+    bottom: 0 !important;
+    height: 1px !important;
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 78%,
+                transparent
+            ),
+            transparent
+        ) !important;
+    opacity: .6 !important;
+    pointer-events: none !important;
+}
+
+.spectra-crm-stat:hover {
+    transform: translateY(-1px) !important;
+    border-color:
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 72%,
+            transparent
+        ) !important;
+    box-shadow:
+        inset 0 1px 0
+            color-mix(
+                in srgb,
+                var(--spectra-kpi-accent, #64748B) 14%,
+                transparent
+            ),
+        0 10px 26px rgba(0,0,0,0.18) !important;
+}
+
+.spectra-crm-stat-icon {
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    flex: 0 0 42px !important;
+    border-radius: 12px !important;
+    display: grid !important;
+    place-items: center !important;
+
+    color: var(--spectra-kpi-accent, #94A3B8) !important;
+
+    border: 1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 58%,
+            transparent
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--spectra-kpi-accent, #64748B) 14%,
+            transparent
+        ) !important;
+}
+
+.spectra-crm-stat-icon svg {
+    font-size: 20px !important;
+}
+
+.spectra-crm-stat > .MuiBox-root:last-child {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+}
+
+.spectra-crm-stat-label {
+    margin: 0 !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    line-height: 1.2 !important;
+    color: #9CA3AF !important;
+}
+
+.spectra-crm-stat-value {
+    margin: 0 !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    line-height: 1.1 !important;
+}
+
+@media (max-width: 1200px) {
+    .spectra-crm-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .spectra-crm-stats {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+
+/* ============================================================
+   SPECTRA PAYROLL EXACT PAYMENT SHELL CSS V17
+   VISUAL ONLY
+============================================================ */
+
+.spectra-payroll-payment-shell.MuiPaper-root {
+    position: relative !important;
+    overflow: hidden !important;
+
+    min-height: 92px !important;
+
+    padding:
+        15px 16px !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 48%,
+            transparent
+        ) !important;
+
+    border-radius:
+        15px !important;
+
+    background:
+        radial-gradient(
+            circle at 0% 50%,
+            color-mix(
+                in srgb,
+                var(--spectra-payroll-accent) 12%,
+                transparent
+            ),
+            transparent 46%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(19,29,40,0.82),
+            rgba(7,14,22,0.96)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.045),
+        0 10px 25px rgba(0,0,0,0.20) !important;
+
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease !important;
+}
+
+
+/* Existing payroll icon tile */
+
+.spectra-payroll-payment-shell.MuiPaper-root::before {
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 55%,
+            transparent
+        ) !important;
+
+    border-radius:
+        12px !important;
+
+    color:
+        var(--spectra-payroll-accent) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 11%,
+            transparent
+        ) !important;
+
+    box-shadow:
+        inset 0 0 16px
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 7%,
+            transparent
+        ) !important;
+}
+
+
+/* Payment-style bottom accent glow */
+
+.spectra-payroll-payment-shell.MuiPaper-root::after {
+    content: "" !important;
+
+    position: absolute !important;
+
+    left: 14px !important;
+    right: 14px !important;
+    bottom: 0 !important;
+
+    height: 2px !important;
+
+    border-radius:
+        999px 999px 0 0 !important;
+
+    opacity: 0.92 !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--spectra-payroll-accent),
+            transparent
+        ) !important;
+
+    box-shadow:
+        0 0 14px
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 42%,
+            transparent
+        ) !important;
+
+    pointer-events:
+        none !important;
+}
+
+
+/* Hover = same Payment family */
+
+.spectra-payroll-payment-shell.MuiPaper-root:hover {
+    transform:
+        translateY(-2px) !important;
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 68%,
+            transparent
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.055),
+        0 13px 32px rgba(0,0,0,0.26),
+        0 0 20px
+        color-mix(
+            in srgb,
+            var(--spectra-payroll-accent) 8%,
+            transparent
+        ) !important;
+}
+
+
+/* Keep label/value alignment clean */
+
+.spectra-payroll-payment-shell
+.MuiTypography-root {
+    min-width: 0 !important;
+}
+
+
+/* Employees / Finalized stay plain counts.
+   No currency symbol is injected here. */

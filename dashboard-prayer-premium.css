@@ -1,0 +1,1039 @@
+﻿/* ============================================================
+   SPECTRA PREMIUM PRAYER PANEL
+   Readability + Executive Dark/Orange Theme
+============================================================ */
+
+.spectra-prayer-premium {
+    position: relative !important;
+
+    min-height: 300px !important;
+
+    padding: 18px 17px !important;
+
+    overflow: hidden !important;
+
+    border:
+        1px solid
+        rgba(255,122,26,0.34) !important;
+
+    border-radius:
+        17px !important;
+
+    background:
+        radial-gradient(
+            circle at 92% 0%,
+            rgba(255,122,26,0.12),
+            transparent 34%
+        ),
+        radial-gradient(
+            circle at 0% 100%,
+            rgba(255,122,26,0.055),
+            transparent 32%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(15,26,39,0.995),
+            rgba(6,14,23,0.995)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.055),
+        0 16px 36px
+            rgba(0,0,0,0.28),
+        0 0 26px
+            rgba(255,122,26,0.055) !important;
+}
+
+
+/* Premium orange top line */
+
+.spectra-prayer-premium::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 18px;
+    right: 18px;
+
+    height: 2px;
+
+    border-radius:
+        0 0 999px 999px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,122,26,0.90),
+            transparent
+        );
+
+    opacity: 0.82;
+
+    pointer-events: none;
+}
+
+
+/* Ambient glow */
+
+.spectra-prayer-premium::after {
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+    height: 150px;
+
+    right: -70px;
+    top: -78px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,122,26,0.18),
+            transparent 70%
+        );
+
+    filter: blur(10px);
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   HEADER AREA
+============================================================ */
+
+.spectra-prayer-premium
+> .MuiBox-root:first-child {
+    position: relative;
+
+    z-index: 2;
+
+    margin-bottom:
+        14px !important;
+
+    gap:
+        14px !important;
+}
+
+
+/* Prayer Times */
+
+.spectra-prayer-premium
+> .MuiBox-root:first-child
+> .MuiBox-root:first-child
+> .MuiTypography-root:first-of-type {
+
+    color:
+        #FFFFFF !important;
+
+    font-size:
+        19px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1.1 !important;
+
+    letter-spacing:
+        -0.02em !important;
+
+    text-shadow:
+        0 2px 12px
+        rgba(0,0,0,0.35);
+}
+
+
+/* Dhaka, Bangladesh */
+
+.spectra-prayer-premium
+> .MuiBox-root:first-child
+> .MuiBox-root:first-child
+> .MuiTypography-root:last-of-type {
+
+    margin-top:
+        5px !important;
+
+    color:
+        #A4B5C7 !important;
+
+    font-size:
+        11.5px !important;
+
+    font-weight:
+        720 !important;
+
+    line-height:
+        1.25 !important;
+}
+
+
+/* ============================================================
+   NEXT PRAYER CARD
+============================================================ */
+
+.spectra-prayer-premium
+> .MuiBox-root:first-child
+> .MuiBox-root:last-child {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-width:
+        112px !important;
+
+    padding:
+        9px 11px !important;
+
+    border:
+        1px solid
+        rgba(255,122,26,0.46) !important;
+
+    border-radius:
+        11px !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.15),
+            rgba(255,122,26,0.045)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.065),
+        0 9px 22px
+            rgba(0,0,0,0.20),
+        0 0 16px
+            rgba(255,122,26,0.06) !important;
+}
+
+
+/* Next Fajr */
+
+.spectra-prayer-premium
+> .MuiBox-root:first-child
+> .MuiBox-root:last-child
+> .MuiTypography-root:first-of-type {
+
+    color:
+        #FFAA68 !important;
+
+    font-size:
+        10.5px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1.15 !important;
+
+    letter-spacing:
+        0.025em !important;
+}
+
+
+/* Countdown */
+
+.spectra-prayer-premium
+> .MuiBox-root:first-child
+> .MuiBox-root:last-child
+> .MuiTypography-root:last-of-type {
+
+    margin-top:
+        4px !important;
+
+    color:
+        #FFFFFF !important;
+
+    font-size:
+        18px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1 !important;
+
+    letter-spacing:
+        0.025em !important;
+
+    font-variant-numeric:
+        tabular-nums !important;
+
+    text-shadow:
+        0 0 12px
+        rgba(255,122,26,0.13);
+}
+
+
+/* ============================================================
+   PRAYER LIST
+============================================================ */
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2) {
+
+    position: relative;
+
+    z-index: 2;
+
+    gap:
+        8px !important;
+}
+
+
+/* Each Fajr / Dhuhr / Asr / Maghrib / Isha row */
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root {
+
+    min-height:
+        49px !important;
+
+    padding:
+        7px 10px !important;
+
+    grid-template-columns:
+        36px 1fr auto !important;
+
+    gap:
+        10px !important;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.12) !important;
+
+    border-radius:
+        11px !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.025),
+            rgba(255,255,255,0.012)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.025) !important;
+
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        background 160ms ease,
+        box-shadow 160ms ease !important;
+}
+
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root:hover {
+
+    transform:
+        translateX(2px);
+
+    border-color:
+        rgba(255,122,26,0.34) !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,122,26,0.085),
+            rgba(255,122,26,0.018)
+        ) !important;
+
+    box-shadow:
+        inset 2px 0 0
+            rgba(255,122,26,0.75),
+        0 7px 18px
+            rgba(0,0,0,0.15) !important;
+}
+
+
+/* ============================================================
+   PRAYER ICON
+============================================================ */
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root
+> .MuiBox-root:first-child {
+
+    width:
+        35px !important;
+
+    height:
+        35px !important;
+
+    border-radius:
+        9px !important;
+
+    color:
+        #FF963F !important;
+
+    border:
+        1px solid
+        rgba(255,122,26,0.16) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.14),
+            rgba(255,122,26,0.055)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.05),
+        0 0 12px
+            rgba(255,122,26,0.045) !important;
+}
+
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root
+> .MuiBox-root:first-child
+svg {
+
+    font-size:
+        20px !important;
+}
+
+
+/* ============================================================
+   PRAYER NAME
+============================================================ */
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root
+> .MuiTypography-root:first-of-type {
+
+    color:
+        #EDF3F9 !important;
+
+    font-size:
+        14.5px !important;
+
+    font-weight:
+        850 !important;
+
+    line-height:
+        1.2 !important;
+
+    letter-spacing:
+        0.005em !important;
+}
+
+
+/* ============================================================
+   PRAYER TIME
+============================================================ */
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root
+> .MuiTypography-root:last-of-type {
+
+    color:
+        #FFFFFF !important;
+
+    font-size:
+        14.5px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1.2 !important;
+
+    white-space:
+        nowrap !important;
+
+    font-variant-numeric:
+        tabular-nums !important;
+
+    letter-spacing:
+        0.01em !important;
+}
+
+
+/* Fajr / active orange look is retained from MUI,
+   while text becomes brighter */
+
+.spectra-prayer-premium
+> .MuiBox-root:nth-child(2)
+> .MuiBox-root:first-child
+> .MuiTypography-root:last-of-type {
+
+    color:
+        #FFAA68 !important;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1100px) {
+
+    .spectra-prayer-premium {
+        min-height:
+            285px !important;
+
+        padding:
+            16px !important;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .spectra-prayer-premium
+    > .MuiBox-root:first-child {
+
+        flex-direction:
+            column !important;
+
+        align-items:
+            stretch !important;
+    }
+
+
+    .spectra-prayer-premium
+    > .MuiBox-root:first-child
+    > .MuiBox-root:last-child {
+
+        width:
+            100% !important;
+
+        box-sizing:
+            border-box !important;
+
+        text-align:
+            left !important;
+    }
+}
+
+
+/* SPECTRA_PRAYER_ACTIVE_ONLY_START */
+
+
+/* ============================================================
+   DEFAULT PRAYER = WHITE
+============================================================ */
+
+.spectra-exec-prayer-row
+.spectra-exec-prayer-name.MuiTypography-root,
+
+.spectra-exec-prayer-row
+.spectra-exec-prayer-time.MuiTypography-root {
+
+    color:
+        #FFFFFF !important;
+}
+
+
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon {
+
+    color:
+        #FFFFFF !important;
+
+    border-color:
+        rgba(255,255,255,0.10) !important;
+
+    background:
+        rgba(255,255,255,0.035) !important;
+}
+
+
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon
+svg {
+
+    color:
+        #FFFFFF !important;
+}
+
+
+/* ============================================================
+   NEXT / UPCOMING PRAYER = ORANGE
+============================================================ */
+
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-name.MuiTypography-root,
+
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-time.MuiTypography-root {
+
+    color:
+        #FF8A38 !important;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,122,26,0.12);
+}
+
+
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon {
+
+    color:
+        #FF8A38 !important;
+
+    border-color:
+        rgba(255,122,26,0.34) !important;
+
+    background:
+        rgba(255,122,26,0.10) !important;
+
+    box-shadow:
+        0 0 12px
+        rgba(255,122,26,0.08);
+}
+
+
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon
+svg {
+
+    color:
+        #FF8A38 !important;
+}
+
+
+/* Active row itself */
+
+.spectra-exec-prayer-row.active {
+
+    border-color:
+        rgba(255,122,26,0.25) !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,122,26,0.065),
+            rgba(255,122,26,0.015)
+        ) !important;
+}
+
+
+/* SPECTRA_PRAYER_ACTIVE_ONLY_END */
+
+
+/* SPECTRA_PRAYER_ACTIVE_COLOR_FINAL_START */
+
+
+/* ============================================================
+   PRAYER COLOR RULE
+
+   - Prayer names       = WHITE
+   - Prayer icons       = WHITE
+   - Normal prayer time = WHITE
+   - NEXT prayer time   = ORANGE
+   - Next prayer badge  = ORANGE
+============================================================ */
+
+
+/* ------------------------------------------------------------
+   ALL PRAYER NAMES = WHITE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row
+.spectra-exec-prayer-name.MuiTypography-root {
+
+    color:
+        #F8FAFC !important;
+
+    opacity:
+        1 !important;
+
+    text-shadow:
+        none !important;
+}
+
+
+/* ------------------------------------------------------------
+   ALL PRAYER TIMES DEFAULT = WHITE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row
+.spectra-exec-prayer-time.MuiTypography-root {
+
+    color:
+        #FFFFFF !important;
+
+    opacity:
+        1 !important;
+
+    text-shadow:
+        none !important;
+}
+
+
+/* ------------------------------------------------------------
+   ALL ICONS DEFAULT = WHITE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon {
+
+    color:
+        #FFFFFF !important;
+
+    border-color:
+        rgba(255,255,255,0.12) !important;
+
+    background:
+        rgba(255,255,255,0.035) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,0.035) !important;
+}
+
+
+body
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon
+.MuiSvgIcon-root,
+
+body
+.spectra-exec-prayer-row
+.spectra-exec-prayer-icon
+svg {
+
+    color:
+        #FFFFFF !important;
+
+    fill:
+        currentColor !important;
+}
+
+
+/* ------------------------------------------------------------
+   NORMAL ROWS
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row:not(.active) {
+
+    border-color:
+        rgba(148,163,184,0.13) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(17,29,43,0.92),
+            rgba(10,20,31,0.96)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,0.018) !important;
+}
+
+
+/* ------------------------------------------------------------
+   ACTIVE / UPCOMING ROW
+   Keep the row subtle - not fully orange.
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row.active {
+
+    border-color:
+        rgba(255,122,26,0.32) !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,122,26,0.075),
+            rgba(14,25,38,0.96) 42%,
+            rgba(9,19,30,0.97)
+        ) !important;
+
+    box-shadow:
+        inset 3px 0 0
+            rgba(255,122,26,0.92),
+        inset 0 1px 0
+            rgba(255,255,255,0.025),
+        0 0 16px
+            rgba(255,122,26,0.035) !important;
+}
+
+
+/* ------------------------------------------------------------
+   EVEN ACTIVE PRAYER NAME = WHITE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-name.MuiTypography-root {
+
+    color:
+        #FFFFFF !important;
+}
+
+
+/* ------------------------------------------------------------
+   EVEN ACTIVE PRAYER ICON = WHITE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon {
+
+    color:
+        #FFFFFF !important;
+
+    border-color:
+        rgba(255,255,255,0.14) !important;
+
+    background:
+        rgba(255,255,255,0.045) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,0.04) !important;
+}
+
+
+body
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon
+.MuiSvgIcon-root,
+
+body
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-icon
+svg {
+
+    color:
+        #FFFFFF !important;
+
+    fill:
+        currentColor !important;
+}
+
+
+/* ------------------------------------------------------------
+   ONLY UPCOMING PRAYER TIME = ORANGE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-prayer-row.active
+.spectra-exec-prayer-time.MuiTypography-root {
+
+    color:
+        #FF8A38 !important;
+
+    font-weight:
+        900 !important;
+
+    text-shadow:
+        0 0 11px
+        rgba(255,122,26,0.15) !important;
+}
+
+
+/* ------------------------------------------------------------
+   NEXT PRAYER BADGE
+------------------------------------------------------------ */
+
+body
+.spectra-exec-next-prayer {
+
+    border-color:
+        rgba(255,122,26,0.55) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.18),
+            rgba(255,122,26,0.055)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.045),
+        0 7px 18px
+            rgba(0,0,0,0.16) !important;
+}
+
+
+body
+.spectra-exec-next-prayer
+.MuiTypography-root {
+
+    color:
+        #FF9A52 !important;
+
+    font-weight:
+        850 !important;
+}
+
+
+body
+.spectra-exec-next-prayer
+strong {
+
+    color:
+        #FFFFFF !important;
+
+    font-weight:
+        900 !important;
+}
+
+
+/* SPECTRA_PRAYER_ACTIVE_COLOR_FINAL_END */
+
+
+/* SPECTRA_PRAYER_CURRENT_DOM_FIX_START */
+
+
+/* ============================================================
+   CURRENT PRAYER COMPONENT
+   .spectra-prayer-premium
+============================================================ */
+
+
+/* ALL PRAYER ICONS = WHITE */
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon {
+
+    color: #FFFFFF !important;
+}
+
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon
+.MuiSvgIcon-root,
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon
+svg {
+
+    color: #FFFFFF !important;
+
+    fill: currentColor !important;
+}
+
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon
+svg path {
+
+    fill: currentColor !important;
+}
+
+
+/* ALL PRAYER NAMES = WHITE */
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-name.MuiTypography-root {
+
+    color: #EEF3F7 !important;
+
+    opacity: 1 !important;
+}
+
+
+/* ALL TIMES = WHITE BY DEFAULT */
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-time.MuiTypography-root {
+
+    color: #FFFFFF !important;
+
+    opacity: 1 !important;
+
+    font-weight: 900 !important;
+
+    text-shadow: none !important;
+}
+
+
+/* ONLY NEXT / ACTIVE PRAYER TIME = ORANGE */
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-time.spectra-prayer-time-active.MuiTypography-root {
+
+    color: #FF9A52 !important;
+
+    font-weight: 900 !important;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,122,26,0.20) !important;
+}
+
+
+/* SPECTRA_PRAYER_CURRENT_DOM_FIX_END */
+
+
+
+/* UPCOMING PRAYER ORANGE HIGHLIGHT */
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-name-active.MuiTypography-root {
+
+    color: #FF9A52 !important;
+    font-weight: 900 !important;
+}
+
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon-active {
+
+    color: #FF9A52 !important;
+}
+
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon-active .MuiSvgIcon-root,
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-icon-active svg {
+
+    color: #FF9A52 !important;
+    fill: currentColor !important;
+}
+
+
+html body #root
+.spectra-prayer-premium
+.spectra-prayer-time-active.MuiTypography-root {
+
+    color: #FF9A52 !important;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,122,26,0.35) !important;
+}
+

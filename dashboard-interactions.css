@@ -1,0 +1,2086 @@
+﻿/* ============================================================
+   SPECTRA ERP - DASHBOARD INTERACTION LAYER
+   Search / Notifications / Approval / Quick Actions / Calendar
+   ============================================================ */
+
+.spectra-search-popup.MuiPaper-root,
+.spectra-notification-popup.MuiPaper-root,
+.spectra-approval-popup.MuiPaper-root,
+.spectra-quick-popup.MuiPaper-root,
+.spectra-calendar-popup.MuiPaper-root,
+.spectra-profile-popup.MuiPaper-root,
+.spectra-mini-calculator.MuiPaper-root {
+    margin-top: 8px;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.14);
+
+    border-radius: 15px;
+
+    color: #F7F8FA;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(27,36,47,0.96),
+            rgba(8,14,21,0.98)
+        );
+
+    backdrop-filter:
+        blur(28px)
+        saturate(165%);
+
+    -webkit-backdrop-filter:
+        blur(28px)
+        saturate(165%);
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.12),
+        0 22px 55px
+            rgba(0,0,0,0.50),
+        0 0 28px
+            rgba(255,106,0,0.07);
+
+    font-family:
+        var(--spectra-font) !important;
+}
+
+
+/* ============================================================
+   SEARCH
+   ============================================================ */
+
+.spectra-search-popup.MuiPaper-root {
+    width: 430px;
+    max-width: calc(100vw - 30px);
+}
+
+
+.spectra-search-popup-inner {
+    padding: 10px;
+}
+
+
+.spectra-popup-search-box {
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding:
+        0 10px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.09);
+
+    border-radius: 9px;
+
+    background:
+        rgba(255,255,255,0.025);
+}
+
+
+.spectra-popup-search-box
+.MuiSvgIcon-root {
+    color: #7F8996;
+
+    font-size: 17px;
+}
+
+
+.spectra-popup-search-box
+.MuiTypography-root {
+    flex: 1;
+
+    overflow: hidden;
+
+    color: #D7DCE2;
+
+    font-size: 10px;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+.spectra-popup-search-box
+.MuiButton-root {
+    min-width: 0;
+
+    color: #8D97A3;
+
+    font-size: 8px;
+
+    text-transform: none;
+}
+
+
+.spectra-search-tabs {
+    display: flex;
+
+    gap: 6px;
+
+    margin-top: 9px;
+}
+
+
+.spectra-search-tabs
+.MuiButton-root {
+    min-width: 0;
+
+    padding:
+        5px 9px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    border-radius: 7px;
+
+    color: #B6BEC8;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    font-size: 8px;
+    font-weight: 600;
+
+    text-transform: none;
+}
+
+
+.spectra-search-tabs
+.MuiButton-root.active {
+    color: #FFFFFF;
+
+    border-color:
+        rgba(255,126,28,0.55);
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF7920,
+            #FF5E00
+        );
+
+    box-shadow:
+        0 4px 14px
+        rgba(255,106,0,0.20);
+}
+
+
+.spectra-popup-section-title.MuiTypography-root {
+    margin:
+        12px 2px 7px;
+
+    color: #FFFFFF;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+.spectra-search-results {
+    max-height: 280px;
+
+    overflow-y: auto;
+}
+
+
+.spectra-search-result.MuiButtonBase-root {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-bottom: 6px;
+
+    padding:
+        10px 11px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.07);
+
+    border-radius: 9px;
+
+    color: inherit;
+
+    background:
+        rgba(255,255,255,0.018);
+
+    text-align: left;
+}
+
+
+.spectra-search-result.MuiButtonBase-root:hover {
+    border-color:
+        rgba(255,106,0,0.22);
+
+    background:
+        rgba(255,106,0,0.045);
+}
+
+
+.spectra-search-result-type.MuiTypography-root {
+    color: #DCE1E6;
+
+    font-size: 8px;
+    font-weight: 700;
+}
+
+
+.spectra-search-result-title.MuiTypography-root {
+    margin-top: 3px;
+
+    color: #FFFFFF;
+
+    font-size: 10px;
+    font-weight: 650;
+}
+
+
+.spectra-search-result-subtitle.MuiTypography-root,
+.spectra-search-result-meta.MuiTypography-root {
+    margin-top: 2px;
+
+    color: #858F9B;
+
+    font-size: 7.5px;
+}
+
+
+.spectra-search-result-meta.MuiTypography-root {
+    flex-shrink: 0;
+
+    text-align: right;
+}
+
+
+.spectra-popup-empty.MuiTypography-root {
+    padding:
+        24px 12px;
+
+    color: #727D89;
+
+    font-size: 9px;
+
+    text-align: center;
+}
+
+
+/* ============================================================
+   NOTIFICATIONS
+   ============================================================ */
+
+.spectra-notification-popup.MuiPaper-root {
+    width: 330px;
+}
+
+
+.spectra-notification-panel {
+    padding: 9px;
+}
+
+
+.spectra-popup-heading {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding:
+        3px 4px 8px;
+}
+
+
+.spectra-popup-heading
+> .MuiTypography-root:first-child {
+    color: #FFFFFF;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+.spectra-popup-heading
+.MuiButton-root {
+    min-width: 0;
+
+    color: #9BA4AF;
+
+    font-size: 7px;
+
+    text-transform: none;
+}
+
+
+.spectra-notification-panel
+.MuiDivider-root,
+.spectra-profile-panel
+.MuiDivider-root {
+    border-color:
+        rgba(255,255,255,0.07);
+}
+
+
+.spectra-notification-row {
+    display: grid;
+
+    grid-template-columns:
+        28px 1fr auto;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding:
+        9px 4px;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.055);
+}
+
+
+.spectra-notification-icon {
+    width: 25px;
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border:
+        1px solid
+        rgba(255,106,0,0.20);
+
+    border-radius: 7px;
+
+    color: #FF7A18;
+
+    background:
+        rgba(255,106,0,0.07);
+}
+
+
+.spectra-notification-icon
+.MuiSvgIcon-root {
+    font-size: 13px;
+}
+
+
+.spectra-notification-copy
+.MuiTypography-root:first-child {
+    color: #E8EBEF;
+
+    font-size: 8px;
+    font-weight: 650;
+}
+
+
+.spectra-notification-copy
+.MuiTypography-root:last-child {
+    margin-top: 2px;
+
+    color: #89939F;
+
+    font-size: 7px;
+}
+
+
+.spectra-notification-time.MuiTypography-root {
+    color: #78828E;
+
+    font-size: 6.8px;
+}
+
+
+.spectra-popup-footer-button.MuiButton-root {
+    margin-top: 7px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.05);
+
+    border-radius: 7px;
+
+    color: #D5DAE0;
+
+    font-size: 8px;
+
+    text-transform: none;
+}
+
+
+/* ============================================================
+   APPROVAL POPUP
+   ============================================================ */
+
+.spectra-approval-popup.MuiPaper-root {
+    width: 330px;
+}
+
+
+.spectra-approval-panel {
+    padding: 10px;
+}
+
+
+.spectra-approval-count.MuiTypography-root {
+    color: #FF9844 !important;
+
+    font-size: 7px !important;
+}
+
+
+.spectra-approval-request {
+    margin-top: 4px;
+
+    padding: 11px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.065);
+
+    border-radius: 10px;
+
+    background:
+        rgba(255,255,255,0.018);
+}
+
+
+.spectra-approval-request-type.MuiTypography-root {
+    color: #A9B1BB;
+
+    font-size: 7px;
+}
+
+
+.spectra-approval-request-name.MuiTypography-root {
+    margin-top: 3px;
+
+    color: #FFFFFF;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+.spectra-approval-info {
+    display: grid;
+
+    gap: 7px;
+
+    margin-top: 12px;
+}
+
+
+.spectra-approval-info > div {
+    display: grid;
+
+    grid-template-columns:
+        80px 1fr;
+
+    gap: 8px;
+}
+
+
+.spectra-approval-info
+.MuiTypography-root:first-child {
+    color: #8F99A5;
+
+    font-size: 7px;
+}
+
+
+.spectra-approval-info
+.MuiTypography-root:last-child {
+    color: #DCE1E7;
+
+    font-size: 7.5px;
+}
+
+
+.spectra-approval-actions {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 6px;
+
+    margin-top: 13px;
+}
+
+
+.spectra-approval-actions
+.MuiButton-root {
+    min-width: 0;
+
+    height: 29px;
+
+    border-radius: 7px;
+
+    font-size: 7px;
+
+    text-transform: none;
+}
+
+
+.spectra-approval-actions
+.reject {
+    color: #FFC4C4;
+
+    background:
+        rgba(220,50,50,0.26);
+}
+
+
+.spectra-approval-actions
+.review {
+    color: #E6E8EB;
+
+    background:
+        rgba(255,255,255,0.09);
+}
+
+
+.spectra-approval-actions
+.approve {
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #299B53,
+            #1E783F
+        );
+}
+
+
+/* ============================================================
+   QUICK ACTIONS
+   ============================================================ */
+
+.spectra-quick-popup.MuiPaper-root {
+    width: 210px;
+}
+
+
+.spectra-quick-panel {
+    padding: 10px;
+}
+
+
+.spectra-quick-title.MuiTypography-root {
+    padding:
+        2px 4px 9px;
+
+    color: #FFFFFF;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+.spectra-quick-action.MuiButtonBase-root {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        22px 1fr auto;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding:
+        9px 8px;
+
+    border-radius: 8px;
+
+    color: #DDE2E8;
+
+    text-align: left;
+}
+
+
+.spectra-quick-action.MuiButtonBase-root:hover {
+    color: #FFFFFF;
+
+    background:
+        rgba(255,106,0,0.075);
+}
+
+
+.spectra-quick-action
+.MuiSvgIcon-root {
+    font-size: 15px;
+}
+
+
+.spectra-quick-action
+.MuiTypography-root {
+    font-size: 8.5px;
+}
+
+
+.spectra-quick-action
+.MuiChip-root {
+    height: 16px;
+
+    color: #89939F;
+
+    background:
+        rgba(255,255,255,0.05);
+
+    font-size: 6px;
+}
+
+
+.spectra-quick-action.Mui-disabled {
+    opacity: 0.42;
+}
+
+
+/* ============================================================
+   CALENDAR
+   ============================================================ */
+
+.spectra-calendar-popup.MuiPaper-root {
+    width: 270px;
+}
+
+
+.spectra-calendar-panel {
+    padding: 11px;
+}
+
+
+.spectra-calendar-heading {
+    display: grid;
+
+    grid-template-columns:
+        28px 1fr 28px;
+
+    align-items: center;
+
+    margin-bottom: 10px;
+}
+
+
+.spectra-calendar-heading
+.MuiTypography-root {
+    color: #FFFFFF;
+
+    font-size: 9px;
+    font-weight: 650;
+
+    text-align: center;
+}
+
+
+.spectra-calendar-heading
+.MuiIconButton-root {
+    width: 27px;
+    height: 27px;
+
+    color: #B1B9C3;
+}
+
+
+.spectra-calendar-heading
+.MuiSvgIcon-root {
+    font-size: 16px;
+}
+
+
+.spectra-calendar-weekdays,
+.spectra-calendar-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, 1fr);
+
+    gap: 3px;
+}
+
+
+.spectra-calendar-weekdays
+.MuiTypography-root {
+    padding-bottom: 6px;
+
+    color: #69737F;
+
+    font-size: 6.7px;
+
+    text-align: center;
+}
+
+
+.spectra-calendar-day {
+    height: 27px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 7px;
+
+    color: #B1B8C1;
+
+    font-size: 7.5px;
+}
+
+
+.spectra-calendar-day:hover {
+    background:
+        rgba(255,255,255,0.055);
+}
+
+
+.spectra-calendar-day.today {
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF7A18,
+            #FF5A00
+        );
+
+    box-shadow:
+        0 5px 14px
+        rgba(255,106,0,0.25);
+}
+
+
+/* ============================================================
+   PROFILE
+   ============================================================ */
+
+.spectra-profile-popup.MuiPaper-root {
+    width: 235px;
+}
+
+
+.spectra-profile-panel {
+    padding: 8px;
+}
+
+
+.spectra-profile-popup-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding:
+        7px 6px 11px;
+}
+
+
+.spectra-profile-popup-user
+.MuiAvatar-root {
+    width: 36px;
+    height: 36px;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF7D18,
+            #FF5B00
+        );
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+.spectra-profile-popup-user
+.MuiTypography-root:first-child {
+    color: #FFFFFF;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+.spectra-profile-popup-user
+.MuiTypography-root:last-child {
+    margin-top: 2px;
+
+    color: #88929D;
+
+    font-size: 7px;
+}
+
+
+.spectra-profile-logout.MuiButton-root {
+    justify-content: flex-start;
+
+    margin-top: 6px;
+
+    color: #FF7777;
+
+    font-size: 8px;
+
+    text-transform: none;
+}
+
+
+/* ============================================================
+   EMPTY STATES
+   ============================================================ */
+
+.spectra-popup-empty-state {
+    min-height: 110px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    color: #596571;
+}
+
+
+.spectra-popup-empty-state
+.MuiSvgIcon-root {
+    font-size: 25px;
+}
+
+
+.spectra-popup-empty-state
+.MuiTypography-root {
+    color: #7D8793;
+
+    font-size: 8px;
+}
+
+
+/* ============================================================
+   FALLBACK CALCULATOR
+   ============================================================ */
+
+.spectra-mini-calculator.MuiPaper-root {
+    width: 285px;
+
+    margin: 0;
+}
+
+
+.spectra-mini-calculator-title {
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding-left: 11px;
+}
+
+
+.spectra-mini-calculator-title
+> .MuiTypography-root {
+    font-size: 10px;
+    font-weight: 650;
+}
+
+
+.spectra-mini-calculator-title
+.MuiIconButton-root {
+    width: 36px;
+    height: 36px;
+
+    color: #B8C0C9;
+}
+
+
+.spectra-mini-calculator-display {
+    margin:
+        0 9px 7px;
+
+    padding:
+        13px 10px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.06);
+
+    border-radius: 9px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    text-align: right;
+}
+
+
+.spectra-mini-calculator-display
+.MuiTypography-root {
+    overflow: hidden;
+
+    color: #FFFFFF;
+
+    font-size: 24px;
+    font-weight: 500;
+
+    text-overflow: ellipsis;
+}
+
+
+.spectra-mini-calculator-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 5px;
+
+    padding:
+        0 9px 9px;
+}
+
+
+.spectra-mini-calculator-grid
+.MuiButton-root {
+    min-width: 0;
+
+    height: 37px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.055);
+
+    border-radius: 7px;
+
+    color: #FFFFFF;
+
+    background:
+        rgba(255,255,255,0.055);
+
+    font-size: 12px;
+
+    text-transform: none;
+}
+
+
+.spectra-mini-calculator-grid
+.operator {
+    color: #FFAC67;
+}
+
+
+.spectra-mini-calculator-grid
+.equals {
+    grid-column:
+        1 / -1;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF7A18,
+            #FF5700
+        );
+}
+
+
+/* PLUS / QUICK TRIGGER */
+
+.spectra-quick-trigger.MuiIconButton-root {
+    color: #FF9A45 !important;
+
+    border-color:
+        rgba(255,106,0,0.22) !important;
+}
+
+
+@media (max-width: 1100px) {
+
+    .spectra-search-popup.MuiPaper-root {
+        width: 360px;
+    }
+}
+/* ============================================================
+   DASHBOARD INTERACTION TYPOGRAPHY + CALCULATOR SIZE FINAL
+   ============================================================ */
+
+
+/* ------------------------------------------------------------
+   TOPBAR SEARCH
+   ------------------------------------------------------------ */
+
+.spectra-target-search-input,
+.spectra-target-search-input .MuiInputBase-input {
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.01em !important;
+}
+
+.spectra-target-keyboard-key {
+    font-size: 9px !important;
+    font-weight: 600 !important;
+}
+
+
+/* ------------------------------------------------------------
+   CALCULATOR + APPROVAL CENTER TOPBAR BUTTONS
+   ------------------------------------------------------------ */
+
+.spectra-target-action-button.MuiButton-root {
+    font-size: 12.5px !important;
+    font-weight: 650 !important;
+    letter-spacing: -0.01em !important;
+}
+
+.spectra-target-approval.MuiButton-root {
+    font-size: 12.5px !important;
+    font-weight: 650 !important;
+}
+
+
+/* TOPBAR ICONS */
+
+.spectra-target-square-button.MuiIconButton-root
+.MuiSvgIcon-root {
+    font-size: 21px !important;
+}
+
+
+/* ============================================================
+   SEARCH POPUP FONT
+   ============================================================ */
+
+.spectra-search-popup.MuiPaper-root {
+    width: 455px !important;
+}
+
+.spectra-popup-search-box
+.MuiTypography-root {
+    font-size: 12px !important;
+}
+
+.spectra-popup-search-box
+.MuiButton-root {
+    font-size: 9.5px !important;
+}
+
+.spectra-search-tabs
+.MuiButton-root {
+    font-size: 10px !important;
+    font-weight: 650 !important;
+
+    padding:
+        6px 11px !important;
+}
+
+.spectra-popup-section-title.MuiTypography-root {
+    font-size: 11px !important;
+}
+
+.spectra-search-result-type.MuiTypography-root {
+    font-size: 9px !important;
+}
+
+.spectra-search-result-title.MuiTypography-root {
+    font-size: 12px !important;
+}
+
+.spectra-search-result-subtitle.MuiTypography-root,
+.spectra-search-result-meta.MuiTypography-root {
+    font-size: 9px !important;
+}
+
+.spectra-popup-empty.MuiTypography-root {
+    font-size: 10.5px !important;
+}
+
+
+/* ============================================================
+   NOTIFICATION PANEL FONT
+   ============================================================ */
+
+.spectra-notification-popup.MuiPaper-root {
+    width: 355px !important;
+}
+
+.spectra-popup-heading
+> .MuiTypography-root:first-child {
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+}
+
+.spectra-popup-heading
+.MuiButton-root {
+    font-size: 9px !important;
+}
+
+.spectra-notification-copy
+.MuiTypography-root:first-child {
+    font-size: 10.5px !important;
+}
+
+.spectra-notification-copy
+.MuiTypography-root:last-child {
+    font-size: 9px !important;
+}
+
+.spectra-notification-time.MuiTypography-root {
+    font-size: 8px !important;
+}
+
+.spectra-popup-footer-button.MuiButton-root {
+    font-size: 10px !important;
+    font-weight: 600 !important;
+}
+
+.spectra-popup-empty-state
+.MuiTypography-root {
+    font-size: 10px !important;
+}
+
+
+/* ============================================================
+   APPROVAL POPUP FONT
+   ============================================================ */
+
+.spectra-approval-popup.MuiPaper-root {
+    width: 360px !important;
+}
+
+.spectra-approval-count.MuiTypography-root {
+    font-size: 9px !important;
+}
+
+.spectra-approval-request-type.MuiTypography-root {
+    font-size: 9px !important;
+}
+
+.spectra-approval-request-name.MuiTypography-root {
+    font-size: 12.5px !important;
+}
+
+.spectra-approval-info
+.MuiTypography-root:first-child {
+    font-size: 9px !important;
+}
+
+.spectra-approval-info
+.MuiTypography-root:last-child {
+    font-size: 10px !important;
+}
+
+.spectra-approval-actions
+.MuiButton-root {
+    height: 32px !important;
+
+    font-size: 9.5px !important;
+    font-weight: 650 !important;
+}
+
+
+/* ============================================================
+   QUICK ACTION FONT
+   ============================================================ */
+
+.spectra-quick-popup.MuiPaper-root {
+    width: 235px !important;
+}
+
+.spectra-quick-title.MuiTypography-root {
+    font-size: 12.5px !important;
+}
+
+.spectra-quick-action.MuiButtonBase-root {
+    padding:
+        10px 9px !important;
+}
+
+.spectra-quick-action
+.MuiTypography-root {
+    font-size: 11px !important;
+    font-weight: 520 !important;
+}
+
+.spectra-quick-action
+.MuiSvgIcon-root {
+    font-size: 17px !important;
+}
+
+.spectra-quick-action
+.MuiChip-root {
+    height: 18px !important;
+    font-size: 7.5px !important;
+}
+
+
+/* ============================================================
+   CALENDAR FONT + SIZE
+   ============================================================ */
+
+.spectra-calendar-popup.MuiPaper-root {
+    width: 300px !important;
+}
+
+.spectra-calendar-panel {
+    padding: 14px !important;
+}
+
+.spectra-calendar-heading
+.MuiTypography-root {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+}
+
+.spectra-calendar-heading
+.MuiIconButton-root {
+    width: 31px !important;
+    height: 31px !important;
+}
+
+.spectra-calendar-heading
+.MuiSvgIcon-root {
+    font-size: 19px !important;
+}
+
+.spectra-calendar-weekdays
+.MuiTypography-root {
+    font-size: 8.5px !important;
+    font-weight: 600 !important;
+}
+
+.spectra-calendar-day {
+    height: 32px !important;
+
+    font-size: 10px !important;
+    font-weight: 520 !important;
+}
+
+
+/* ============================================================
+   WINDOWS STYLE CALCULATOR - LARGER
+   ============================================================ */
+
+.spectra-win-calc.MuiPaper-root {
+    width: 365px !important;
+    max-width: calc(100vw - 30px) !important;
+
+    border-radius: 17px !important;
+}
+
+
+/* TITLE */
+
+.spectra-win-calc-titlebar {
+    height: 46px !important;
+}
+
+.spectra-win-calc-titlebar
+> .MuiTypography-root {
+    font-size: 15px !important;
+    font-weight: 650 !important;
+}
+
+.spectra-win-calc-window-actions
+.MuiIconButton-root {
+    width: 42px !important;
+}
+
+.spectra-win-calc-window-actions
+.MuiSvgIcon-root {
+    font-size: 19px !important;
+}
+
+
+/* DISPLAY */
+
+.spectra-win-calc-display {
+    min-height: 96px !important;
+
+    margin:
+        0 12px 9px !important;
+
+    padding:
+        12px 15px !important;
+}
+
+.spectra-win-calc-expression.MuiTypography-root {
+    font-size: 12px !important;
+}
+
+.spectra-win-calc-value.MuiTypography-root {
+    margin-top: 5px !important;
+
+    font-size: 34px !important;
+    font-weight: 520 !important;
+}
+
+
+/* MEMORY */
+
+.spectra-win-calc-memory {
+    gap: 6px !important;
+
+    padding:
+        0 12px 7px !important;
+}
+
+.spectra-win-calc-memory
+.MuiButton-root {
+    height: 33px !important;
+
+    font-size: 11px !important;
+}
+
+
+/* FUNCTIONS */
+
+.spectra-win-calc-functions {
+    gap: 6px !important;
+
+    padding:
+        0 12px 7px !important;
+}
+
+.spectra-win-calc-functions
+.MuiButton-root {
+    height: 40px !important;
+
+    font-size: 15px !important;
+}
+
+
+/* NUMBER KEYPAD */
+
+.spectra-win-calc-keypad {
+    gap: 6px !important;
+
+    padding:
+        0 12px 12px !important;
+}
+
+.spectra-win-calc-keypad
+.MuiButton-root {
+    height: 48px !important;
+
+    border-radius: 9px !important;
+
+    font-size: 18px !important;
+}
+
+.spectra-win-calc-keypad
+.MuiButton-root.operator {
+    font-size: 21px !important;
+}
+
+.spectra-win-calc-keypad
+.MuiButton-root.equals {
+    font-size: 21px !important;
+}
+
+
+/* ============================================================
+   FALLBACK CALCULATOR - ALSO LARGER
+   ============================================================ */
+
+.spectra-mini-calculator.MuiPaper-root {
+    width: 350px !important;
+}
+
+.spectra-mini-calculator-title {
+    height: 45px !important;
+}
+
+.spectra-mini-calculator-title
+> .MuiTypography-root {
+    font-size: 14px !important;
+}
+
+.spectra-mini-calculator-display {
+    padding:
+        16px 13px !important;
+}
+
+.spectra-mini-calculator-display
+.MuiTypography-root {
+    font-size: 31px !important;
+}
+
+.spectra-mini-calculator-grid {
+    gap: 6px !important;
+
+    padding:
+        0 11px 11px !important;
+}
+
+.spectra-mini-calculator-grid
+.MuiButton-root {
+    height: 46px !important;
+
+    font-size: 17px !important;
+}
+
+
+/* ============================================================
+   PROFILE POPUP
+   ============================================================ */
+
+.spectra-profile-popup-user
+.MuiTypography-root:first-child {
+    font-size: 11px !important;
+}
+
+.spectra-profile-popup-user
+.MuiTypography-root:last-child {
+    font-size: 9px !important;
+}
+
+.spectra-profile-logout.MuiButton-root {
+    font-size: 10.5px !important;
+}
+
+/* ============================================================
+   DASHBOARD INTERACTION SIZE V2
+   Larger professional desktop scale
+   ============================================================ */
+
+
+/* TOPBAR SEARCH */
+
+.spectra-target-search-input,
+.spectra-target-search-input .MuiInputBase-input {
+    font-size: 14px !important;
+}
+
+.spectra-target-keyboard-key {
+    font-size: 10px !important;
+}
+
+
+/* TOPBAR ACTION BUTTONS */
+
+.spectra-target-action-button.MuiButton-root,
+.spectra-target-approval.MuiButton-root {
+    font-size: 13.5px !important;
+    font-weight: 650 !important;
+}
+
+
+/* ============================================================
+   SEARCH POPUP
+   ============================================================ */
+
+.spectra-search-popup.MuiPaper-root {
+    width: 500px !important;
+}
+
+.spectra-search-popup-inner {
+    padding: 13px !important;
+}
+
+.spectra-popup-search-box {
+    height: 46px !important;
+}
+
+.spectra-popup-search-box
+.MuiTypography-root {
+    font-size: 13px !important;
+}
+
+.spectra-search-tabs
+.MuiButton-root {
+    padding: 7px 13px !important;
+
+    font-size: 11px !important;
+}
+
+.spectra-popup-section-title.MuiTypography-root {
+    font-size: 12px !important;
+}
+
+.spectra-search-result.MuiButtonBase-root {
+    padding: 12px 13px !important;
+}
+
+.spectra-search-result-type.MuiTypography-root {
+    font-size: 10px !important;
+}
+
+.spectra-search-result-title.MuiTypography-root {
+    font-size: 13px !important;
+}
+
+.spectra-search-result-subtitle.MuiTypography-root,
+.spectra-search-result-meta.MuiTypography-root {
+    font-size: 10px !important;
+}
+
+
+/* ============================================================
+   NOTIFICATIONS
+   ============================================================ */
+
+.spectra-notification-popup.MuiPaper-root {
+    width: 390px !important;
+}
+
+.spectra-notification-panel {
+    padding: 12px !important;
+}
+
+.spectra-popup-heading
+> .MuiTypography-root:first-child {
+    font-size: 14px !important;
+}
+
+.spectra-popup-heading
+.MuiButton-root {
+    font-size: 10px !important;
+}
+
+.spectra-notification-row {
+    grid-template-columns:
+        32px 1fr auto !important;
+
+    padding:
+        11px 5px !important;
+}
+
+.spectra-notification-icon {
+    width: 29px !important;
+    height: 29px !important;
+}
+
+.spectra-notification-icon
+.MuiSvgIcon-root {
+    font-size: 15px !important;
+}
+
+.spectra-notification-copy
+.MuiTypography-root:first-child {
+    font-size: 11.5px !important;
+}
+
+.spectra-notification-copy
+.MuiTypography-root:last-child {
+    font-size: 10px !important;
+}
+
+.spectra-notification-time.MuiTypography-root {
+    font-size: 9px !important;
+}
+
+.spectra-popup-footer-button.MuiButton-root {
+    font-size: 11px !important;
+}
+
+
+/* ============================================================
+   APPROVAL POPUP
+   ============================================================ */
+
+.spectra-approval-popup.MuiPaper-root {
+    width: 400px !important;
+}
+
+.spectra-approval-panel {
+    padding: 13px !important;
+}
+
+.spectra-approval-count.MuiTypography-root {
+    font-size: 10px !important;
+}
+
+.spectra-approval-request {
+    padding: 14px !important;
+}
+
+.spectra-approval-request-type.MuiTypography-root {
+    font-size: 10px !important;
+}
+
+.spectra-approval-request-name.MuiTypography-root {
+    font-size: 14px !important;
+}
+
+.spectra-approval-info
+.MuiTypography-root:first-child {
+    font-size: 10px !important;
+}
+
+.spectra-approval-info
+.MuiTypography-root:last-child {
+    font-size: 11px !important;
+}
+
+.spectra-approval-actions
+.MuiButton-root {
+    height: 35px !important;
+
+    font-size: 10.5px !important;
+}
+
+
+/* ============================================================
+   QUICK ACTIONS
+   ============================================================ */
+
+.spectra-quick-popup.MuiPaper-root {
+    width: 260px !important;
+}
+
+.spectra-quick-panel {
+    padding: 13px !important;
+}
+
+.spectra-quick-title.MuiTypography-root {
+    font-size: 14px !important;
+}
+
+.spectra-quick-action.MuiButtonBase-root {
+    padding:
+        12px 10px !important;
+}
+
+.spectra-quick-action
+.MuiTypography-root {
+    font-size: 12px !important;
+}
+
+.spectra-quick-action
+.MuiSvgIcon-root {
+    font-size: 19px !important;
+}
+
+.spectra-quick-action
+.MuiChip-root {
+    height: 19px !important;
+
+    font-size: 8px !important;
+}
+
+
+/* ============================================================
+   CALENDAR
+   ============================================================ */
+
+.spectra-calendar-popup.MuiPaper-root {
+    width: 335px !important;
+}
+
+.spectra-calendar-panel {
+    padding: 16px !important;
+}
+
+.spectra-calendar-heading {
+    grid-template-columns:
+        34px 1fr 34px !important;
+}
+
+.spectra-calendar-heading
+.MuiTypography-root {
+    font-size: 13.5px !important;
+}
+
+.spectra-calendar-heading
+.MuiIconButton-root {
+    width: 34px !important;
+    height: 34px !important;
+}
+
+.spectra-calendar-heading
+.MuiSvgIcon-root {
+    font-size: 21px !important;
+}
+
+.spectra-calendar-weekdays
+.MuiTypography-root {
+    font-size: 9.5px !important;
+}
+
+.spectra-calendar-grid {
+    gap: 5px !important;
+}
+
+.spectra-calendar-day {
+    height: 36px !important;
+
+    font-size: 11px !important;
+}
+
+
+/* ============================================================
+   WINDOWS CALCULATOR - LARGER V2
+   ============================================================ */
+
+.spectra-win-calc.MuiPaper-root {
+    width: 410px !important;
+
+    max-width:
+        calc(100vw - 32px) !important;
+
+    border-radius:
+        19px !important;
+}
+
+
+/* TITLE */
+
+.spectra-win-calc-titlebar {
+    height: 50px !important;
+}
+
+.spectra-win-calc-titlebar
+> .MuiTypography-root {
+    font-size: 16px !important;
+}
+
+.spectra-win-calc-window-actions
+.MuiIconButton-root {
+    width: 46px !important;
+}
+
+.spectra-win-calc-window-actions
+.MuiSvgIcon-root {
+    font-size: 21px !important;
+}
+
+
+/* DISPLAY */
+
+.spectra-win-calc-display {
+    min-height: 108px !important;
+
+    margin:
+        0 14px 10px !important;
+
+    padding:
+        14px 17px !important;
+}
+
+.spectra-win-calc-expression.MuiTypography-root {
+    font-size: 13px !important;
+}
+
+.spectra-win-calc-value.MuiTypography-root {
+    font-size: 39px !important;
+}
+
+
+/* MEMORY */
+
+.spectra-win-calc-memory {
+    gap: 7px !important;
+
+    padding:
+        0 14px 8px !important;
+}
+
+.spectra-win-calc-memory
+.MuiButton-root {
+    height: 36px !important;
+
+    font-size: 12px !important;
+}
+
+
+/* FUNCTIONS */
+
+.spectra-win-calc-functions {
+    gap: 7px !important;
+
+    padding:
+        0 14px 8px !important;
+}
+
+.spectra-win-calc-functions
+.MuiButton-root {
+    height: 44px !important;
+
+    font-size: 16px !important;
+}
+
+
+/* KEYPAD */
+
+.spectra-win-calc-keypad {
+    gap: 7px !important;
+
+    padding:
+        0 14px 14px !important;
+}
+
+.spectra-win-calc-keypad
+.MuiButton-root {
+    height: 53px !important;
+
+    border-radius:
+        10px !important;
+
+    font-size: 20px !important;
+}
+
+.spectra-win-calc-keypad
+.MuiButton-root.operator {
+    font-size: 23px !important;
+}
+
+.spectra-win-calc-keypad
+.MuiButton-root.equals {
+    font-size: 23px !important;
+}
+
+
+/* ============================================================
+   FALLBACK CALCULATOR
+   ============================================================ */
+
+.spectra-mini-calculator.MuiPaper-root {
+    width: 400px !important;
+}
+
+.spectra-mini-calculator-title {
+    height: 49px !important;
+}
+
+.spectra-mini-calculator-title
+> .MuiTypography-root {
+    font-size: 16px !important;
+}
+
+.spectra-mini-calculator-display {
+    padding:
+        18px 15px !important;
+}
+
+.spectra-mini-calculator-display
+.MuiTypography-root {
+    font-size: 36px !important;
+}
+
+.spectra-mini-calculator-grid
+.MuiButton-root {
+    height: 51px !important;
+
+    font-size: 19px !important;
+}
+
+
+/* ============================================================
+   PROFILE
+   ============================================================ */
+
+.spectra-profile-popup.MuiPaper-root {
+    width: 260px !important;
+}
+
+.spectra-profile-popup-user
+.MuiTypography-root:first-child {
+    font-size: 12.5px !important;
+}
+
+.spectra-profile-popup-user
+.MuiTypography-root:last-child {
+    font-size: 10px !important;
+}
+
+.spectra-profile-logout.MuiButton-root {
+    font-size: 11.5px !important;
+}
+
+
+
+/* ============================================================
+   SPECTRA SIDEBAR FORCE COLLAPSE V3
+============================================================ */
+
+/*
+ * The Header already toggles this body class.
+ * These rules make collapse work even if an older page/layout
+ * still contains a nested sidebar shell.
+ */
+
+body.spectra-sidebar-collapsed
+.spectra-dashboard-sidebar-shell {
+    display: none !important;
+
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: 0 !important;
+
+    flex: 0 0 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    overflow: hidden !important;
+}
+
+
+body.spectra-sidebar-collapsed
+.spectra-target-sidebar {
+    display: none !important;
+}
+
+
+body.spectra-sidebar-collapsed
+.spectra-dashboard {
+    grid-template-columns:
+        minmax(0, 1fr) !important;
+}
+
+
+body.spectra-sidebar-collapsed
+.spectra-dashboard-main {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    flex:
+        1 1 auto !important;
+
+    margin-left:
+        0 !important;
+
+    grid-column:
+        1 / -1 !important;
+}
+
+
+body.spectra-sidebar-collapsed
+.spectra-dashboard-header-shell {
+    width: 100% !important;
+}
+
+
+body.spectra-sidebar-collapsed
+.spectra-dashboard-scroll {
+    width: 100% !important;
+}
+
+
+/*
+ * Visible active state for the orange hamburger button.
+ */
+
+body.spectra-sidebar-collapsed
+.spectra-target-menu-button {
+    border-color:
+        rgba(255, 106, 0, 0.90) !important;
+
+    color:
+        #ff7a18 !important;
+
+    background:
+        rgba(255, 106, 0, 0.13) !important;
+
+    box-shadow:
+        0 0 18px
+        rgba(255, 106, 0, 0.16) !important;
+}
+
+
+/* SPECTRA LIVE AVATAR CIRCLE START */
+
+.spectra-dashboard-user-profile .MuiAvatar-root {
+    width: 82px !important;
+    height: 82px !important;
+    min-width: 82px !important;
+    min-height: 82px !important;
+    max-width: 82px !important;
+    max-height: 82px !important;
+
+    flex: 0 0 82px !important;
+    aspect-ratio: 1 / 1 !important;
+
+    border-radius: 50% !important;
+    overflow: hidden !important;
+
+    border: 2px solid #ff7a00 !important;
+    box-sizing: border-box !important;
+
+    padding: 0 !important;
+}
+
+.spectra-dashboard-user-profile .MuiAvatar-root img,
+.spectra-dashboard-user-profile .MuiAvatar-img {
+    width: 100% !important;
+    height: 100% !important;
+
+    display: block !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+
+    border-radius: 50% !important;
+
+    transform: none !important;
+}
+
+/* SPECTRA LIVE AVATAR CIRCLE END */
+
+
+/* SPECTRA PROFILE NAME BADGE SIZE START */
+
+.spectra-dashboard-user-profile h1,
+.spectra-dashboard-user-profile h2,
+.spectra-dashboard-user-profile h3,
+.spectra-dashboard-user-profile .MuiTypography-h4,
+.spectra-dashboard-user-profile .MuiTypography-h5,
+.spectra-dashboard-user-profile .MuiTypography-h6 {
+    font-size: 22px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+}
+
+.spectra-dashboard-user-profile .MuiChip-root,
+.spectra-dashboard-user-profile .MuiBadge-root,
+.spectra-dashboard-user-profile .spectra-admin-badge,
+.spectra-dashboard-user-profile .role-badge,
+.spectra-dashboard-user-profile .user-role-badge {
+    transform: scale(0.88) !important;
+    transform-origin: left center !important;
+}
+
+.spectra-dashboard-user-profile .MuiChip-label,
+.spectra-dashboard-user-profile .spectra-admin-badge,
+.spectra-dashboard-user-profile .role-badge,
+.spectra-dashboard-user-profile .user-role-badge {
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.3px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* SPECTRA PROFILE NAME BADGE SIZE END */
+

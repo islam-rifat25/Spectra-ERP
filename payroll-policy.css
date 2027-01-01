@@ -1,0 +1,54 @@
+/* ============================================================
+   SPECTRA FIXED 30-DAY PAYROLL POLICY UI
+============================================================ */
+
+.spectra-payroll-leave-badges {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 188px;
+    white-space: nowrap;
+}
+
+.spectra-payroll-leave-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 24px;
+    padding: 4px 7px;
+    border: 1px solid;
+    border-radius: 7px;
+    font-size: 9.5px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.01em;
+}
+
+.spectra-payroll-leave-badge.is-paid {
+    color: #c4b5fd;
+    border-color: rgba(167, 139, 250, 0.40);
+    background: rgba(139, 92, 246, 0.11);
+}
+
+.spectra-payroll-leave-badge.is-unpaid {
+    color: #fb923c;
+    border-color: rgba(249, 115, 22, 0.44);
+    background: rgba(249, 115, 22, 0.10);
+}
+
+.spectra-payroll-leave-badge.is-absent {
+    color: #fb7185;
+    border-color: rgba(251, 113, 133, 0.44);
+    background: rgba(244, 63, 94, 0.10);
+}
+
+@media (max-width: 900px) {
+    .spectra-payroll-leave-badges {
+        min-width: 172px;
+    }
+
+    .spectra-payroll-leave-badge {
+        padding-inline: 6px;
+        font-size: 9px;
+    }
+}

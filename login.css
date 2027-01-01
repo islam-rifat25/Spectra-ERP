@@ -1,0 +1,4331 @@
+:root {
+    --spectra-bg-main: #0B0F14;
+    --spectra-bg-secondary: #10151C;
+
+    --spectra-surface-1: #11161D;
+    --spectra-surface-2: #151B23;
+
+    --spectra-orange: #FF6A00;
+    --spectra-orange-hover: #FF7F1A;
+    --spectra-orange-soft: rgba(255, 106, 0, 0.14);
+    --spectra-orange-glow: rgba(255, 106, 0, 0.35);
+
+    --spectra-text-primary: #FFFFFF;
+    --spectra-text-secondary: #C9CDD3;
+    --spectra-text-muted: #8B949E;
+
+    --spectra-border: rgba(255, 255, 255, 0.10);
+    --spectra-glass-border: rgba(255, 255, 255, 0.12);
+}
+
+/* ============================================================
+   PAGE
+   ============================================================ */
+
+.spectra-login-page {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 82% 18%,
+            rgba(255, 106, 0, 0.08),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 8% 90%,
+            rgba(255, 106, 0, 0.09),
+            transparent 34%
+        ),
+        linear-gradient(
+            135deg,
+            var(--spectra-bg-main) 0%,
+            var(--spectra-bg-secondary) 52%,
+            #090C10 100%
+        );
+}
+
+.spectra-login-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.02),
+            transparent 22%
+        );
+}
+
+.spectra-login-grid-overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0.16;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 52px 52px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            transparent,
+            black 30%,
+            black 70%,
+            transparent
+        );
+}
+
+.spectra-login-glow {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.spectra-login-glow-left {
+    width: 560px;
+    height: 560px;
+    left: -300px;
+    bottom: -280px;
+
+    background: var(--spectra-orange);
+    opacity: 0.12;
+    filter: blur(150px);
+}
+
+.spectra-login-glow-right {
+    width: 520px;
+    height: 520px;
+    right: -270px;
+    top: -230px;
+
+    background: var(--spectra-orange);
+    opacity: 0.11;
+    filter: blur(150px);
+}
+
+.spectra-login-frame {
+    position: relative;
+    z-index: 2;
+
+    width: min(1180px, calc(100% - 56px));
+    margin: 28px auto;
+}
+
+.spectra-login-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(430px, 510px);
+
+    align-items: center;
+    gap: 90px;
+}
+
+/* ============================================================
+   BRAND
+   ============================================================ */
+
+.spectra-brand-panel {
+    color: var(--spectra-text-primary);
+    padding: 24px 10px;
+}
+
+.spectra-brand-chip.MuiChip-root {
+    margin-bottom: 28px;
+
+    color: var(--spectra-orange);
+
+    border:
+        1px solid
+        rgba(255, 106, 0, 0.28);
+
+    background:
+        rgba(255, 106, 0, 0.08);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.spectra-brand-chip .MuiChip-icon {
+    color: var(--spectra-orange);
+}
+
+.spectra-brand-title.MuiTypography-root {
+    margin: 0;
+
+    color: var(--spectra-text-primary);
+
+    font-size: clamp(42px, 5vw, 64px);
+    font-weight: 800;
+    line-height: 1.03;
+    letter-spacing: -2px;
+}
+
+.spectra-brand-title-accent.MuiTypography-root {
+    color: var(--spectra-orange);
+}
+
+.spectra-brand-description.MuiTypography-root {
+    max-width: 610px;
+
+    margin-top: 24px;
+    margin-bottom: 36px;
+
+    color: var(--spectra-text-secondary);
+
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.spectra-brand-features {
+    max-width: 580px;
+}
+
+.spectra-brand-feature {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 15px 17px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.07);
+
+    border-radius: 15px;
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    transition:
+        border-color 160ms ease,
+        background 160ms ease,
+        transform 160ms ease;
+}
+
+.spectra-brand-feature:hover {
+    transform: translateX(3px);
+
+    border-color:
+        rgba(255, 106, 0, 0.20);
+
+    background:
+        rgba(255, 106, 0, 0.035);
+}
+
+.spectra-brand-feature-icon {
+    display: grid;
+    flex: 0 0 auto;
+
+    width: 46px;
+    height: 46px;
+
+    place-items: center;
+
+    color: var(--spectra-orange);
+
+    border:
+        1px solid
+        rgba(255, 106, 0, 0.20);
+
+    border-radius: 12px;
+
+    background:
+        rgba(255, 106, 0, 0.09);
+}
+
+.spectra-brand-feature-title.MuiTypography-root {
+    color: var(--spectra-text-primary);
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.spectra-brand-feature-description.MuiTypography-root {
+    margin-top: 3px;
+
+    color: var(--spectra-text-muted);
+
+    font-size: 13px;
+}
+
+/* ============================================================
+   LOGIN CARD
+   ============================================================ */
+
+.spectra-login-card.MuiCard-root {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        var(--spectra-glass-border);
+
+    border-radius: 28px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(22, 28, 36, 0.82),
+            rgba(13, 17, 23, 0.72)
+        );
+
+    backdrop-filter:
+        blur(24px)
+        saturate(125%);
+
+    -webkit-backdrop-filter:
+        blur(24px)
+        saturate(125%);
+
+    box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.52),
+        0 0 0 1px rgba(255, 255, 255, 0.018),
+        0 0 70px rgba(255, 106, 0, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.055);
+}
+
+.spectra-login-card.MuiCard-root::before {
+    content: "";
+    position: absolute;
+
+    width: 70%;
+    height: 1px;
+
+    top: 0;
+    left: 15%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, 0.28),
+            transparent
+        );
+}
+
+.spectra-login-card.MuiCard-root::after {
+    content: "";
+    position: absolute;
+
+    width: 240px;
+    height: 240px;
+
+    right: -150px;
+    top: -145px;
+
+    border-radius: 50%;
+
+    background:
+        var(--spectra-orange);
+
+    opacity: 0.10;
+    filter: blur(75px);
+
+    pointer-events: none;
+}
+
+.spectra-login-card-content.MuiCardContent-root {
+    position: relative;
+    z-index: 1;
+
+    padding: 40px 42px;
+}
+
+.spectra-login-card-content.MuiCardContent-root:last-child {
+    padding-bottom: 40px;
+}
+
+/* ============================================================
+   LOGO
+   ============================================================ */
+
+.spectra-login-logo {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.spectra-login-logo-title.MuiTypography-root {
+    line-height: 1;
+
+    font-size: 45px;
+    font-weight: 850;
+
+    letter-spacing: -1.5px;
+
+    user-select: none;
+}
+
+.spectra-login-logo-primary {
+    color: var(--spectra-text-primary);
+}
+
+.spectra-login-logo-accent {
+    margin-left: 6px;
+    color: var(--spectra-orange);
+}
+
+.spectra-login-logo-subtitle.MuiTypography-root {
+    margin-top: 9px;
+
+    color: var(--spectra-text-muted);
+
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* ============================================================
+   QUOTE
+   ============================================================ */
+
+.spectra-quote-card {
+    margin-bottom: 27px;
+    padding: 20px 18px;
+
+    text-align: center;
+
+    border:
+        1px solid
+        rgba(255, 106, 0, 0.17);
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 106, 0, 0.055),
+            rgba(255, 106, 0, 0.018)
+        );
+}
+
+.spectra-quote-arabic.MuiTypography-root {
+    color: var(--spectra-text-primary);
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Segoe UI",
+        serif;
+
+    font-size: 25px;
+    line-height: 1.7;
+}
+
+.spectra-quote-english.MuiTypography-root {
+    margin-top: 7px;
+
+    color: #FFB36B;
+
+    font-size: 13px;
+    font-style: italic;
+}
+
+.spectra-quote-bangla.MuiTypography-root {
+    margin-top: 5px;
+
+    color: var(--spectra-text-secondary);
+
+    font-size: 13px;
+}
+
+.spectra-quote-reference.MuiTypography-root {
+    margin-top: 6px;
+
+    color: var(--spectra-text-muted);
+
+    font-size: 11px;
+}
+
+/* ============================================================
+   LOGIN CONTENT
+   ============================================================ */
+
+.spectra-login-section-title.MuiTypography-root {
+    color: var(--spectra-text-primary);
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.spectra-login-section-subtitle.MuiTypography-root {
+    margin-top: 4px;
+    margin-bottom: 18px;
+
+    color: var(--spectra-text-muted);
+
+    font-size: 12px;
+}
+
+.spectra-login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+/* INPUTS slightly more glassy */
+.spectra-login-input .MuiOutlinedInput-root {
+    height: 54px;
+
+    color: var(--spectra-text-primary);
+
+    border-radius: 13px;
+
+    background:
+        rgba(255, 255, 255, 0.035);
+
+    transition:
+        background 150ms ease,
+        box-shadow 150ms ease;
+}
+
+.spectra-login-input
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(255, 255, 255, 0.10);
+}
+
+.spectra-login-input
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(255, 255, 255, 0.18);
+}
+
+.spectra-login-input
+.MuiOutlinedInput-root.Mui-focused {
+    background:
+        rgba(255, 106, 0, 0.025);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(255, 106, 0, 0.075);
+}
+
+.spectra-login-input
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(255, 106, 0, 0.72);
+}
+
+.spectra-login-input
+.MuiInputBase-input::placeholder {
+    color: var(--spectra-text-muted);
+    opacity: 1;
+}
+
+.spectra-login-input-icon {
+    color: var(--spectra-text-muted);
+}
+
+.spectra-password-toggle.MuiIconButton-root {
+    color: var(--spectra-text-muted);
+}
+
+.spectra-password-toggle.MuiIconButton-root:hover {
+    color: var(--spectra-orange);
+
+    background:
+        rgba(255, 106, 0, 0.08);
+}
+
+.spectra-login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.spectra-remember.MuiFormControlLabel-root {
+    margin-left: -7px;
+    margin-right: 0;
+}
+
+.spectra-remember .MuiFormControlLabel-label {
+    color: var(--spectra-text-secondary);
+    font-size: 13px;
+}
+
+.spectra-login-checkbox.MuiCheckbox-root {
+    color: var(--spectra-text-muted);
+}
+
+.spectra-login-checkbox.MuiCheckbox-root.Mui-checked {
+    color: var(--spectra-orange);
+}
+
+.spectra-forgot-password.MuiLink-root {
+    padding: 0;
+
+    color: var(--spectra-orange);
+
+    border: 0;
+    outline: 0;
+
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+
+    cursor: pointer;
+}
+
+.spectra-forgot-password.MuiLink-root:hover {
+    color: var(--spectra-orange-hover);
+}
+/* LOGIN BUTTON more polished */
+.spectra-login-button.MuiButton-root {
+    height: 54px;
+
+    margin-top: 2px;
+
+    border-radius: 13px;
+
+    color: #FFFFFF;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    letter-spacing: 0.7px;
+
+    background:
+        linear-gradient(
+            100deg,
+            var(--spectra-orange-hover),
+            var(--spectra-orange)
+        );
+
+    box-shadow:
+        0 12px 28px
+        rgba(255, 106, 0, 0.20);
+
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease,
+        filter 150ms ease;
+}
+
+.spectra-login-button.MuiButton-root:hover {
+    transform: translateY(-1px);
+
+    background:
+        linear-gradient(
+            100deg,
+            #FF8B2C,
+            var(--spectra-orange-hover)
+        );
+
+    box-shadow:
+        0 16px 34px
+        rgba(255, 106, 0, 0.27);
+}
+
+.spectra-login-button.MuiButton-root.Mui-disabled {
+    color:
+        rgba(255, 255, 255, 0.65);
+
+    background:
+        rgba(255, 106, 0, 0.32);
+}
+
+.spectra-login-loader.MuiCircularProgress-root {
+    color: #FFFFFF;
+}
+
+.spectra-login-security-note.MuiTypography-root {
+    position: relative;
+
+    margin-top: 22px;
+
+    color: var(--spectra-text-muted);
+
+    text-align: center;
+
+    font-size: 11px;
+    letter-spacing: 0.35px;
+}
+
+.spectra-login-security-note.MuiTypography-root::before {
+    content: "●";
+
+    margin-right: 7px;
+
+    color: #22C55E;
+
+    font-size: 8px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 1000px) {
+    .spectra-login-frame {
+        width: min(540px, calc(100% - 40px));
+    }
+
+    .spectra-login-grid {
+        display: block;
+    }
+
+    .spectra-brand-panel {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .spectra-login-frame {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+    }
+
+    .spectra-login-card.MuiCard-root {
+        border-radius: 22px;
+    }
+
+    .spectra-login-card-content.MuiCardContent-root {
+        padding: 30px 22px;
+    }
+
+    .spectra-login-card-content.MuiCardContent-root:last-child {
+        padding-bottom: 30px;
+    }
+
+    .spectra-login-logo-title.MuiTypography-root {
+        font-size: 38px;
+    }
+
+    .spectra-quote-arabic.MuiTypography-root {
+        font-size: 22px;
+    }
+
+    .spectra-login-options {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .spectra-forgot-password.MuiLink-root {
+        margin-left: 3px;
+    }
+}
+/* ============================================================
+   QURAN AYAH PANEL - FINAL OVERRIDE
+   ============================================================ */
+
+.spectra-quote-card {
+    position: relative;
+    overflow: hidden;
+
+    margin-bottom: 28px;
+    padding: 23px 22px 20px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 106, 0, 0.20);
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.055),
+            rgba(255, 255, 255, 0.018)
+        );
+
+    backdrop-filter: blur(20px) saturate(120%);
+    -webkit-backdrop-filter: blur(20px) saturate(120%);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.055),
+        0 12px 32px rgba(0, 0, 0, 0.20);
+}
+
+.spectra-quote-card::before {
+    content: "";
+    position: absolute;
+
+    width: 190px;
+    height: 90px;
+
+    left: 50%;
+    top: -70px;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background: rgba(255, 106, 0, 0.26);
+    filter: blur(55px);
+
+    pointer-events: none;
+}
+
+.spectra-quote-accent {
+    width: 42px;
+    height: 2px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 999px;
+
+    background: #FF6A00;
+
+    box-shadow:
+        0 0 15px rgba(255, 106, 0, 0.45);
+}
+
+.spectra-quote-arabic.MuiTypography-root {
+    position: relative;
+
+    color: #FFFFFF;
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Segoe UI",
+        serif;
+
+    font-size: 27px;
+    font-weight: 500;
+    line-height: 1.8;
+
+    letter-spacing: 0;
+
+    text-shadow:
+        0 2px 18px rgba(255, 255, 255, 0.05);
+}
+
+.spectra-quote-bangla.MuiTypography-root {
+    margin-top: 7px;
+
+    color: #C9CDD3;
+
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.spectra-quote-reference.MuiTypography-root {
+    margin-top: 8px;
+
+    color: #FF9A4D;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 0.35px;
+}
+
+@media (max-width: 600px) {
+    .spectra-quote-card {
+        padding: 20px 16px 18px;
+    }
+
+    .spectra-quote-arabic.MuiTypography-root {
+        font-size: 23px;
+    }
+}
+/* ============================================================
+   LOGIN PAGE - FINAL SINGLE CARD LAYOUT
+   ============================================================ */
+
+.spectra-login-frame {
+    width: min(510px, calc(100% - 40px));
+    margin: 28px auto;
+}
+
+.spectra-login-card.MuiCard-root {
+    width: 100%;
+}
+
+.spectra-login-card-content.MuiCardContent-root {
+    padding: 40px 42px;
+}
+
+@media (max-width: 600px) {
+    .spectra-login-frame {
+        width: calc(100% - 24px);
+    }
+
+    .spectra-login-card-content.MuiCardContent-root {
+        padding: 30px 22px;
+    }
+}
+/* ============================================================
+   QURAN QUOTE FONT FIX - FINAL
+   ============================================================ */
+
+.spectra-quote-arabic.MuiTypography-root {
+    color: #FFFFFF;
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Amiri",
+        "Times New Roman",
+        serif;
+    font-size: 31px;
+    font-weight: 600;
+    line-height: 1.8;
+    letter-spacing: 0;
+    text-align: center;
+}
+
+.spectra-quote-bangla.MuiTypography-root {
+    margin-top: 8px;
+    color: #E5E7EB;
+    font-family:
+        "Nirmala UI",
+        "Noto Sans Bengali",
+        "Hind Siliguri",
+        "SolaimanLipi",
+        "Vrinda",
+        sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.75;
+    text-align: center;
+}
+
+.spectra-quote-english.MuiTypography-root {
+    margin-top: 7px;
+    color: #FFB36B;
+    font-family:
+        "Inter",
+        "Segoe UI",
+        "Roboto",
+        sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.spectra-quote-reference.MuiTypography-root {
+    margin-top: 10px;
+    color: #FF9A4D;
+    font-family:
+        "Nirmala UI",
+        "Noto Sans Bengali",
+        "Hind Siliguri",
+        "Segoe UI",
+        sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    text-align: center;
+}
+/* ============================================================
+   QUOTE ENGLISH TEXT - CLEAR FINAL STYLE
+   ============================================================ */
+
+.spectra-quote-english.MuiTypography-root {
+    margin-top: 8px;
+
+    color: #F2F4F7;
+
+    font-family:
+        "Segoe UI",
+        "Inter",
+        Arial,
+        sans-serif;
+
+    font-size: 14.5px;
+    font-weight: 600;
+    font-style: normal;
+
+    line-height: 1.6;
+    letter-spacing: 0.15px;
+
+    text-align: center;
+
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+/* ============================================================
+   FINAL LOGO + TYPOGRAPHY OVERRIDE
+   ============================================================ */
+
+.spectra-login-logo {
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+.spectra-login-logo-title.MuiTypography-root {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 2px;
+
+    font-family:
+        "Bahnschrift",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -1.4px;
+    user-select: none;
+}
+
+.spectra-logo-white {
+    color: #F8FAFC;
+}
+
+.spectra-logo-t-accent {
+    color: #FF6A00;
+    text-transform: uppercase;
+}
+
+.spectra-logo-erp-accent {
+    margin-left: 8px;
+    color: #FF6A00;
+}
+
+.spectra-login-logo-tagline.MuiTypography-root {
+    margin-top: 10px;
+
+    color: #AEB6C2;
+
+    font-family:
+        "Lucida Handwriting",
+        "Segoe Script",
+        "Brush Script MT",
+        cursive;
+
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.25px;
+}
+
+/* -------- Sign in heading -------- */
+
+.spectra-login-section-title.MuiTypography-root {
+    color: #FFFFFF;
+
+    font-family:
+        "Bahnschrift SemiBold",
+        "Segoe UI Semibold",
+        "Segoe UI",
+        sans-serif;
+
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0.1px;
+}
+
+/* -------- Subtitle -------- */
+
+.spectra-login-section-subtitle.MuiTypography-root {
+    margin-top: 6px;
+    margin-bottom: 18px;
+
+    color: #98A2B3;
+
+    font-family:
+        "Segoe UI",
+        "Inter",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.1px;
+}
+
+/* -------- Input text / placeholder -------- */
+
+.spectra-login-input .MuiInputBase-input {
+    font-family:
+        "Segoe UI",
+        "Inter",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+}
+
+.spectra-login-input .MuiInputBase-input::placeholder {
+    color: #8F98A5;
+    opacity: 1;
+
+    font-family:
+        "Segoe UI",
+        "Inter",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* -------- Remember me -------- */
+
+.spectra-remember .MuiFormControlLabel-label {
+    color: #D0D5DD;
+
+    font-family:
+        "Segoe UI",
+        "Inter",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* -------- Forgot password -------- */
+
+.spectra-forgot-password.MuiLink-root {
+    color: #FF8A1E;
+
+    font-family:
+        "Bahnschrift SemiBold",
+        "Segoe UI Semibold",
+        "Segoe UI",
+        sans-serif;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1px;
+}
+
+.spectra-forgot-password.MuiLink-root:hover {
+    color: #FFA347;
+}
+
+/* -------- Login button -------- */
+
+.spectra-login-button.MuiButton-root {
+    font-family:
+        "Bahnschrift SemiBold",
+        "Segoe UI Semibold",
+        "Segoe UI",
+        sans-serif;
+
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+/* -------- Security note -------- */
+
+.spectra-login-security-note.MuiTypography-root {
+    margin-top: 22px;
+
+    color: #98A2B3;
+
+    font-family:
+        "Segoe UI",
+        "Inter",
+        Arial,
+        sans-serif;
+
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    text-align: center;
+}
+/* ============================================================
+   LOGO MINI FIX
+   ============================================================ */
+
+.spectra-logo-t-accent {
+    color: #FF6A00;
+    text-transform: none;
+}
+
+.spectra-login-logo-tagline.MuiTypography-root {
+    margin-top: 10px;
+
+    color: #C8CFD8;
+
+    font-family:
+        "Lucida Handwriting",
+        "Segoe Script",
+        "Brush Script MT",
+        cursive;
+
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.25px;
+}
+
+.spectra-tagline-concept {
+    color: #FFB36B;
+}
+/* FINAL TAGLINE SIZE */
+.spectra-login-logo-tagline.MuiTypography-root {
+    font-size: 12.5px;
+    line-height: 1.35;
+    letter-spacing: 0.15px;
+}
+
+.spectra-tagline-concept {
+    color: #FFB36B;
+}
+/* ============================================================
+   FINAL GLASS EFFECT UPGRADE
+   ============================================================ */
+
+/* Main card */
+.spectra-login-card.MuiCard-root {
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30, 38, 50, 0.58),
+            rgba(11, 17, 24, 0.42)
+        ) !important;
+
+    backdrop-filter:
+        blur(34px)
+        saturate(150%)
+        brightness(1.05) !important;
+
+    -webkit-backdrop-filter:
+        blur(34px)
+        saturate(150%)
+        brightness(1.05) !important;
+
+    box-shadow:
+        0 32px 90px rgba(0, 0, 0, 0.50),
+        0 0 0 1px rgba(255, 255, 255, 0.03),
+        inset 0 1px 0 rgba(255, 255, 255, 0.11),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.03),
+        0 0 65px rgba(255, 106, 0, 0.08) !important;
+}
+
+.spectra-login-card.MuiCard-root::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.09),
+            rgba(255, 255, 255, 0.02) 20%,
+            rgba(255, 255, 255, 0.00) 42%
+        ) !important;
+}
+
+.spectra-login-card.MuiCard-root::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: -120px;
+    top: -120px;
+    border-radius: 50%;
+    pointer-events: none;
+
+    background: radial-gradient(
+        circle,
+        rgba(255, 106, 0, 0.18) 0%,
+        rgba(255, 106, 0, 0.06) 40%,
+        transparent 72%
+    ) !important;
+
+    filter: blur(28px);
+}
+
+/* Quote glass panel */
+.spectra-quote-card {
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.08),
+            rgba(255, 255, 255, 0.025)
+        ) !important;
+
+    backdrop-filter:
+        blur(24px)
+        saturate(145%) !important;
+
+    -webkit-backdrop-filter:
+        blur(24px)
+        saturate(145%) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.10),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.03),
+        0 14px 34px rgba(0, 0, 0, 0.20),
+        0 0 25px rgba(255, 106, 0, 0.05) !important;
+}
+
+.spectra-quote-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.07),
+            rgba(255,255,255,0.02) 28%,
+            rgba(255,255,255,0) 55%
+        );
+}
+
+/* Input glass effect */
+.spectra-login-input .MuiOutlinedInput-root {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.06),
+            rgba(255, 255, 255, 0.025)
+        ) !important;
+
+    backdrop-filter:
+        blur(16px)
+        saturate(140%) !important;
+
+    -webkit-backdrop-filter:
+        blur(16px)
+        saturate(140%) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.05),
+        0 6px 18px rgba(0, 0, 0, 0.14) !important;
+}
+
+.spectra-login-input
+.MuiOutlinedInput-notchedOutline {
+    border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.spectra-login-input
+.MuiOutlinedInput-root:hover {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.08),
+            rgba(255, 255, 255, 0.03)
+        ) !important;
+}
+
+.spectra-login-input
+.MuiOutlinedInput-root.Mui-focused {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.09),
+            rgba(255, 106, 0, 0.04)
+        ) !important;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 106, 0, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.07),
+        0 12px 26px rgba(0, 0, 0, 0.16) !important;
+}
+
+/* Login button a bit more premium */
+.spectra-login-button.MuiButton-root {
+    box-shadow:
+        0 16px 36px rgba(255, 106, 0, 0.22),
+        0 0 22px rgba(255, 106, 0, 0.10) !important;
+}
+
+/* Page ambient glow */
+.spectra-login-page::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 22% 30%,
+            rgba(255,255,255,0.03),
+            transparent 22%
+        ),
+        radial-gradient(
+            circle at 78% 24%,
+            rgba(255,255,255,0.025),
+            transparent 20%
+        );
+}
+/* ============================================================
+   LOGIN COPYRIGHT
+   ============================================================ */
+
+.spectra-login-copyright {
+    width: 100%;
+
+    margin-top: 11px;
+
+    color:
+        rgba(255,255,255,0.48);
+
+    font-family:
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 9.5px;
+    font-weight: 400;
+
+    letter-spacing: 0.25px;
+
+    text-align: center;
+}
+
+/* ============================================================
+   LOGIN FOOTER COPYRIGHT
+   ============================================================ */
+
+.spectra-login-footer-copyright {
+    width: 100%;
+
+    margin-top: 7px;
+
+    color: rgba(255,255,255,0.46);
+
+    font-family:
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 9.5px;
+    font-weight: 400;
+
+    letter-spacing: 0.25px;
+
+    text-align: center;
+}
+
+/* ============================================================
+   PREMIUM GLASS SHINE OVERRIDES
+   ============================================================ */
+
+/* MAIN LOGIN CARD */
+.spectra-login-card.MuiCard-root {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    border: 1px solid rgba(255,255,255,0.14);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 29, 42, 0.78) 0%,
+            rgba(11, 18, 28, 0.68) 45%,
+            rgba(8, 14, 24, 0.78) 100%
+        ) !important;
+
+    backdrop-filter: blur(34px) saturate(150%);
+    -webkit-backdrop-filter: blur(34px) saturate(150%);
+
+    box-shadow:
+        0 24px 80px rgba(0,0,0,0.58),
+        0 0 0 1px rgba(255,255,255,0.025),
+        inset 0 1px 0 rgba(255,255,255,0.16),
+        inset 0 -1px 0 rgba(255,255,255,0.03),
+        0 0 40px rgba(255,106,0,0.08);
+}
+
+.spectra-login-card.MuiCard-root::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(255,255,255,0.16) 0%,
+            rgba(255,255,255,0.07) 10%,
+            rgba(255,255,255,0.02) 22%,
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 20% 0%,
+            rgba(255,255,255,0.16),
+            transparent 28%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.08),
+            transparent 24%
+        );
+}
+
+.spectra-login-card.MuiCard-root::after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 96px;
+    height: 96px;
+    pointer-events: none;
+    z-index: 0;
+
+    border-radius: 50% 12% 50% 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 35%,
+            rgba(255, 205, 140, 0.98) 0%,
+            rgba(255, 154, 54, 0.92) 18%,
+            rgba(255, 106, 0, 0.58) 42%,
+            rgba(255, 106, 0, 0.00) 76%
+        );
+
+    filter: blur(10px);
+    opacity: 0.95;
+
+    box-shadow:
+        0 0 22px rgba(255,106,0,0.40),
+        0 0 55px rgba(255,106,0,0.18);
+}
+
+/* CONTENT ABOVE EFFECT LAYERS */
+.spectra-login-card-content.MuiCardContent-root {
+    position: relative;
+    z-index: 2;
+}
+
+/* QURAN / QUOTE BOX */
+.spectra-quote-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    border: 1px solid rgba(255,255,255,0.12) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.12) 0%,
+            rgba(255,255,255,0.06) 18%,
+            rgba(22,33,48,0.72) 48%,
+            rgba(12,21,34,0.72) 100%
+        ) !important;
+
+    backdrop-filter: blur(24px) saturate(145%);
+    -webkit-backdrop-filter: blur(24px) saturate(145%);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        inset 0 -1px 0 rgba(255,255,255,0.03),
+        0 12px 30px rgba(0,0,0,0.24),
+        0 0 22px rgba(255,106,0,0.05);
+}
+
+.spectra-quote-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background:
+        linear-gradient(
+            115deg,
+            rgba(255,255,255,0.16) 0%,
+            rgba(255,255,255,0.08) 10%,
+            rgba(255,255,255,0.03) 20%,
+            transparent 36%
+        ),
+        radial-gradient(
+            circle at 75% 0%,
+            rgba(255,255,255,0.10),
+            transparent 26%
+        );
+}
+
+.spectra-quote-card::after {
+    content: "";
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 56px;
+    height: 56px;
+    pointer-events: none;
+    z-index: 0;
+
+    border-radius: 50% 25% 50% 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 35%,
+            rgba(255,220,170,0.95) 0%,
+            rgba(255,164,74,0.92) 22%,
+            rgba(255,106,0,0.55) 44%,
+            rgba(255,106,0,0) 76%
+        );
+
+    filter: blur(7px);
+    opacity: 0.92;
+}
+
+.spectra-quote-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* INPUTS slightly more glassy */
+.spectra-login-input .MuiOutlinedInput-root {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.07),
+            rgba(255,255,255,0.03)
+        ) !important;
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* LOGIN BUTTON more polished */
+.spectra-login-button.MuiButton-root {
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.28),
+        0 14px 34px rgba(255,106,0,0.28),
+        0 0 28px rgba(255,106,0,0.14) !important;
+}
+
+.spectra-login-button.MuiButton-root:hover {
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.34),
+        0 18px 40px rgba(255,106,0,0.34),
+        0 0 36px rgba(255,106,0,0.20) !important;
+}
+
+/* ============================================================
+   LOGIN SIGN UP BUTTON FINAL
+   ============================================================ */
+
+.spectra-signup-button.MuiButton-root {
+    height: 47px;
+
+    margin-top: 10px;
+
+    border:
+        1px solid
+        rgba(255,126,28,0.72);
+
+    border-radius: 12px;
+
+    color: #FF8A2A;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,106,0,0.075),
+            rgba(255,106,0,0.025)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.06),
+        0 0 20px
+            rgba(255,106,0,0.06);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition:
+        all 170ms ease;
+}
+
+
+.spectra-signup-button.MuiButton-root:hover {
+    color: #FFFFFF;
+
+    border-color: #FF7A18;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,126,28,0.25),
+            rgba(255,86,0,0.16)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.11),
+        0 10px 26px
+            rgba(255,106,0,0.13),
+        0 0 24px
+            rgba(255,106,0,0.09);
+
+    transform:
+        translateY(-1px);
+}
+
+/* ============================================================
+   LOGIN / SIGN UP BUTTON TEXT SIZE FINAL
+   ============================================================ */
+
+.spectra-login-button.MuiButton-root {
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.7px !important;
+}
+
+.spectra-signup-button.MuiButton-root {
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.7px !important;
+}
+
+/* AUTH TAGLINE PROFESSIONAL FONT */
+
+.spectra-login-card [class*="tagline"],
+.spectra-login-card [class*="tagline"] * {
+    font-family:
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        sans-serif !important;
+
+    font-style: normal !important;
+
+    font-weight: 500 !important;
+
+    letter-spacing: 0.2px !important;
+}
+
+/* SPECTRA LOGIN ARABIC ORANGE START */
+
+.spectra-quote-arabic.MuiTypography-root {
+    color: #FF9A55 !important;
+
+    text-shadow:
+        0 0 14px rgba(255, 154, 85, 0.18),
+        0 2px 18px rgba(255, 106, 0, 0.08) !important;
+}
+
+/* SPECTRA LOGIN ARABIC ORANGE END */
+
+/* SPECTRA PREMIUM LOGIN LOGO START */
+
+.spectra-login-logo {
+    position: relative !important;
+    isolation: isolate;
+    overflow: visible !important;
+}
+
+.spectra-login-logo::before {
+    content: "";
+    position: absolute;
+
+    width: 78%;
+    height: 72%;
+
+    left: 11%;
+    top: 13%;
+
+    border-radius: 999px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(255, 106, 0, 0.20) 0%,
+            rgba(255, 106, 0, 0.075) 42%,
+            rgba(255, 106, 0, 0.018) 64%,
+            transparent 78%
+        );
+
+    filter: blur(20px);
+
+    opacity: 0.78;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.spectra-login-logo img {
+    position: relative;
+
+    z-index: 1;
+
+    opacity: 1 !important;
+
+    filter:
+        brightness(1.03)
+        contrast(1.05)
+        saturate(1.045)
+        drop-shadow(
+            0 7px 14px
+            rgba(0, 0, 0, 0.40)
+        )
+        drop-shadow(
+            0 0 7px
+            rgba(255, 106, 0, 0.13)
+        ) !important;
+
+    transition:
+        transform 190ms ease,
+        filter 190ms ease;
+
+    transform-origin: center;
+}
+
+.spectra-login-logo:hover img {
+    transform:
+        translateY(-1px)
+        scale(1.012);
+
+    filter:
+        brightness(1.05)
+        contrast(1.06)
+        saturate(1.06)
+        drop-shadow(
+            0 9px 18px
+            rgba(0, 0, 0, 0.44)
+        )
+        drop-shadow(
+            0 0 11px
+            rgba(255, 106, 0, 0.20)
+        ) !important;
+}
+
+/* SPECTRA PREMIUM LOGIN LOGO END */
+
+
+/* ============================================================
+   SPECTRA LOGIN VIDEO PLAYLIST CSS V3
+   ALL VIDEOS ALWAYS MUTED
+============================================================ */
+
+
+/* Disable previous single-video visual layer */
+
+.spectra-login-background-video-v2 {
+
+    display:
+        none !important;
+}
+
+
+/* There is no sound control in V3 */
+
+.spectra-login-sound-v2 {
+
+    display:
+        none !important;
+}
+
+
+/* ------------------------------------------------------------
+   PLAYLIST STAGE
+------------------------------------------------------------ */
+
+.spectra-login-video-playlist-v3 {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    z-index:
+        0;
+
+    overflow:
+        hidden;
+
+    background:
+        #020509;
+
+    pointer-events:
+        none;
+}
+
+
+/* ------------------------------------------------------------
+   TWO VIDEO LAYERS FOR CROSS-FADE
+------------------------------------------------------------ */
+
+.spectra-login-playlist-video-v3 {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        cover;
+
+    object-position:
+        center center;
+
+    opacity:
+        0;
+
+    background:
+        #000;
+
+    filter:
+        brightness(.50)
+        contrast(1.07)
+        saturate(.88);
+
+    transform:
+        scale(1.015);
+
+    transition:
+        opacity 850ms ease;
+
+    will-change:
+        opacity;
+
+    pointer-events:
+        none;
+}
+
+
+.spectra-login-playlist-video-active-v3 {
+
+    opacity:
+        1;
+}
+
+
+/* ------------------------------------------------------------
+   CINEMATIC LOGIN READABILITY OVERLAY
+------------------------------------------------------------ */
+
+.spectra-login-playlist-overlay-v3 {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    z-index:
+        2;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 44%,
+            rgba(3,8,14,.08) 0%,
+            rgba(3,8,14,.24) 46%,
+            rgba(2,5,9,.64) 100%
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(1,5,9,.46) 0%,
+            rgba(2,7,12,.13) 50%,
+            rgba(1,5,9,.46) 100%
+        ),
+
+        linear-gradient(
+            180deg,
+            rgba(0,0,0,.20) 0%,
+            rgba(0,0,0,.04) 47%,
+            rgba(0,0,0,.45) 100%
+        );
+
+    pointer-events:
+        none;
+}
+
+
+/* Login decorations */
+
+.spectra-login-grid-overlay,
+.spectra-login-glow {
+
+    position:
+        absolute;
+
+    z-index:
+        2 !important;
+
+    pointer-events:
+        none;
+}
+
+
+/* Login content always above videos */
+
+.spectra-login-frame {
+
+    position:
+        relative !important;
+
+    z-index:
+        5 !important;
+}
+
+
+/* Login page clips background playlist */
+
+.spectra-login-page {
+
+    position:
+        relative !important;
+
+    isolation:
+        isolate;
+
+    overflow:
+        hidden !important;
+
+    background:
+        #020509 !important;
+}
+
+
+/* Premium login card readability */
+
+.spectra-login-card {
+
+    position:
+        relative;
+
+    z-index:
+        6;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(9,17,26,.86),
+            rgba(4,10,16,.78)
+        ) !important;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .105
+        ) !important;
+
+    box-shadow:
+
+        inset 0 1px 0
+            rgba(
+                255,
+                255,
+                255,
+                .055
+            ),
+
+        0 28px 75px
+            rgba(
+                0,
+                0,
+                0,
+                .44
+            ) !important;
+
+    -webkit-backdrop-filter:
+        blur(18px)
+        saturate(1.10);
+
+    backdrop-filter:
+        blur(18px)
+        saturate(1.10);
+}
+
+
+/* SPECTRA LOGIN VIDEO PLAYLIST CSS V3 */
+
+
+/* ============================================================
+   SPECTRA LOGIN VIDEO TRANSPARENT AUDIO CSS V4
+============================================================ */
+
+
+/* ------------------------------------------------------------
+   DISABLE OLD VIDEO UI
+------------------------------------------------------------ */
+
+.spectra-login-video-playlist-v3,
+.spectra-login-background-video-v2,
+.spectra-login-sound-v2 {
+
+    display:
+        none !important;
+}
+
+
+/* ------------------------------------------------------------
+   VIDEO PLAYLIST
+------------------------------------------------------------ */
+
+.spectra-login-video-playlist-v4 {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    z-index:
+        0;
+
+    overflow:
+        hidden;
+
+    background:
+        #020509;
+
+    pointer-events:
+        none;
+}
+
+
+.spectra-login-playlist-video-v4 {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        cover;
+
+    object-position:
+        center center;
+
+    opacity:
+        0;
+
+    background:
+        #000;
+
+    filter:
+        brightness(.72)
+        contrast(1.04)
+        saturate(.96);
+
+    transform:
+        scale(1.01);
+
+    transition:
+        opacity 850ms ease;
+
+    will-change:
+        opacity;
+
+    pointer-events:
+        none;
+}
+
+
+.spectra-login-playlist-video-active-v4 {
+
+    opacity:
+        1;
+}
+
+
+/* ------------------------------------------------------------
+   LIGHTER OVERLAY
+   Lets more background video remain visible.
+------------------------------------------------------------ */
+
+.spectra-login-playlist-overlay-v4 {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(3,8,14,.02) 0%,
+            rgba(3,8,14,.08) 46%,
+            rgba(1,4,8,.29) 100%
+        ),
+
+        linear-gradient(
+            180deg,
+            rgba(0,0,0,.06) 0%,
+            rgba(0,0,0,.015) 46%,
+            rgba(0,0,0,.21) 100%
+        );
+
+    pointer-events:
+        none;
+}
+
+
+/* ------------------------------------------------------------
+   MAIN LOGIN CARD - MUCH MORE TRANSPARENT
+------------------------------------------------------------ */
+
+.spectra-login-card.MuiCard-root,
+.spectra-login-card {
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(7,15,24,.46),
+            rgba(4,9,16,.32)
+        ) !important;
+
+    border:
+        1px solid
+        rgba(255,255,255,.14) !important;
+
+    box-shadow:
+
+        inset 0 1px 0
+            rgba(255,255,255,.06),
+
+        0 24px 65px
+            rgba(0,0,0,.30),
+
+        0 0 40px
+            rgba(255,106,0,.025) !important;
+
+    -webkit-backdrop-filter:
+        blur(7px)
+        saturate(1.04) !important;
+
+    backdrop-filter:
+        blur(7px)
+        saturate(1.04) !important;
+}
+
+
+/* Reduce old orange decorative haze */
+
+.spectra-login-card.MuiCard-root::after {
+
+    opacity:
+        .035 !important;
+
+    filter:
+        blur(90px) !important;
+}
+
+
+/* ------------------------------------------------------------
+   QUOTE PANEL TRANSPARENCY
+------------------------------------------------------------ */
+
+.spectra-quote-card {
+
+    background:
+
+        linear-gradient(
+            180deg,
+            rgba(8,17,27,.30),
+            rgba(5,11,19,.20)
+        ) !important;
+
+    border-color:
+        rgba(255,255,255,.13) !important;
+
+    -webkit-backdrop-filter:
+        blur(4px)
+        saturate(1.03);
+
+    backdrop-filter:
+        blur(4px)
+        saturate(1.03);
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,.025);
+}
+
+
+/* ------------------------------------------------------------
+   INPUTS
+------------------------------------------------------------ */
+
+.spectra-login-input
+.MuiOutlinedInput-root {
+
+    background:
+        rgba(7,15,24,.37) !important;
+
+    -webkit-backdrop-filter:
+        blur(4px);
+
+    backdrop-filter:
+        blur(4px);
+}
+
+
+/* ------------------------------------------------------------
+   AUDIO CONTROLLER
+------------------------------------------------------------ */
+
+.spectra-login-audio-control-v4 {
+
+    position:
+        fixed;
+
+    right:
+        20px;
+
+    bottom:
+        18px;
+
+    z-index:
+        2147483000;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    padding:
+        7px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.14);
+
+    border-radius:
+        14px;
+
+    background:
+        rgba(5,11,18,.52);
+
+    box-shadow:
+
+        inset 0 1px 0
+            rgba(255,255,255,.05),
+
+        0 12px 34px
+            rgba(0,0,0,.28);
+
+    -webkit-backdrop-filter:
+        blur(12px)
+        saturate(1.08);
+
+    backdrop-filter:
+        blur(12px)
+        saturate(1.08);
+}
+
+
+.spectra-login-audio-button-v4 {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        7px;
+
+    height:
+        34px;
+
+    min-width:
+        88px;
+
+    padding:
+        0 12px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.11);
+
+    border-radius:
+        9px;
+
+    color:
+        #A7B0BC;
+
+    background:
+        rgba(255,255,255,.035);
+
+    font-family:
+        inherit;
+
+    font-size:
+        9px;
+
+    font-weight:
+        850;
+
+    letter-spacing:
+        .55px;
+
+    cursor:
+        pointer;
+
+    outline:
+        none;
+
+    transition:
+        border-color 150ms ease,
+        color 150ms ease,
+        background 150ms ease,
+        transform 150ms ease;
+}
+
+
+.spectra-login-audio-button-v4:hover {
+
+    color:
+        #FFFFFF;
+
+    border-color:
+        rgba(255,106,0,.38);
+
+    background:
+        rgba(255,106,0,.08);
+
+    transform:
+        translateY(-1px);
+}
+
+
+.spectra-login-audio-button-on-v4 {
+
+    color:
+        #FFD0AA;
+
+    border-color:
+        rgba(255,106,0,.42);
+
+    background:
+        rgba(255,106,0,.105);
+}
+
+
+.spectra-login-audio-icon-v4 {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    width:
+        17px;
+
+    font-size:
+        13px;
+
+    line-height:
+        1;
+}
+
+
+.spectra-login-volume-wrap-v4 {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        7px;
+
+    width:
+        150px;
+
+    padding-right:
+        6px;
+}
+
+
+.spectra-login-volume-v4 {
+
+    width:
+        108px;
+
+    height:
+        4px;
+
+    cursor:
+        pointer;
+
+    accent-color:
+        #FF6A00;
+}
+
+
+.spectra-login-volume-value-v4 {
+
+    width:
+        31px;
+
+    color:
+        #B7C0CB;
+
+    font-size:
+        9px;
+
+    font-weight:
+        800;
+
+    text-align:
+        right;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* ------------------------------------------------------------
+   CONTENT ABOVE VIDEO
+------------------------------------------------------------ */
+
+.spectra-login-frame {
+
+    position:
+        relative !important;
+
+    z-index:
+        5 !important;
+}
+
+
+.spectra-login-grid-overlay,
+.spectra-login-glow {
+
+    z-index:
+        2 !important;
+
+    pointer-events:
+        none !important;
+}
+
+
+.spectra-login-page {
+
+    position:
+        relative !important;
+
+    isolation:
+        isolate;
+
+    overflow:
+        hidden !important;
+
+    background:
+        #020509 !important;
+}
+
+
+@media (max-width: 700px) {
+
+    .spectra-login-audio-control-v4 {
+
+        right:
+            10px;
+
+        bottom:
+            10px;
+    }
+
+
+    .spectra-login-volume-wrap-v4 {
+
+        width:
+            120px;
+    }
+
+
+    .spectra-login-volume-v4 {
+
+        width:
+            78px;
+    }
+}
+
+
+/* SPECTRA LOGIN VIDEO TRANSPARENT AUDIO CSS V4 */
+
+
+/* ============================================================
+   SPECTRA DAILY FULL QURAN CSS V6_1
+============================================================ */
+
+.spectra-full-quran-card-v6-1 {
+
+    position:
+        relative;
+
+    overflow:
+        hidden;
+
+    padding:
+        16px 18px 15px !important;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .14
+        ) !important;
+
+    border-radius:
+        17px !important;
+
+    background:
+
+        radial-gradient(
+            circle at 5% 8%,
+            rgba(
+                255,
+                122,
+                24,
+                .13
+            ),
+            transparent 24%
+        ),
+
+        linear-gradient(
+            145deg,
+            rgba(
+                7,
+                15,
+                24,
+                .31
+            ),
+            rgba(
+                3,
+                9,
+                15,
+                .19
+            )
+        ) !important;
+
+    -webkit-backdrop-filter:
+        blur(4px)
+        saturate(1.04);
+
+    backdrop-filter:
+        blur(4px)
+        saturate(1.04);
+}
+
+
+/* HEADER */
+
+.spectra-full-quran-header-v6-1 {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        10px;
+
+    margin-bottom:
+        3px;
+}
+
+
+.spectra-full-quran-label-v6-1.MuiTypography-root {
+
+    color:
+        #FF8A2D;
+
+    font-size:
+        8px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        .85px;
+}
+
+
+.spectra-full-quran-date-v6-1.MuiTypography-root {
+
+    color:
+        rgba(
+            220,
+            229,
+            238,
+            .58
+        );
+
+    font-size:
+        8px;
+
+    font-weight:
+        700;
+
+    white-space:
+        nowrap;
+}
+
+
+/* SCROLL AREA */
+
+.spectra-full-quran-scroll-v6-1 {
+
+    max-height:
+        275px;
+
+    overflow-x:
+        hidden;
+
+    overflow-y:
+        auto;
+
+    padding:
+        0 7px 2px;
+
+    scrollbar-width:
+        thin;
+
+    scrollbar-color:
+        rgba(
+            255,
+            106,
+            0,
+            .36
+        )
+        rgba(
+            255,
+            255,
+            255,
+            .025
+        );
+}
+
+
+.spectra-full-quran-scroll-v6-1::-webkit-scrollbar {
+
+    width:
+        5px;
+}
+
+
+.spectra-full-quran-scroll-v6-1::-webkit-scrollbar-thumb {
+
+    border-radius:
+        999px;
+
+    background:
+        rgba(
+            255,
+            106,
+            0,
+            .36
+        );
+}
+
+
+/* ARABIC */
+
+.spectra-full-quran-arabic-v6-1.MuiTypography-root {
+
+    margin:
+        0 auto !important;
+
+    color:
+        #FF9147 !important;
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Amiri",
+        "Segoe UI",
+        serif !important;
+
+    font-size:
+        clamp(
+            21px,
+            2vw,
+            29px
+        ) !important;
+
+    font-weight:
+        600 !important;
+
+    line-height:
+        1.72 !important;
+
+    letter-spacing:
+        0 !important;
+
+    text-align:
+        center;
+
+    white-space:
+        normal;
+}
+
+
+/* BANGLA */
+
+.spectra-full-quran-bangla-v6-1.MuiTypography-root {
+
+    margin-top:
+        7px !important;
+
+    color:
+        #F4F6F8 !important;
+
+    font-family:
+        "Nirmala UI",
+        "Segoe UI",
+        sans-serif !important;
+
+    font-size:
+        12.5px !important;
+
+    font-weight:
+        650 !important;
+
+    line-height:
+        1.55 !important;
+
+    text-align:
+        center;
+}
+
+
+/* ENGLISH */
+
+.spectra-full-quran-english-v6-1.MuiTypography-root {
+
+    margin-top:
+        8px !important;
+
+    color:
+        rgba(
+            245,
+            248,
+            251,
+            .86
+        ) !important;
+
+    font-size:
+        10.8px !important;
+
+    font-style:
+        normal !important;
+
+    font-weight:
+        700 !important;
+
+    line-height:
+        1.5 !important;
+
+    text-align:
+        center;
+}
+
+
+/* REFERENCE */
+
+.spectra-full-quran-reference-v6-1.MuiTypography-root {
+
+    display:
+        table;
+
+    margin:
+        10px auto 0 !important;
+
+    padding:
+        3px 11px;
+
+    color:
+        #FF8A22 !important;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            106,
+            0,
+            .20
+        );
+
+    border-radius:
+        999px;
+
+    background:
+        rgba(
+            255,
+            106,
+            0,
+            .055
+        );
+
+    font-family:
+        "Nirmala UI",
+        "Segoe UI",
+        sans-serif;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        850 !important;
+
+    text-align:
+        center;
+}
+
+
+/* LOADING / ERROR */
+
+.spectra-full-quran-status-v6-1 {
+
+    display:
+        flex;
+
+    min-height:
+        118px;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    flex-direction:
+        column;
+
+    gap:
+        5px;
+
+    color:
+        #D8E0E8;
+
+    text-align:
+        center;
+}
+
+
+.spectra-full-quran-status-v6-1
+.MuiTypography-root {
+
+    font-size:
+        11px;
+
+    font-weight:
+        700;
+}
+
+
+.spectra-full-quran-status-small-v6-1.MuiTypography-root {
+
+    color:
+        #8290A0;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        600 !important;
+}
+
+
+@media (max-width: 600px) {
+
+    .spectra-full-quran-scroll-v6-1 {
+
+        max-height:
+            230px;
+    }
+
+
+    .spectra-full-quran-arabic-v6-1.MuiTypography-root {
+
+        font-size:
+            21px !important;
+    }
+}
+
+
+/* SPECTRA DAILY FULL QURAN CSS V6_1 */
+
+
+
+/* SPECTRA_LOGIN_PREMIUM_QURAN_AUDIO_START */
+
+
+/* ============================================================
+   PREMIUM SPECTRA LOGIN LOGO
+============================================================ */
+
+.spectra-login-logo {
+
+    position:
+        relative !important;
+
+    isolation:
+        isolate !important;
+
+    width:
+        min(460px, 96%) !important;
+
+    margin:
+        0 auto 28px !important;
+
+    padding:
+        19px 28px 18px !important;
+
+    box-sizing:
+        border-box !important;
+
+    overflow:
+        hidden !important;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            122,
+            26,
+            .16
+        ) !important;
+
+    border-radius:
+        26px !important;
+
+    background:
+        radial-gradient(
+            circle at 76% 5%,
+            rgba(
+                255,
+                122,
+                26,
+                .11
+            ),
+            transparent 42%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(
+                18,
+                27,
+                38,
+                .92
+            ),
+            rgba(
+                10,
+                16,
+                24,
+                .84
+            )
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(
+            255,
+            255,
+            255,
+            .04
+        ),
+        0 18px 50px
+        rgba(
+            0,
+            0,
+            0,
+            .28
+        ),
+        0 0 34px
+        rgba(
+            255,
+            106,
+            0,
+            .045
+        ) !important;
+
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 180ms ease !important;
+}
+
+
+.spectra-login-logo::before {
+
+    content:
+        "" !important;
+
+    position:
+        absolute !important;
+
+    width:
+        72% !important;
+
+    height:
+        80% !important;
+
+    left:
+        14% !important;
+
+    top:
+        5% !important;
+
+    z-index:
+        0 !important;
+
+    border-radius:
+        50% !important;
+
+    pointer-events:
+        none !important;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(
+                255,
+                122,
+                26,
+                .13
+            ) 0%,
+            rgba(
+                255,
+                122,
+                26,
+                .045
+            ) 40%,
+            transparent 72%
+        ) !important;
+
+    filter:
+        blur(18px) !important;
+}
+
+
+.spectra-login-logo::after {
+
+    content:
+        "" !important;
+
+    position:
+        absolute !important;
+
+    left:
+        14% !important;
+
+    right:
+        14% !important;
+
+    bottom:
+        8px !important;
+
+    height:
+        1px !important;
+
+    z-index:
+        0 !important;
+
+    pointer-events:
+        none !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(
+                255,
+                122,
+                26,
+                .68
+            ),
+            rgba(
+                255,
+                255,
+                255,
+                .18
+            ),
+            rgba(
+                255,
+                122,
+                26,
+                .68
+            ),
+            transparent
+        ) !important;
+
+    box-shadow:
+        0 0 12px
+        rgba(
+            255,
+            122,
+            26,
+            .23
+        ) !important;
+}
+
+
+.spectra-login-logo img {
+
+    position:
+        relative !important;
+
+    z-index:
+        2 !important;
+
+    display:
+        block !important;
+
+    width:
+        min(400px, 100%) !important;
+
+    height:
+        auto !important;
+
+    margin:
+        0 auto !important;
+
+    opacity:
+        1 !important;
+
+    filter:
+        brightness(1.055)
+        contrast(1.075)
+        saturate(1.05)
+        drop-shadow(
+            0 7px 16px
+            rgba(
+                0,
+                0,
+                0,
+                .38
+            )
+        )
+        drop-shadow(
+            0 0 8px
+            rgba(
+                255,
+                122,
+                26,
+                .055
+            )
+        ) !important;
+
+    transform:
+        translateZ(0) !important;
+
+    transition:
+        transform 180ms ease,
+        filter 180ms ease !important;
+}
+
+
+.spectra-login-logo:hover {
+
+    transform:
+        translateY(-1px) !important;
+
+    border-color:
+        rgba(
+            255,
+            122,
+            26,
+            .26
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(
+            255,
+            255,
+            255,
+            .05
+        ),
+        0 22px 56px
+        rgba(
+            0,
+            0,
+            0,
+            .31
+        ),
+        0 0 38px
+        rgba(
+            255,
+            106,
+            0,
+            .065
+        ) !important;
+}
+
+
+.spectra-login-logo:hover img {
+
+    transform:
+        scale(1.018) !important;
+
+    filter:
+        brightness(1.075)
+        contrast(1.08)
+        saturate(1.06)
+        drop-shadow(
+            0 8px 18px
+            rgba(
+                0,
+                0,
+                0,
+                .4
+            )
+        ) !important;
+}
+
+
+/* ============================================================
+   REMOVE OLD BROKEN MUTED / 0% CONTROL
+
+   Background login videos remain muted.
+============================================================ */
+
+[data-spectra-old-login-audio="hidden"] {
+
+    display:
+        none !important;
+
+    visibility:
+        hidden !important;
+
+    pointer-events:
+        none !important;
+}
+
+
+/* ============================================================
+   NEW QURAN AUDIO CONTROL
+============================================================ */
+
+.spectra-login-quran-audio {
+
+    position:
+        fixed;
+
+    right:
+        22px;
+
+    bottom:
+        22px;
+
+    z-index:
+        2200;
+
+    width:
+        288px;
+
+    min-height:
+        72px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        52px
+        minmax(
+            0,
+            1fr
+        )
+        auto;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    padding:
+        9px 12px 9px 9px;
+
+    border:
+        1px solid
+        rgba(
+            115,
+            142,
+            169,
+            .38
+        );
+
+    border-radius:
+        19px;
+
+    color:
+        #F8FAFC;
+
+    text-align:
+        left;
+
+    font-family:
+        inherit;
+
+    cursor:
+        pointer;
+
+    outline:
+        none;
+
+    overflow:
+        hidden;
+
+    background:
+        radial-gradient(
+            circle at 12% 40%,
+            rgba(
+                255,
+                122,
+                26,
+                .12
+            ),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(
+                16,
+                28,
+                41,
+                .96
+            ),
+            rgba(
+                8,
+                16,
+                25,
+                .94
+            )
+        );
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(
+            255,
+            255,
+            255,
+            .045
+        ),
+        0 14px 40px
+        rgba(
+            0,
+            0,
+            0,
+            .34
+        );
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    backdrop-filter:
+        blur(18px);
+
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease;
+}
+
+
+.spectra-login-quran-audio:hover {
+
+    transform:
+        translateY(-2px);
+
+    border-color:
+        rgba(
+            255,
+            122,
+            26,
+            .55
+        );
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(
+            255,
+            255,
+            255,
+            .055
+        ),
+        0 17px 44px
+        rgba(
+            0,
+            0,
+            0,
+            .38
+        ),
+        0 0 22px
+        rgba(
+            255,
+            106,
+            0,
+            .08
+        );
+}
+
+
+.spectra-login-quran-audio:focus-visible {
+
+    border-color:
+        #FF7A1A;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(
+            255,
+            122,
+            26,
+            .17
+        ),
+        0 15px 42px
+        rgba(
+            0,
+            0,
+            0,
+            .35
+        );
+}
+
+
+.spectra-login-quran-audio-icon {
+
+    position:
+        relative;
+
+    width:
+        50px;
+
+    height:
+        50px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            122,
+            26,
+            .48
+        );
+
+    border-radius:
+        16px;
+
+    color:
+        #FF831F;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(
+                255,
+                122,
+                26,
+                .16
+            ),
+            rgba(
+                255,
+                122,
+                26,
+                .035
+            )
+        );
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(
+            255,
+            255,
+            255,
+            .06
+        ),
+        0 8px 20px
+        rgba(
+            255,
+            106,
+            0,
+            .09
+        );
+}
+
+
+.spectra-login-quran-audio-icon
+svg {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    font-size:
+        27px;
+}
+
+
+.spectra-login-quran-audio-pulse {
+
+    position:
+        absolute;
+
+    inset:
+        5px;
+
+    border:
+        1px solid
+        transparent;
+
+    border-radius:
+        13px;
+
+    pointer-events:
+        none;
+}
+
+
+.spectra-login-quran-audio-pulse,
+
+.spectra-login-quran-audio-pulse {
+
+    border-color:
+        rgba(
+            255,
+            122,
+            26,
+            .35
+        );
+
+    animation:
+        spectraLoginQuranPulse
+        1.4s
+        ease-out
+        infinite;
+}
+
+
+@keyframes spectraLoginQuranPulse {
+
+    0% {
+
+        transform:
+            scale(.82);
+
+        opacity:
+            .9;
+    }
+
+    100% {
+
+        transform:
+            scale(1.28);
+
+        opacity:
+            0;
+    }
+}
+
+
+.spectra-login-quran-audio-copy {
+
+    min-width:
+        0;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        4px;
+}
+
+
+.spectra-login-quran-audio-copy
+strong {
+
+    color:
+        #FF8A2A;
+
+    font-size:
+        10.5px;
+
+    font-weight:
+        900;
+
+    line-height:
+        1;
+
+    letter-spacing:
+        .75px;
+}
+
+
+.spectra-login-quran-audio-copy
+small {
+
+    display:
+        block;
+
+    overflow:
+        hidden;
+
+    color:
+        #D7E1EB;
+
+    font-size:
+        11.5px;
+
+    font-weight:
+        700;
+
+    line-height:
+        1.2;
+
+    white-space:
+        nowrap;
+
+    text-overflow:
+        ellipsis;
+}
+
+
+.spectra-login-quran-audio-action {
+
+    min-width:
+        36px;
+
+    color:
+        #7E91A5;
+
+    font-size:
+        8.5px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        .7px;
+
+    text-align:
+        right;
+}
+
+
+.spectra-login-quran-audio-action,
+
+.spectra-login-quran-audio-action {
+
+    color:
+        #FF8A2A;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (
+    max-width:
+        700px
+) {
+
+    .spectra-login-logo {
+
+        width:
+            calc(
+                100% - 20px
+            ) !important;
+
+        padding:
+            15px 18px 14px !important;
+
+        border-radius:
+            21px !important;
+    }
+
+
+    .spectra-login-logo img {
+
+        width:
+            min(
+                340px,
+                100%
+            ) !important;
+    }
+
+
+    .spectra-login-quran-audio {
+
+        right:
+            12px;
+
+        bottom:
+            12px;
+
+        width:
+            250px;
+
+        min-height:
+            64px;
+
+        grid-template-columns:
+            45px
+            minmax(
+                0,
+                1fr
+            )
+            auto;
+
+        gap:
+            9px;
+    }
+
+
+    .spectra-login-quran-audio-icon {
+
+        width:
+            43px;
+
+        height:
+            43px;
+
+        border-radius:
+            14px;
+    }
+
+
+    .spectra-login-quran-audio-icon
+    svg {
+
+        font-size:
+            23px;
+    }
+}
+
+
+/* SPECTRA_LOGIN_PREMIUM_QURAN_AUDIO_END */
+
+
+/* SPECTRA_LOGIN_QURAN_AUDIO_FINAL_V2_START */
+
+/*
+   Quran Audio is rendered through React Portal.
+   Therefore this button is a direct child of BODY
+   and stays outside the Login Card.
+*/
+
+body > .spectra-login-quran-audio-v2 {
+    position: fixed !important;
+
+    top: auto !important;
+    left: auto !important;
+    right: 24px !important;
+    bottom: 24px !important;
+
+    z-index: 2147483000 !important;
+
+    width: 310px !important;
+    min-width: 310px !important;
+    max-width: 310px !important;
+    min-height: 70px !important;
+
+    margin: 0 !important;
+    padding: 9px 12px 9px 9px !important;
+
+    display: grid !important;
+    grid-template-columns: 50px minmax(0, 1fr) 52px !important;
+    align-items: center !important;
+    gap: 11px !important;
+
+    box-sizing: border-box !important;
+
+    border: 1px solid rgba(255, 126, 30, .46) !important;
+    border-radius: 19px !important;
+
+    outline: none !important;
+
+    color: #F8FAFC !important;
+    font-family: inherit !important;
+
+    text-align: left !important;
+    text-transform: none !important;
+
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    touch-action: manipulation !important;
+    user-select: none !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    overflow: hidden !important;
+
+    background:
+        radial-gradient(
+            circle at 12% 50%,
+            rgba(255, 122, 26, .17),
+            transparent 36%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(16, 28, 41, .99),
+            rgba(6, 14, 23, .985)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.055),
+        0 16px 42px rgba(0,0,0,.47),
+        0 0 28px rgba(255,106,0,.075) !important;
+
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+
+    transform: translate3d(0,0,0) !important;
+
+    transition:
+        transform .16s ease,
+        border-color .16s ease,
+        box-shadow .16s ease !important;
+}
+
+
+body > .spectra-login-quran-audio-v2:hover {
+    transform: translate3d(0,-2px,0) !important;
+
+    border-color: rgba(255, 139, 55, .82) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.06),
+        0 20px 48px rgba(0,0,0,.52),
+        0 0 32px rgba(255,106,0,.12) !important;
+}
+
+
+body > .spectra-login-quran-audio-v2:active {
+    transform: scale(.985) !important;
+}
+
+
+body > .spectra-login-quran-audio-v2:focus-visible {
+    border-color: #FF7A1A !important;
+
+    box-shadow:
+        0 0 0 3px rgba(255,122,26,.18),
+        0 18px 46px rgba(0,0,0,.50) !important;
+}
+
+
+/* ============================================================
+   ICON
+============================================================ */
+
+.spectra-login-quran-audio-v2-icon {
+    position: relative !important;
+
+    width: 50px !important;
+    height: 50px !important;
+
+    display: grid !important;
+    place-items: center !important;
+
+    border: 1px solid rgba(255,130,35,.60) !important;
+    border-radius: 15px !important;
+
+    color: #FF861F !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,.21),
+            rgba(255,122,26,.045)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.07),
+        0 8px 20px rgba(255,106,0,.11) !important;
+}
+
+
+.spectra-login-quran-audio-v2-icon svg {
+    position: relative !important;
+
+    z-index: 2 !important;
+
+    width: 27px !important;
+    height: 27px !important;
+    font-size: 27px !important;
+}
+
+
+/* ============================================================
+   PLAYING PULSE
+============================================================ */
+
+.spectra-login-quran-audio-v2-wave {
+    position: absolute !important;
+
+    inset: 5px !important;
+
+    border: 1px solid rgba(255,132,41,.65) !important;
+    border-radius: 12px !important;
+
+    pointer-events: none !important;
+
+    animation:
+        spectraLoginQuranAudioPulse
+        1.3s
+        ease-out
+        infinite !important;
+}
+
+
+@keyframes spectraLoginQuranAudioPulse {
+    0% {
+        opacity: .95;
+        transform: scale(.80);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.36);
+    }
+}
+
+
+/* ============================================================
+   TEXT
+============================================================ */
+
+.spectra-login-quran-audio-v2-copy {
+    min-width: 0 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: flex-start !important;
+    justify-content: center !important;
+
+    gap: 5px !important;
+
+    text-align: left !important;
+}
+
+
+.spectra-login-quran-audio-v2-copy strong {
+    display: block !important;
+
+    margin: 0 !important;
+
+    color: #FF8A2A !important;
+
+    font-size: 11px !important;
+    font-weight: 950 !important;
+    line-height: 1 !important;
+
+    letter-spacing: .72px !important;
+
+    white-space: nowrap !important;
+}
+
+
+.spectra-login-quran-audio-v2-copy small {
+    display: block !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+
+    overflow: hidden !important;
+
+    color: #DAE4ED !important;
+
+    font-size: 10.8px !important;
+    font-weight: 700 !important;
+    line-height: 1.22 !important;
+
+    white-space: nowrap !important;
+    text-overflow: ellipsis !important;
+}
+
+
+/* ============================================================
+   STATUS
+============================================================ */
+
+.spectra-login-quran-audio-v2-status {
+    display: block !important;
+
+    width: 52px !important;
+
+    color: #8295A8 !important;
+
+    font-size: 8.3px !important;
+    font-weight: 950 !important;
+    line-height: 1 !important;
+
+    letter-spacing: .58px !important;
+
+    text-align: right !important;
+
+    white-space: nowrap !important;
+}
+
+
+.spectra-login-quran-audio-v2-status.loading,
+.spectra-login-quran-audio-v2-status.arabic,
+.spectra-login-quran-audio-v2-status.bangla {
+    color: #FF922F !important;
+}
+
+
+.spectra-login-quran-audio-v2-status.error {
+    color: #FCA5A5 !important;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 760px) {
+    body > .spectra-login-quran-audio-v2 {
+        right: 12px !important;
+        bottom: 12px !important;
+
+        width: 285px !important;
+        min-width: 285px !important;
+        max-width: 285px !important;
+
+        min-height: 64px !important;
+    }
+}
+
+
+@media (max-width: 480px) {
+    body > .spectra-login-quran-audio-v2 {
+        left: 12px !important;
+        right: 12px !important;
+        bottom: 12px !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: none !important;
+    }
+}
+
+
+/* SPECTRA_LOGIN_QURAN_AUDIO_FINAL_V2_END */
+
+/* Login Quran Audio Button Inside Card */
+
+.login-quran-card {
+  position: relative;
+}
+
+.login-quran-audio-inside {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.login-quran-audio-button {
+  min-width: 70px;
+  height: 34px;
+  padding: 0 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,153,51,0.7);
+  background: rgba(255,153,51,0.15);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-quran-audio-button:hover {
+  background: rgba(255,153,51,0.28);
+}
+
+
+/* ===== LOGIN QURAN AUDIO ICON FIX ===== */
+
+.login-quran-card {
+    position: relative !important;
+    overflow: hidden;
+}
+
+.login-quran-audio-inside {
+    position: absolute !important;
+    left: 50% !important;
+    bottom: 18px !important;
+    transform: translateX(-50%) !important;
+    z-index: 999 !important;
+}
+
+.login-quran-audio-button {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    color: white !important;
+    background: rgba(255,153,51,0.25) !important;
+    border: 1px solid rgba(255,153,51,0.8) !important;
+    cursor: pointer !important;
+}
+
+.login-quran-audio-button:hover {
+    background: rgba(255,153,51,0.45) !important;
+}
+
+
+/* Hide old text style */
+.login-quran-audio-button {
+    text-indent: -9999px;
+    position: relative;
+}
+
+.login-quran-audio-button::after {
+    content: "?";
+    text-indent: 0;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+
+
+
+/* ===== TEMP HIDE LOGIN QURAN SPEAKER ===== */
+
+.login-quran-audio-inside,
+.login-quran-audio-button,
+.quran-play-icon {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+
+/* SPECTRA LOGIN AUDIO UI FIX START */
+
+.spectra-login-audio-icon-v4 {
+    width: 17px !important;
+    height: 17px !important;
+    min-width: 17px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 17px !important;
+
+    font-size: 0 !important;
+    line-height: 1 !important;
+
+    overflow: visible !important;
+}
+
+.spectra-login-audio-icon-v4 svg {
+    width: 16px !important;
+    height: 16px !important;
+
+    display: block !important;
+
+    flex: none !important;
+
+    overflow: visible !important;
+}
+
+.spectra-login-volume-v4 {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* SPECTRA LOGIN AUDIO UI FIX END */

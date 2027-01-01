@@ -1,0 +1,1312 @@
+.spectra-payments-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 100%;
+    padding: 18px 18px 28px;
+}
+
+
+.spectra-payments-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+
+.spectra-payments-title.MuiTypography-root {
+    color: #f6f8fb;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+}
+
+
+.spectra-payments-subtitle.MuiTypography-root {
+    margin-top: 4px;
+    color: #8c98a6;
+    font-size: 12px;
+}
+
+
+.spectra-payment-primary.MuiButton-root {
+    border: 1px solid rgba(255, 135, 49, 0.32);
+    border-radius: 10px;
+    color: #ffffff;
+    background:
+        linear-gradient(
+            135deg,
+            #ff781d,
+            #df5700
+        );
+    box-shadow:
+        0 9px 24px rgba(255, 99, 0, 0.17),
+        inset 0 1px 0 rgba(255,255,255,0.17);
+    font-weight: 750;
+    text-transform: none;
+}
+
+
+.spectra-payment-kpis {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+
+.spectra-payment-kpi.MuiPaper-root {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 86px;
+    padding: 14px;
+    border: 1px solid rgba(151, 171, 191, 0.12);
+    border-radius: 13px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(19, 29, 40, 0.76),
+            rgba(7, 14, 22, 0.91)
+        );
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.025),
+        0 10px 25px rgba(0,0,0,0.14);
+}
+
+
+.spectra-payment-kpi-icon {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    border: 1px solid rgba(255, 123, 32, 0.19);
+    border-radius: 11px;
+    color: #ff812b;
+    background: rgba(255, 107, 8, 0.07);
+}
+
+
+.spectra-payment-kpi .MuiTypography-root {
+    color: #8794a2;
+    font-size: 10px;
+    font-weight: 650;
+}
+
+
+.spectra-payment-kpi strong {
+    display: block;
+    margin-top: 4px;
+    color: #f5f8fb;
+    font-size: 18px;
+}
+
+
+.spectra-payment-ledger.MuiPaper-root {
+    overflow: hidden;
+    border: 1px solid rgba(151, 171, 191, 0.12);
+    border-radius: 14px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(17, 27, 38, 0.80),
+            rgba(6, 13, 21, 0.93)
+        );
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.024),
+        0 14px 34px rgba(0,0,0,0.16);
+}
+
+
+.spectra-payment-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 15px;
+    border-bottom: 1px solid rgba(150, 170, 190, 0.09);
+}
+
+
+.spectra-payment-panel-title.MuiTypography-root {
+    color: #f1f4f8;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+.spectra-payment-panel-subtitle.MuiTypography-root {
+    margin-top: 3px;
+    color: #7d8996;
+    font-size: 10px;
+}
+
+
+.spectra-payment-filters {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.spectra-payment-filters .MuiTextField-root:first-child {
+    width: 285px;
+}
+
+
+.spectra-payment-filters .MuiTextField-root:last-child {
+    width: 155px;
+}
+
+
+.spectra-payment-customer.MuiTypography-root {
+    color: #e5ebf1;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+.spectra-payment-company.MuiTypography-root {
+    margin-top: 2px;
+    color: #74818f;
+    font-size: 9px;
+}
+
+
+.spectra-payment-amount {
+    color: #f6f9fc !important;
+    font-weight: 800 !important;
+    white-space: nowrap;
+}
+
+
+.spectra-payment-method.MuiChip-root {
+    height: 23px;
+    color: #ccd5de;
+    background: rgba(255,255,255,0.035);
+    font-size: 9px;
+    font-weight: 750;
+}
+
+
+.spectra-payment-method-cash.MuiChip-root {
+    color: #82ddb0;
+    background: rgba(61, 190, 126, 0.07);
+}
+
+
+.spectra-payment-method-bank.MuiChip-root {
+    color: #8eb8ff;
+    background: rgba(73, 139, 241, 0.07);
+}
+
+
+.spectra-payment-method-mobile-banking.MuiChip-root {
+    color: #ff9b56;
+    background: rgba(255, 111, 16, 0.07);
+}
+
+
+.spectra-payment-method-cheque.MuiChip-root {
+    color: #c1a0ff;
+    background: rgba(162, 111, 247, 0.07);
+}
+
+
+.spectra-payment-empty {
+    height: 130px;
+    color: #7c8996 !important;
+}
+
+
+.spectra-payment-dialog-title.MuiTypography-root {
+    color: #f5f8fb;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+
+.spectra-payment-dialog-subtitle.MuiTypography-root {
+    margin-top: 4px;
+    color: #84919f;
+    font-size: 10px;
+}
+
+
+.spectra-payment-dialog-error {
+    margin-bottom: 14px;
+}
+
+
+.spectra-payment-form {
+    display: grid;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    gap: 13px;
+    margin-top: 8px;
+}
+
+
+.spectra-payment-amount-box {
+    position: relative;
+}
+
+
+.spectra-payment-full-due.MuiButton-root {
+    position: absolute;
+    right: 7px;
+    top: 9px;
+    z-index: 2;
+    min-width: 0;
+    padding: 5px 8px;
+    color: #ff8b38;
+    font-size: 9px;
+    font-weight: 750;
+    text-transform: none;
+}
+
+
+.spectra-payment-invoice-summary {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 15px;
+    padding: 11px;
+    border: 1px solid rgba(150, 170, 190, 0.10);
+    border-radius: 11px;
+    background: rgba(5, 11, 18, 0.40);
+}
+
+
+.spectra-payment-invoice-summary span {
+    display: block;
+    color: #7b8795;
+    font-size: 9px;
+}
+
+
+.spectra-payment-invoice-summary strong {
+    display: block;
+    margin-top: 4px;
+    color: #e9eef3;
+    font-size: 12px;
+}
+
+
+.spectra-payment-orange {
+    color: #ff8a34 !important;
+}
+
+
+.spectra-payment-notes {
+    margin-top: 14px !important;
+}
+
+
+.spectra-payment-dialog-actions {
+    padding: 11px 20px 16px !important;
+}
+
+
+@media (max-width: 1100px) {
+
+    .spectra-payment-kpis {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .spectra-payment-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 720px) {
+
+    .spectra-payments-header,
+    .spectra-payment-filters {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+
+    .spectra-payment-kpis,
+    .spectra-payment-form,
+    .spectra-payment-invoice-summary {
+        grid-template-columns: 1fr;
+    }
+
+
+    .spectra-payment-filters .MuiTextField-root {
+        width: 100% !important;
+    }
+}
+
+
+
+/* ============================================================
+   SPECTRA PAYMENT COLOR KPI V1
+============================================================ */
+
+.spectra-payment-kpis {
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr)) !important;
+
+    gap: 12px !important;
+
+    margin-bottom: 18px !important;
+}
+
+
+.spectra-payment-kpi.MuiPaper-root {
+    --spectra-kpi-accent: #ff7a18;
+    --spectra-kpi-rgb: 255, 122, 24;
+
+    position: relative;
+
+    overflow: hidden;
+
+    min-width: 0;
+    min-height: 92px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px 16px;
+
+    border:
+        1px solid
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.38
+        );
+
+    border-radius: 15px;
+
+    background:
+        radial-gradient(
+            circle at 0% 50%,
+            rgba(
+                var(--spectra-kpi-rgb),
+                0.12
+            ),
+            transparent 46%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(18,25,34,0.98),
+            rgba(10,16,23,0.98)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.045),
+        0 10px 28px
+            rgba(0,0,0,0.20);
+
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease;
+}
+
+
+.spectra-payment-kpi.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+
+    left: 14px;
+    right: 14px;
+    bottom: 0;
+
+    height: 2px;
+
+    border-radius:
+        999px 999px 0 0;
+
+    opacity: 0.9;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--spectra-kpi-accent),
+            transparent
+        );
+
+    box-shadow:
+        0 0 14px
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.42
+        );
+}
+
+
+.spectra-payment-kpi.MuiPaper-root:hover {
+    transform:
+        translateY(-2px);
+
+    border-color:
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.64
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.055),
+        0 13px 32px
+            rgba(0,0,0,0.26),
+        0 0 20px
+            rgba(
+                var(--spectra-kpi-rgb),
+                0.08
+            );
+}
+
+
+.spectra-payment-kpi-icon {
+    width: 42px !important;
+    height: 42px !important;
+
+    flex: 0 0 42px;
+
+    display: grid !important;
+    place-items: center;
+
+    border:
+        1px solid
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.48
+        ) !important;
+
+    border-radius:
+        12px !important;
+
+    color:
+        var(--spectra-kpi-accent) !important;
+
+    background:
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.095
+        ) !important;
+
+    box-shadow:
+        inset 0 0 16px
+            rgba(
+                var(--spectra-kpi-rgb),
+                0.055
+            ),
+        0 0 15px
+            rgba(
+                var(--spectra-kpi-rgb),
+                0.06
+            );
+}
+
+
+.spectra-payment-kpi-icon
+.MuiSvgIcon-root {
+    font-size: 23px !important;
+}
+
+
+.spectra-payment-kpi-copy {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+.spectra-payment-kpi-copy
+.MuiTypography-root {
+    color: #9da8b5 !important;
+
+    font-size: 11px !important;
+    font-weight: 700 !important;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+}
+
+
+.spectra-payment-kpi-copy
+strong {
+    display: block;
+
+    margin-top: 5px;
+
+    overflow: hidden;
+
+    color: #ffffff !important;
+
+    font-size: 19px !important;
+    font-weight: 900 !important;
+
+    line-height: 1.15;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    letter-spacing: 0.1px;
+}
+
+
+/* TOTAL RECEIVED - ORANGE */
+
+.spectra-payment-kpi-total {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+
+/* TODAY - BLUE */
+
+.spectra-payment-kpi-today {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+
+/* THIS WEEK - CYAN / TEAL */
+
+.spectra-payment-kpi-week {
+    --spectra-kpi-accent: #22d3c5 !important;
+    --spectra-kpi-rgb: 34, 211, 197 !important;
+}
+
+
+/* THIS MONTH - GREEN */
+
+.spectra-payment-kpi-month {
+    --spectra-kpi-accent: #7ed957 !important;
+    --spectra-kpi-rgb: 126, 217, 87 !important;
+}
+
+
+/* TRANSACTIONS - PURPLE */
+
+.spectra-payment-kpi-transactions {
+    --spectra-kpi-accent: #b76cff !important;
+    --spectra-kpi-rgb: 183, 108, 255 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1350px) {
+
+    .spectra-payment-kpis {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+
+@media (max-width: 880px) {
+
+    .spectra-payment-kpis {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+
+@media (max-width: 560px) {
+
+    .spectra-payment-kpis {
+        grid-template-columns:
+            1fr !important;
+    }
+}
+
+
+/* ============================================================
+   SPECTRA CRM PAYMENT KPI BORDER FIX V9
+   Border only - no data / value / layout changes
+============================================================ */
+
+.spectra-crm
+.spectra-payment-kpi.MuiPaper-root {
+    border:
+        1px solid
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.58
+        ) !important;
+
+    border-radius:
+        15px !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.035),
+        0 10px 25px rgba(0,0,0,0.16),
+        0 0 0 1px
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.025
+        ) !important;
+}
+
+
+/* icon border */
+
+.spectra-crm
+.spectra-payment-kpi-icon {
+    border:
+        1px solid
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.66
+        ) !important;
+
+    border-radius:
+        12px !important;
+}
+
+
+/* bottom accent line */
+
+.spectra-crm
+.spectra-payment-kpi.MuiPaper-root::before {
+    left:
+        14px !important;
+
+    right:
+        14px !important;
+
+    bottom:
+        0 !important;
+
+    height:
+        2px !important;
+
+    opacity:
+        1 !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 0%,
+            rgba(
+                var(--spectra-kpi-rgb),
+                0.35
+            ) 18%,
+            var(--spectra-kpi-accent) 50%,
+            rgba(
+                var(--spectra-kpi-rgb),
+                0.35
+            ) 82%,
+            transparent 100%
+        ) !important;
+}
+
+
+/* hover */
+
+.spectra-crm
+.spectra-payment-kpi.MuiPaper-root:hover {
+    border-color:
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.82
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.055),
+        0 13px 30px rgba(0,0,0,0.22),
+        0 0 18px
+        rgba(
+            var(--spectra-kpi-rgb),
+            0.075
+        ) !important;
+}
+
+
+/* ============================================================
+   SPECTRA CRM ORIGINAL ACCENT COLORS V10
+   Keep exact Payment card shell.
+   Restore only Customers module's original accent colors.
+============================================================ */
+
+/* Total Customers - BLUE */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(1) {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+/* Active Customers - GREEN */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(2) {
+    --spectra-kpi-accent: #34d399 !important;
+    --spectra-kpi-rgb: 52, 211, 153 !important;
+}
+
+/* Total Business - GREEN */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(3) {
+    --spectra-kpi-accent: #34d399 !important;
+    --spectra-kpi-rgb: 52, 211, 153 !important;
+}
+
+/* Total Receivable - RED */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(4) {
+    --spectra-kpi-accent: #f87171 !important;
+    --spectra-kpi-rgb: 248, 113, 113 !important;
+}
+
+/* New This Month - ORANGE */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(5) {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+
+/* ============================================================
+   SPECTRA CRM TOTAL BUSINESS TEAL V11
+   Total Business only - color correction
+============================================================ */
+
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(3) {
+    --spectra-kpi-accent: #22d3c5 !important;
+    --spectra-kpi-rgb: 34, 211, 197 !important;
+}
+
+
+/* ============================================================
+   SPECTRA CRM DISTINCT KPI COLORS V12
+   Customers KPI colors only
+============================================================ */
+
+/* 1. Total Customers - BLUE */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(1) {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+/* 2. Active Customers - EMERALD GREEN */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(2) {
+    --spectra-kpi-accent: #20d997 !important;
+    --spectra-kpi-rgb: 32, 217, 151 !important;
+}
+
+/* 3. Total Business - VIOLET / PURPLE */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(3) {
+    --spectra-kpi-accent: #a970ff !important;
+    --spectra-kpi-rgb: 169, 112, 255 !important;
+}
+
+/* 4. Total Receivable - RED */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(4) {
+    --spectra-kpi-accent: #ff5f6d !important;
+    --spectra-kpi-rgb: 255, 95, 109 !important;
+}
+
+/* 5. New This Month - ORANGE */
+.spectra-crm
+.spectra-payment-kpis
+.spectra-payment-kpi:nth-child(5) {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+
+/* ============================================================
+   SPECTRA WORK ORDER PAYMENT KPI COLORS V13
+   Exact Payment shell + Work Order colors only
+============================================================ */
+
+/* 1. Total Work Orders - ORANGE */
+.spectra-wo-page
+.spectra-wo-payment-kpis
+.spectra-wo-payment-kpi:nth-child(1) {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+/* 2. Pending - YELLOW */
+.spectra-wo-page
+.spectra-wo-payment-kpis
+.spectra-wo-payment-kpi:nth-child(2) {
+    --spectra-kpi-accent: #f6c945 !important;
+    --spectra-kpi-rgb: 246, 201, 69 !important;
+}
+
+/* 3. Running - PURPLE */
+.spectra-wo-page
+.spectra-wo-payment-kpis
+.spectra-wo-payment-kpi:nth-child(3) {
+    --spectra-kpi-accent: #a970ff !important;
+    --spectra-kpi-rgb: 169, 112, 255 !important;
+}
+
+/* 4. Completed - GREEN */
+.spectra-wo-page
+.spectra-wo-payment-kpis
+.spectra-wo-payment-kpi:nth-child(4) {
+    --spectra-kpi-accent: #20d997 !important;
+    --spectra-kpi-rgb: 32, 217, 151 !important;
+}
+
+/* 5. Delivered - BLUE */
+.spectra-wo-page
+.spectra-wo-payment-kpis
+.spectra-wo-payment-kpi:nth-child(5) {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+
+/* ============================================================
+   SPECTRA FINANCE PAYMENT KPI COLORS V14
+============================================================ */
+
+.spectra-finance-payment-kpi.MuiPaper-root {
+    min-height: 92px !important;
+}
+
+/* CASH - ORANGE */
+.spectra-finance-kpi-cash {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+/* BANK - BLUE */
+.spectra-finance-kpi-bank {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+/* MOBILE BANKING - CYAN */
+.spectra-finance-kpi-mobile {
+    --spectra-kpi-accent: #22d3ee !important;
+    --spectra-kpi-rgb: 34, 211, 238 !important;
+}
+
+/* PENDING CHEQUES - PURPLE */
+.spectra-finance-kpi-cheque {
+    --spectra-kpi-accent: #a970ff !important;
+    --spectra-kpi-rgb: 169, 112, 255 !important;
+}
+
+/* TOTAL AVAILABLE - GREEN */
+.spectra-finance-kpi-total {
+    --spectra-kpi-accent: #20d997 !important;
+    --spectra-kpi-rgb: 32, 217, 151 !important;
+}
+
+.spectra-finance-kpi-subtitle {
+    display: block;
+    margin-top: 4px;
+    color: #718091;
+    font-size: 9.5px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+
+/* ============================================================
+   SPECTRA FINANCE TAKA VISUAL FIX CSS V14_2
+============================================================ */
+
+.spectra-finance-money-inline {
+    display: inline-flex !important;
+    align-items: baseline !important;
+    gap: 0.02em !important;
+    white-space: nowrap;
+}
+
+.spectra-finance-taka {
+    display: inline-block !important;
+    font-family: "Nirmala UI","Segoe UI Symbol","Hind Siliguri","Arial Unicode MS",sans-serif !important;
+    font-size: 0.92em !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+    line-height: 1 !important;
+    vertical-align: baseline !important;
+    transform: translateY(0.02em) !important;
+    margin-right: 0.01em !important;
+    text-shadow: none !important;
+    letter-spacing: 0 !important;
+}
+
+.spectra-finance-taka--compact {
+    margin-right: 0.005em !important;
+}
+
+.spectra-finance-payment-kpi .spectra-payment-kpi-copy strong,
+.spectra-finance-payment-kpi strong.spectra-finance-money-inline {
+    display: inline-flex !important;
+    align-items: baseline !important;
+    gap: 0.02em !important;
+    letter-spacing: 0 !important;
+}
+
+.spectra-finance-payment-kpi .spectra-payment-kpi-copy strong .spectra-finance-taka {
+    font-size: 0.9em !important;
+}
+
+.spectra-finance-page .spectra-finance-taka,
+.spectra-finance-account-card .spectra-finance-taka,
+.spectra-finance-ledger .spectra-finance-taka {
+    font-weight: 700 !important;
+}
+
+
+/* ============================================================
+   SPECTRA EMPLOYEE PAYMENT KPI COLORS V15
+============================================================ */
+
+/* Total Employees - PURPLE */
+.spectra-employee-kpi-total {
+    --spectra-kpi-accent: #a970ff !important;
+    --spectra-kpi-rgb: 169, 112, 255 !important;
+}
+
+/* Active Employees - GREEN */
+.spectra-employee-kpi-active {
+    --spectra-kpi-accent: #20d997 !important;
+    --spectra-kpi-rgb: 32, 217, 151 !important;
+}
+
+/* Departments - BLUE */
+.spectra-employee-kpi-departments {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+/* Active Basic Salary - ORANGE */
+.spectra-employee-kpi-salary {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+.spectra-employee-payment-kpi
+.spectra-payment-kpi-copy strong {
+    color: #ffffff !important;
+}
+
+
+/* ============================================================
+   SPECTRA ATTENDANCE PAYMENT KPI COLORS V16_1
+============================================================ */
+
+/* Total Employees - PURPLE */
+.spectra-attendance-kpi-total {
+    --spectra-kpi-accent: #a970ff !important;
+    --spectra-kpi-rgb: 169, 112, 255 !important;
+}
+
+/* Present - GREEN */
+.spectra-attendance-kpi-present {
+    --spectra-kpi-accent: #20d997 !important;
+    --spectra-kpi-rgb: 32, 217, 151 !important;
+}
+
+/* Absent - RED */
+.spectra-attendance-kpi-absent {
+    --spectra-kpi-accent: #ff5f6d !important;
+    --spectra-kpi-rgb: 255, 95, 109 !important;
+}
+
+/* Late - YELLOW */
+.spectra-attendance-kpi-late {
+    --spectra-kpi-accent: #f6c945 !important;
+    --spectra-kpi-rgb: 246, 201, 69 !important;
+}
+
+/* Half Day - BLUE */
+.spectra-attendance-kpi-half {
+    --spectra-kpi-accent: #4d9cff !important;
+    --spectra-kpi-rgb: 77, 156, 255 !important;
+}
+
+/* Leave - MAGENTA */
+.spectra-attendance-kpi-leave {
+    --spectra-kpi-accent: #e879f9 !important;
+    --spectra-kpi-rgb: 232, 121, 249 !important;
+}
+
+/* Holiday OT - ORANGE */
+.spectra-attendance-kpi-holiday {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+.spectra-attendance-payment-kpi.MuiPaper-root {
+    min-height: 92px !important;
+    padding: 14px 13px !important;
+    gap: 10px !important;
+}
+
+.spectra-attendance-payment-kpi
+.spectra-payment-kpi-icon {
+    width: 40px !important;
+    height: 40px !important;
+    flex: 0 0 40px !important;
+}
+
+.spectra-attendance-payment-kpi
+.spectra-payment-kpi-copy strong {
+    color: #ffffff !important;
+    font-size: 18px !important;
+}
+
+.spectra-attendance-kpi-note {
+    display: block;
+    margin-top: 4px;
+
+    color:
+        var(--spectra-kpi-accent) !important;
+
+    font-size: 9px;
+    font-weight: 750;
+    line-height: 1.15;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* ============================================================
+   SPECTRA PAYROLL TRUE PAYMENT KPI CSS V18
+   Actual Payment card structure
+============================================================ */
+
+/* Employees - PURPLE */
+.spectra-payroll-kpi-employees {
+    --spectra-kpi-accent: #a970ff !important;
+    --spectra-kpi-rgb: 169, 112, 255 !important;
+}
+
+/* Gross Payroll - CYAN */
+.spectra-payroll-kpi-gross {
+    --spectra-kpi-accent: #38bdf8 !important;
+    --spectra-kpi-rgb: 56, 189, 248 !important;
+}
+
+/* Total Deduction - RED */
+.spectra-payroll-kpi-deduction {
+    --spectra-kpi-accent: #ff5f6d !important;
+    --spectra-kpi-rgb: 255, 95, 109 !important;
+}
+
+/* Net Payroll - GREEN */
+.spectra-payroll-kpi-net {
+    --spectra-kpi-accent: #20d997 !important;
+    --spectra-kpi-rgb: 32, 217, 151 !important;
+}
+
+/* Finalized - ORANGE */
+.spectra-payroll-kpi-finalized {
+    --spectra-kpi-accent: #ff7a18 !important;
+    --spectra-kpi-rgb: 255, 122, 24 !important;
+}
+
+
+/* Payroll-specific exact sizing */
+
+.spectra-payroll-true-kpi.MuiPaper-root {
+    min-height: 92px !important;
+}
+
+
+/* Keep actual value readable */
+
+.spectra-payroll-true-kpi
+.spectra-payment-kpi-copy strong {
+    color: #ffffff !important;
+}
+
+
+/* Real icon tile, never pseudo text */
+
+.spectra-payroll-true-kpi
+.spectra-payment-kpi-icon {
+    width: 42px !important;
+    height: 42px !important;
+    flex: 0 0 42px !important;
+}
+
+
+/* Explicitly kill any inherited payroll pseudo icon */
+
+.spectra-payroll-true-kpi.MuiPaper-root::after {
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   SPECTRA REPORT TRUE PAYMENT SUMMARY CSS V19
+============================================================ */
+
+.spectra-report-payment-kpi.MuiPaper-root {
+    flex:
+        1 1 190px !important;
+
+    min-width:
+        180px !important;
+
+    min-height:
+        92px !important;
+}
+
+
+/* OPENING BALANCE - BLUE */
+
+.spectra-report-kpi-opening {
+    --spectra-kpi-accent:
+        #4d9cff !important;
+
+    --spectra-kpi-rgb:
+        77, 156, 255 !important;
+}
+
+
+/* TOTAL DEBIT - RED */
+
+.spectra-report-kpi-debit {
+    --spectra-kpi-accent:
+        #ff5f6d !important;
+
+    --spectra-kpi-rgb:
+        255, 95, 109 !important;
+}
+
+
+/* TOTAL CREDIT - GREEN */
+
+.spectra-report-kpi-credit {
+    --spectra-kpi-accent:
+        #20d997 !important;
+
+    --spectra-kpi-rgb:
+        32, 217, 151 !important;
+}
+
+
+/* CLOSING BALANCE - ORANGE */
+
+.spectra-report-kpi-closing {
+    --spectra-kpi-accent:
+        #ff7a18 !important;
+
+    --spectra-kpi-rgb:
+        255, 122, 24 !important;
+}
+
+
+/* TRANSACTIONS - PURPLE */
+
+.spectra-report-kpi-transactions {
+    --spectra-kpi-accent:
+        #a970ff !important;
+
+    --spectra-kpi-rgb:
+        169, 112, 255 !important;
+}
+
+
+/* Clean summary value */
+
+.spectra-report-payment-kpi
+.spectra-payment-kpi-copy strong {
+    color:
+        #ffffff !important;
+
+    font-size:
+        19px !important;
+
+    font-weight:
+        900 !important;
+
+    display:
+        block !important;
+}
+
+
+/* Subtitle e.g. 12 visible */
+
+.spectra-report-kpi-subtitle {
+    display:
+        block;
+
+    margin-top:
+        4px;
+
+    color:
+        #718091;
+
+    font-size:
+        9.5px;
+
+    font-weight:
+        500;
+
+    line-height:
+        1.2;
+}
+
+
+/* Payment icon tile */
+
+.spectra-report-payment-kpi
+.spectra-payment-kpi-icon {
+    width:
+        42px !important;
+
+    height:
+        42px !important;
+
+    flex:
+        0 0 42px !important;
+}
+
+
+/* Keep Taka symbol aligned with amount */
+
+.spectra-report-payment-kpi
+.spectra-payment-kpi-copy
+strong > span {
+    vertical-align:
+        baseline;
+}
+

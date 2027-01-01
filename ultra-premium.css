@@ -1,0 +1,937 @@
+/*
+ * ============================================================
+ * SPECTRA ERP
+ * ULTRA PREMIUM MICRO POLISH
+ * Global Visual Layer
+ *
+ * Visual only:
+ * - no layout dimensions
+ * - no business logic
+ * - no data flow
+ * ============================================================
+ */
+
+
+:root {
+    --spectra-up-orange:
+        var(--spectra-orange);
+
+    --spectra-up-orange-bright:
+        var(--spectra-orange-hover);
+
+    --spectra-up-orange-soft:
+        var(--spectra-orange-soft);
+
+    --spectra-up-border:
+        var(--spectra-border);
+
+    --spectra-up-border-hover:
+        var(--spectra-border-strong);
+
+    --spectra-up-surface:
+        var(--spectra-glass);
+
+    --spectra-up-surface-soft:
+        var(--spectra-glass-soft);
+
+    --spectra-up-text:
+        var(--spectra-text);
+
+    --spectra-up-muted:
+        var(--spectra-muted);
+
+    --spectra-up-shadow:
+        var(--spectra-shadow-lg);
+
+    --spectra-up-shadow-small:
+        var(--spectra-shadow-sm);
+
+    --spectra-up-ease:
+        cubic-bezier(
+            0.22,
+            1,
+            0.36,
+            1
+        );
+}
+
+
+/* ============================================================
+   FOUNDATION
+   ============================================================ */
+
+html {
+    color-scheme: dark;
+
+    background:
+        var(--spectra-background);
+}
+
+
+body {
+    background:
+        radial-gradient(
+            circle at 78% -8%,
+            rgba(255, 111, 18, 0.055),
+            transparent 34%
+        ),
+        radial-gradient(
+            circle at 16% 18%,
+            rgba(69, 119, 179, 0.035),
+            transparent 30%
+        ),
+        var(--spectra-background);
+
+    color:
+        var(--spectra-up-text);
+
+    text-rendering:
+        optimizeLegibility;
+
+    -webkit-font-smoothing:
+        antialiased;
+
+    -moz-osx-font-smoothing:
+        grayscale;
+}
+
+
+#root {
+    isolation:
+        isolate;
+}
+
+
+::selection {
+    color:
+        #FFFFFF;
+
+    background:
+        rgba(
+            255,
+            116,
+            23,
+            0.42
+        );
+}
+
+
+/* ============================================================
+   SCROLLBAR
+   ============================================================ */
+
+* {
+    scrollbar-width:
+        thin;
+
+    scrollbar-color:
+        rgba(112, 130, 149, 0.42)
+        rgba(7, 13, 20, 0.36);
+}
+
+
+*::-webkit-scrollbar {
+    width:
+        8px;
+
+    height:
+        8px;
+}
+
+
+*::-webkit-scrollbar-track {
+    background:
+        rgba(7, 13, 20, 0.34);
+}
+
+
+*::-webkit-scrollbar-thumb {
+    border:
+        2px solid transparent;
+
+    border-radius:
+        999px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(113, 131, 151, 0.46),
+            rgba(74, 91, 108, 0.38)
+        );
+
+    background-clip:
+        padding-box;
+}
+
+
+*::-webkit-scrollbar-thumb:hover {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 131, 44, 0.70),
+            rgba(207, 86, 11, 0.56)
+        );
+
+    background-clip:
+        padding-box;
+}
+
+
+/* ============================================================
+   TYPOGRAPHY CLARITY
+   ============================================================ */
+
+.MuiTypography-root,
+.MuiTableCell-root,
+.MuiButton-root,
+.MuiInputBase-root {
+    text-rendering:
+        optimizeLegibility;
+
+    -webkit-font-smoothing:
+        antialiased;
+}
+
+
+/* ============================================================
+   ACCESSIBLE PREMIUM FOCUS
+   ============================================================ */
+
+.MuiButtonBase-root:focus-visible {
+    outline:
+        2px solid
+        rgba(
+            255,
+            127,
+            31,
+            0.68
+        );
+
+    outline-offset:
+        2px;
+}
+
+
+/* ============================================================
+   BUTTON MICRO MOTION
+   ============================================================ */
+
+.MuiButton-root,
+.MuiIconButton-root,
+.MuiButtonBase-root {
+    transition:
+        transform 155ms
+            var(--spectra-up-ease),
+        border-color 155ms
+            var(--spectra-up-ease),
+        background-color 155ms
+            var(--spectra-up-ease),
+        box-shadow 155ms
+            var(--spectra-up-ease),
+        color 155ms
+            var(--spectra-up-ease) !important;
+}
+
+
+.MuiButton-root:not(.Mui-disabled):hover {
+    transform:
+        translateY(-1px);
+}
+
+
+.MuiButton-root:not(.Mui-disabled):active {
+    transform:
+        translateY(0)
+        scale(0.985);
+}
+
+
+.MuiIconButton-root:not(.Mui-disabled):hover {
+    transform:
+        translateY(-1px);
+
+    background-color:
+        rgba(
+            255,
+            255,
+            255,
+            0.055
+        );
+}
+
+
+.MuiIconButton-root:not(.Mui-disabled):active {
+    transform:
+        scale(0.94);
+}
+
+
+/* ============================================================
+   OUTLINED INPUTS / FORMS
+   ============================================================ */
+
+.MuiOutlinedInput-root {
+    transition:
+        background-color 160ms
+            var(--spectra-up-ease),
+        box-shadow 160ms
+            var(--spectra-up-ease),
+        transform 160ms
+            var(--spectra-up-ease) !important;
+
+    background-color:
+        rgba(
+            13,
+            21,
+            30,
+            0.62
+        );
+}
+
+
+.MuiOutlinedInput-root
+.MuiOutlinedInput-notchedOutline {
+    transition:
+        border-color 160ms
+            var(--spectra-up-ease) !important;
+
+    border-color:
+        rgba(
+            150,
+            167,
+            185,
+            0.16
+        );
+}
+
+
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(
+            181,
+            197,
+            213,
+            0.27
+        );
+}
+
+
+.MuiOutlinedInput-root.Mui-focused {
+    background-color:
+        rgba(
+            15,
+            24,
+            34,
+            0.88
+        );
+
+    box-shadow:
+        0 0 0 3px
+            rgba(
+                255,
+                116,
+                23,
+                0.075
+            ),
+        0 7px 18px
+            rgba(
+                0,
+                0,
+                0,
+                0.14
+            );
+}
+
+
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        rgba(
+            255,
+            123,
+            31,
+            0.76
+        ) !important;
+}
+
+
+.MuiInputBase-input::placeholder {
+    color:
+        #7D8997 !important;
+
+    opacity:
+        0.88 !important;
+}
+
+
+/* ============================================================
+   SELECT / AUTOCOMPLETE
+   ============================================================ */
+
+.MuiSelect-icon,
+.MuiAutocomplete-popupIndicator {
+    transition:
+        color 150ms ease,
+        transform 150ms ease;
+}
+
+
+.Mui-focused
+.MuiSelect-icon {
+    color:
+        var(--spectra-up-orange);
+}
+
+
+/* ============================================================
+   DIALOG / MENU / POPOVER GLASS
+   ============================================================ */
+
+.MuiDialog-paper,
+.MuiPopover-paper,
+.MuiMenu-paper {
+    border:
+        1px solid
+        rgba(
+            156,
+            174,
+            193,
+            0.14
+        );
+
+    background-color:
+        rgba(
+            12,
+            19,
+            28,
+            0.94
+        ) !important;
+
+    background-image:
+        linear-gradient(
+            145deg,
+            rgba(28, 38, 50, 0.48),
+            rgba(10, 17, 25, 0.66)
+        ) !important;
+
+    backdrop-filter:
+        blur(18px)
+        saturate(128%);
+
+    box-shadow:
+        0 24px 64px
+            rgba(
+                0,
+                0,
+                0,
+                0.45
+            ),
+        inset 0 1px 0
+            rgba(
+                255,
+                255,
+                255,
+                0.026
+            ) !important;
+}
+
+
+.MuiBackdrop-root {
+    backdrop-filter:
+        blur(2.5px);
+
+    background-color:
+        rgba(
+            2,
+            7,
+            12,
+            0.63
+        ) !important;
+}
+
+
+/* ============================================================
+   MENU ITEMS
+   ============================================================ */
+
+.MuiMenuItem-root {
+    margin:
+        2px 5px;
+
+    border-radius:
+        8px;
+
+    transition:
+        background-color 140ms ease,
+        color 140ms ease,
+        transform 140ms ease;
+}
+
+
+.MuiMenuItem-root:hover {
+    color:
+        #FFFFFF;
+
+    background-color:
+        rgba(
+            255,
+            255,
+            255,
+            0.055
+        );
+
+    transform:
+        translateX(1px);
+}
+
+
+.MuiMenuItem-root.Mui-selected {
+    color:
+        var(--spectra-orange-hover);
+
+    background-color:
+        rgba(
+            255,
+            116,
+            23,
+            0.10
+        ) !important;
+}
+
+
+/* ============================================================
+   TABLES
+   ============================================================ */
+
+.MuiTableContainer-root {
+    overflow:
+        hidden;
+
+    border-radius:
+        13px;
+
+    border-color:
+        rgba(
+            153,
+            171,
+            190,
+            0.12
+        );
+}
+
+
+.MuiTableHead-root
+.MuiTableCell-root {
+    color:
+        #D9E1E9;
+
+    border-bottom-color:
+        rgba(
+            156,
+            173,
+            191,
+            0.14
+        );
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.035),
+            rgba(255, 255, 255, 0.012)
+        );
+}
+
+
+.MuiTableBody-root
+.MuiTableCell-root {
+    border-bottom-color:
+        rgba(
+            143,
+            160,
+            178,
+            0.085
+        );
+}
+
+
+.MuiTableBody-root
+.MuiTableRow-root {
+    transition:
+        background-color 145ms ease,
+        transform 145ms ease;
+}
+
+
+.MuiTableBody-root
+.MuiTableRow-root:hover {
+    background-color:
+        rgba(
+            255,
+            255,
+            255,
+            0.026
+        );
+}
+
+
+/* ============================================================
+   CHIPS / BADGES
+   ============================================================ */
+
+.MuiChip-root {
+    border-color:
+        rgba(
+            150,
+            169,
+            188,
+            0.15
+        );
+
+    backdrop-filter:
+        blur(8px);
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(
+                255,
+                255,
+                255,
+                0.024
+            );
+
+    transition:
+        transform 145ms ease,
+        background-color 145ms ease,
+        border-color 145ms ease;
+}
+
+
+.MuiChip-root:hover {
+    transform:
+        translateY(-1px);
+}
+
+
+/* ============================================================
+   TOOLTIP
+   ============================================================ */
+
+.MuiTooltip-tooltip {
+    color:
+        #EDF2F7 !important;
+
+    border:
+        1px solid
+        rgba(
+            157,
+            175,
+            194,
+            0.16
+        );
+
+    border-radius:
+        8px !important;
+
+    background:
+        rgba(
+            8,
+            14,
+            21,
+            0.94
+        ) !important;
+
+    backdrop-filter:
+        blur(14px);
+
+    box-shadow:
+        0 8px 24px
+            rgba(
+                0,
+                0,
+                0,
+                0.34
+            );
+
+    font-size:
+        11px !important;
+}
+
+
+/* ============================================================
+   DIVIDERS
+   ============================================================ */
+
+.MuiDivider-root {
+    border-color:
+        rgba(
+            148,
+            166,
+            184,
+            0.10
+        ) !important;
+}
+
+
+/* ============================================================
+   DASHBOARD SHELL
+   ============================================================ */
+
+.spectra-dashboard {
+    background:
+        radial-gradient(
+            circle at 82% 0%,
+            rgba(255, 104, 9, 0.038),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(93, 134, 180, 0.025),
+            transparent 31%
+        ),
+        var(--spectra-background);
+}
+
+
+/* ============================================================
+   TOPBAR MICRO POLISH
+   ============================================================ */
+
+.spectra-target-topbar.MuiPaper-root {
+    border-color:
+        rgba(
+            165,
+            182,
+            201,
+            0.17
+        ) !important;
+
+    box-shadow:
+        0 9px 26px
+            rgba(
+                0,
+                0,
+                0,
+                0.23
+            ),
+        inset 0 1px 0
+            rgba(
+                255,
+                255,
+                255,
+                0.028
+            ) !important;
+
+    backdrop-filter:
+        blur(18px)
+        saturate(112%);
+}
+
+
+/* ============================================================
+   SIDEBAR MICRO POLISH
+   ============================================================ */
+
+.spectra-target-sidebar {
+    box-shadow:
+        12px 0 34px
+            rgba(
+                0,
+                0,
+                0,
+                0.20
+            ),
+        inset -1px 0 0
+            rgba(
+                255,
+                255,
+                255,
+                0.025
+            ) !important;
+}
+
+
+.spectra-target-nav-item.MuiListItemButton-root {
+    transition:
+        transform 155ms
+            var(--spectra-up-ease),
+        border-color 155ms
+            var(--spectra-up-ease),
+        background-color 155ms
+            var(--spectra-up-ease),
+        box-shadow 155ms
+            var(--spectra-up-ease) !important;
+}
+
+
+.spectra-target-nav-item.MuiListItemButton-root:hover {
+    transform:
+        translateX(2px);
+}
+
+
+.spectra-target-nav-item.active.MuiListItemButton-root {
+    box-shadow:
+        0 8px 18px
+            rgba(
+                255,
+                93,
+                0,
+                0.09
+            ),
+        inset 0 1px 0
+            rgba(
+                255,
+                255,
+                255,
+                0.035
+            ) !important;
+}
+
+
+/* ============================================================
+   SHARED DASHBOARD PREMIUM PANELS
+   ============================================================ */
+
+.spectra-premium-panel.MuiPaper-root {
+    transition:
+        transform 180ms
+            var(--spectra-up-ease),
+        border-color 180ms
+            var(--spectra-up-ease),
+        box-shadow 180ms
+            var(--spectra-up-ease) !important;
+
+    backdrop-filter:
+        blur(12px)
+        saturate(108%);
+}
+
+
+.spectra-premium-panel.MuiPaper-root:hover {
+    border-color:
+        rgba(
+            181,
+            197,
+            213,
+            0.17
+        ) !important;
+
+    box-shadow:
+        0 17px 36px
+            rgba(
+                0,
+                0,
+                0,
+                0.21
+            ),
+        inset 0 1px 0
+            rgba(
+                255,
+                255,
+                255,
+                0.027
+            ) !important;
+}
+
+
+/* ============================================================
+   PANEL HEADINGS
+   ============================================================ */
+
+.spectra-panel-title {
+    letter-spacing:
+        -0.12px;
+}
+
+
+.spectra-panel-subtitle {
+    color:
+        #8592A0 !important;
+}
+
+
+/* ============================================================
+   INVOICE / CRM / WORKORDER SURFACE CLARITY
+   Only interaction polish — no geometry/layout changes.
+   ============================================================ */
+
+.spectra-inv-page,
+.spectra-crm,
+.spectra-wo-page,
+.spectra-approval-page {
+    text-rendering:
+        optimizeLegibility;
+}
+
+
+.spectra-inv-page
+.MuiPaper-root,
+
+.spectra-crm
+.MuiPaper-root,
+
+.spectra-wo-page
+.MuiPaper-root,
+
+.spectra-approval-page
+.MuiPaper-root {
+    transition:
+        border-color 170ms
+            var(--spectra-up-ease),
+        box-shadow 170ms
+            var(--spectra-up-ease);
+}
+
+
+/* ============================================================
+   DIALOG HEADINGS
+   ============================================================ */
+
+.MuiDialogTitle-root {
+    border-bottom:
+        1px solid
+        rgba(
+            151,
+            169,
+            187,
+            0.09
+        );
+
+    letter-spacing:
+        -0.12px;
+}
+
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+
+@media (
+    prefers-reduced-motion:
+    reduce
+) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior:
+            auto !important;
+
+        transition-duration:
+            0.001ms !important;
+
+        animation-duration:
+            0.001ms !important;
+
+        animation-iteration-count:
+            1 !important;
+    }
+}
+
+
+/*
+ * ============================================================
+ * END SPECTRA ERP ULTRA PREMIUM MICRO POLISH
+ * ============================================================
+ */

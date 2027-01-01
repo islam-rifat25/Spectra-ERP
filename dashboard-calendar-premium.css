@@ -1,0 +1,1000 @@
+﻿/* ============================================================
+   SPECTRA PREMIUM CALENDARS
+============================================================ */
+
+.spectra-premium-calendar-card {
+    position: relative !important;
+
+    min-height:
+        360px !important;
+
+    padding:
+        18px 17px 17px !important;
+
+    box-sizing:
+        border-box !important;
+
+    overflow:
+        hidden !important;
+
+    border:
+        1px solid
+        rgba(255,122,26,0.23) !important;
+
+    border-radius:
+        18px !important;
+
+    background:
+        radial-gradient(
+            circle at 90% 0%,
+            rgba(255,122,26,0.11),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(15,25,38,0.985),
+            rgba(6,14,23,0.995)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.055),
+        0 16px 36px
+            rgba(0,0,0,0.27),
+        0 0 24px
+            rgba(255,122,26,0.045) !important;
+
+    backdrop-filter:
+        blur(12px) !important;
+}
+
+
+.spectra-premium-calendar-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 18px;
+    right: 18px;
+
+    height: 2px;
+
+    border-radius:
+        0 0 999px 999px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,122,26,0.95),
+            transparent
+        );
+
+    opacity:
+        0.78;
+
+    pointer-events:
+        none;
+}
+
+
+.spectra-premium-calendar-card::after {
+    content: "";
+
+    position: absolute;
+
+    width:
+        140px;
+
+    height:
+        140px;
+
+    right:
+        -65px;
+
+    top:
+        -70px;
+
+    border-radius:
+        50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,122,26,0.13),
+            transparent 72%
+        );
+
+    filter:
+        blur(10px);
+
+    pointer-events:
+        none;
+}
+
+
+/* ============================================================
+   HEADER
+============================================================ */
+
+.spectra-premium-calendar-header {
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+}
+
+
+.spectra-premium-calendar-icon {
+    width:
+        38px;
+
+    height:
+        38px;
+
+    flex:
+        0 0 38px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    border-radius:
+        11px;
+
+    color:
+        #FF9B4B;
+
+    border:
+        1px solid
+        rgba(255,122,26,0.25);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.15),
+            rgba(255,122,26,0.045)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.06),
+        0 0 14px
+            rgba(255,122,26,0.055);
+}
+
+
+.spectra-premium-calendar-icon svg {
+    font-size:
+        21px !important;
+}
+
+
+.spectra-premium-calendar-title.MuiTypography-root {
+    color:
+        #FFFFFF !important;
+
+    font-size:
+        17px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1.15 !important;
+
+    letter-spacing:
+        -0.015em !important;
+}
+
+
+/* ============================================================
+   MONTH
+============================================================ */
+
+.spectra-premium-calendar-month.MuiTypography-root {
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    margin-top:
+        15px !important;
+
+    color:
+        #FFAA68 !important;
+
+    text-align:
+        center;
+
+    font-size:
+        15px !important;
+
+    font-weight:
+        900 !important;
+
+    line-height:
+        1.15 !important;
+}
+
+
+/* ============================================================
+   WEEK DAYS
+============================================================ */
+
+.spectra-premium-calendar-weekdays {
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            7,
+            minmax(0,1fr)
+        );
+
+    gap:
+        6px;
+
+    margin-top:
+        16px;
+}
+
+
+.spectra-premium-calendar-weekday {
+    min-height:
+        27px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    color:
+        #9EADBD;
+
+    font-size:
+        11.5px;
+
+    font-weight:
+        850;
+
+    letter-spacing:
+        0.02em;
+}
+
+
+.spectra-premium-calendar-weekday.friday {
+    color:
+        #FF963E;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,122,26,0.16);
+}
+
+
+/* ============================================================
+   DATE GRID
+============================================================ */
+
+.spectra-premium-calendar-grid {
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            7,
+            minmax(0,1fr)
+        );
+
+    grid-template-rows:
+        repeat(
+            6,
+            37px
+        );
+
+    gap:
+        7px;
+
+    margin-top:
+        8px;
+}
+
+
+.spectra-premium-calendar-day {
+    position:
+        relative;
+
+    min-width:
+        0;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.055);
+
+    border-radius:
+        10px;
+
+    color:
+        #EAF0F6;
+
+    background:
+        rgba(255,255,255,0.018);
+
+    font-size:
+        13.5px;
+
+    font-weight:
+        850;
+
+    line-height:
+        1;
+
+    font-variant-numeric:
+        tabular-nums;
+
+    transition:
+        transform 150ms ease,
+        border-color 150ms ease,
+        background 150ms ease,
+        box-shadow 150ms ease;
+}
+
+
+.spectra-premium-calendar-day:not(.empty):hover {
+    transform:
+        translateY(-2px);
+
+    border-color:
+        rgba(148,163,184,0.19);
+
+    background:
+        rgba(255,255,255,0.045);
+
+    box-shadow:
+        0 7px 15px
+        rgba(0,0,0,0.16);
+}
+
+
+.spectra-premium-calendar-day.empty {
+    border-color:
+        transparent;
+
+    background:
+        transparent;
+}
+
+
+/* ============================================================
+   FRIDAY - WEEKLY HOLIDAY
+============================================================ */
+
+.spectra-premium-calendar-day.friday {
+    color:
+        #FF9A46;
+
+    border-color:
+        rgba(255,122,26,0.22);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.12),
+            rgba(255,122,26,0.035)
+        );
+
+    cursor:
+        help;
+
+    text-shadow:
+        0 0 9px
+        rgba(255,122,26,0.10);
+}
+
+
+.spectra-premium-calendar-day.friday:hover {
+    border-color:
+        rgba(255,122,26,0.48);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.19),
+            rgba(255,122,26,0.055)
+        );
+
+    box-shadow:
+        0 8px 18px
+            rgba(0,0,0,0.18),
+        0 0 13px
+            rgba(255,122,26,0.08);
+}
+
+
+/* ============================================================
+   BANGLADESH HOLIDAY / NATIONAL DAY
+============================================================ */
+
+.spectra-premium-calendar-day.holiday {
+    color:
+        #FF9A46;
+
+    border-color:
+        rgba(255,122,26,0.35);
+
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(255,122,26,0.16),
+            rgba(255,122,26,0.055)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.035),
+        0 0 13px
+            rgba(255,122,26,0.07);
+
+    cursor:
+        help;
+}
+
+
+.spectra-premium-calendar-day.holiday::after {
+    content: "";
+
+    position:
+        absolute;
+
+    right:
+        4px;
+
+    top:
+        4px;
+
+    width:
+        4px;
+
+    height:
+        4px;
+
+    border-radius:
+        50%;
+
+    background:
+        #FF7A1A;
+
+    box-shadow:
+        0 0 7px
+        rgba(255,122,26,0.70);
+}
+
+
+/* ============================================================
+   TODAY
+============================================================ */
+
+.spectra-premium-calendar-day.today {
+    color:
+        #FFFFFF;
+
+    border-color:
+        rgba(255,159,82,0.90);
+
+    background:
+        linear-gradient(
+            145deg,
+            #FF8B31,
+            #F06400
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.20),
+        0 8px 18px
+            rgba(255,122,26,0.23),
+        0 0 15px
+            rgba(255,122,26,0.12);
+
+    font-weight:
+        950;
+}
+
+
+.spectra-premium-calendar-day.today.friday,
+.spectra-premium-calendar-day.today.holiday {
+    color:
+        #FFFFFF;
+
+    border-color:
+        rgba(255,211,176,0.92);
+
+    background:
+        linear-gradient(
+            145deg,
+            #FF983F,
+            #F46B00
+        );
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1400px) {
+
+    .spectra-premium-calendar-card {
+        min-height:
+            345px !important;
+
+        padding:
+            16px !important;
+    }
+
+
+    .spectra-premium-calendar-grid {
+        grid-template-rows:
+            repeat(
+                6,
+                34px
+            );
+
+        gap:
+            6px;
+    }
+
+
+    .spectra-premium-calendar-day {
+        font-size:
+            12.5px;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-premium-calendar-title.MuiTypography-root {
+        font-size:
+            16px !important;
+    }
+
+
+    .spectra-premium-calendar-month.MuiTypography-root {
+        font-size:
+            14px !important;
+    }
+}
+
+
+/* SPECTRA_CALENDAR_CATEGORY_CSS_START */
+
+
+/* ============================================================
+   CALENDAR CARD
+============================================================ */
+
+.spectra-calendar-category-card {
+
+    position:
+        relative;
+
+    min-width:
+        0;
+
+    min-height:
+        330px;
+
+    box-sizing:
+        border-box;
+
+    padding:
+        17px 16px 15px;
+
+    overflow:
+        hidden;
+
+    border:
+        1px solid
+        rgba(255,122,26,0.30);
+
+    border-radius:
+        20px;
+
+    background:
+        radial-gradient(
+            circle at 90% 0%,
+            rgba(255,122,26,0.10),
+            transparent 34%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(18,27,39,0.985),
+            rgba(7,15,25,0.995)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.045),
+        0 14px 32px
+            rgba(0,0,0,0.23);
+}
+
+
+/* ============================================================
+   REMOVE OLD CALENDAR ICONS
+============================================================ */
+
+.spectra-premium-calendar-card
+.spectra-exec-calendar-icon,
+
+.spectra-exec-calendar-card
+.spectra-exec-calendar-icon,
+
+.spectra-premium-calendar-card
+.spectra-calendar-icon {
+
+    display:
+        none !important;
+}
+
+
+/* ============================================================
+   CENTER TITLE
+============================================================ */
+
+.spectra-calendar-category-header {
+
+    width:
+        100%;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    min-height:
+        32px;
+}
+
+
+.spectra-calendar-category-title.MuiTypography-root {
+
+    width:
+        100%;
+
+    margin:
+        0;
+
+    color:
+        #F8FAFC;
+
+    font-size:
+        17px;
+
+    font-weight:
+        900;
+
+    line-height:
+        1.2;
+
+    text-align:
+        center;
+
+    letter-spacing:
+        -0.015em;
+}
+
+
+.spectra-calendar-category-month.MuiTypography-root {
+
+    margin-top:
+        13px;
+
+    color:
+        #FF9A52;
+
+    font-size:
+        14px;
+
+    font-weight:
+        900;
+
+    text-align:
+        center;
+}
+
+
+/* ============================================================
+   WEEKDAYS
+============================================================ */
+
+.spectra-calendar-category-weekdays {
+
+    margin-top:
+        18px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            7,
+            minmax(0,1fr)
+        );
+
+    gap:
+        6px;
+}
+
+
+.spectra-calendar-category-weekdays
+span {
+
+    color:
+        #AEBACA;
+
+    font-size:
+        11px;
+
+    font-weight:
+        850;
+
+    text-align:
+        center;
+}
+
+
+.spectra-calendar-category-weekdays
+span.friday {
+
+    color:
+        #FF8A38;
+}
+
+
+/* ============================================================
+   DATE GRID
+============================================================ */
+
+.spectra-calendar-category-grid {
+
+    margin-top:
+        10px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            7,
+            minmax(0,1fr)
+        );
+
+    gap:
+        7px 6px;
+}
+
+
+.spectra-calendar-category-day {
+
+    position:
+        relative;
+
+    height:
+        36px;
+
+    min-width:
+        0;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    box-sizing:
+        border-box;
+
+    border:
+        1px solid
+        rgba(148,163,184,0.09);
+
+    border-radius:
+        10px;
+
+    color:
+        #E4EAF1;
+
+    background:
+        rgba(255,255,255,0.018);
+
+    font-size:
+        13px;
+
+    font-weight:
+        850;
+
+    font-variant-numeric:
+        tabular-nums;
+
+    cursor:
+        default;
+
+    transition:
+        transform 140ms ease,
+        border-color 140ms ease,
+        background 140ms ease;
+}
+
+
+.spectra-calendar-category-day.empty {
+
+    visibility:
+        hidden;
+}
+
+
+/* Friday = weekly holiday */
+
+.spectra-calendar-category-day.friday {
+
+    color:
+        #FF8A38;
+
+    border-color:
+        rgba(255,122,26,0.38);
+
+    background:
+        rgba(255,122,26,0.055);
+}
+
+
+/* Event date */
+
+.spectra-calendar-category-day.event {
+
+    color:
+        #FF8A38;
+
+    border-color:
+        rgba(255,122,26,0.46);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,0.10),
+            rgba(255,122,26,0.035)
+        );
+}
+
+
+.spectra-calendar-category-day.event::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    top:
+        4px;
+
+    right:
+        5px;
+
+    width:
+        4px;
+
+    height:
+        4px;
+
+    border-radius:
+        50%;
+
+    background:
+        #FF7A1A;
+
+    box-shadow:
+        0 0 7px
+        rgba(255,122,26,0.55);
+}
+
+
+/* Today stays strongest */
+
+.spectra-calendar-category-day.today {
+
+    color:
+        #FFFFFF;
+
+    border-color:
+        #FF8A38;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FF8A38,
+            #F26400
+        );
+
+    box-shadow:
+        0 6px 14px
+        rgba(255,106,0,0.27);
+}
+
+
+.spectra-calendar-category-day:hover {
+
+    transform:
+        translateY(-1px);
+
+    border-color:
+        rgba(255,145,70,0.62);
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1250px) {
+
+    .spectra-calendar-category-title.MuiTypography-root {
+
+        font-size:
+            15px;
+    }
+
+
+    .spectra-calendar-category-day {
+
+        height:
+            34px;
+
+        font-size:
+            12px;
+    }
+}
+
+
+/* SPECTRA_CALENDAR_CATEGORY_CSS_END */
+
