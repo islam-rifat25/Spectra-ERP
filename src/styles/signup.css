@@ -1,0 +1,291 @@
+.spectra-signup-page {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 28px;
+
+    background:
+        radial-gradient(
+            circle at 82% 8%,
+            rgba(255,106,0,0.14),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(255,106,0,0.10),
+            transparent 28%
+        ),
+        #0B0F14;
+}
+
+
+.spectra-signup-card.MuiCard-root {
+    position: relative;
+
+    width: min(720px, 100%);
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.15);
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30,40,53,0.60),
+            rgba(9,15,23,0.66)
+        );
+
+    backdrop-filter:
+        blur(34px)
+        saturate(170%);
+
+    -webkit-backdrop-filter:
+        blur(34px)
+        saturate(170%);
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.15),
+        0 35px 90px
+            rgba(0,0,0,0.56),
+        0 0 44px
+            rgba(255,106,0,0.08);
+}
+
+
+.spectra-signup-card.MuiCard-root::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            118deg,
+            rgba(255,255,255,0.18),
+            rgba(255,255,255,0.055)
+                12%,
+            transparent 30%
+        );
+}
+
+
+.spectra-signup-card.MuiCard-root::after {
+    content: "";
+
+    position: absolute;
+
+    top: 16px;
+    right: 16px;
+
+    width: 90px;
+    height: 90px;
+
+    pointer-events: none;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,215,160,0.96),
+            rgba(255,121,25,0.68)
+                24%,
+            rgba(255,106,0,0.30)
+                46%,
+            transparent 72%
+        );
+
+    filter: blur(12px);
+}
+
+
+.spectra-signup-content.MuiCardContent-root {
+    position: relative;
+    z-index: 2;
+
+    padding: 34px !important;
+}
+
+
+.spectra-signup-header {
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    text-align: center;
+}
+
+
+.spectra-signup-title.MuiTypography-root {
+    color: #FFFFFF;
+
+    font-size: 24px;
+    font-weight: 720;
+}
+
+
+.spectra-signup-subtitle.MuiTypography-root {
+    max-width: 520px;
+
+    margin: 7px auto 0;
+
+    color: #909AA7;
+
+    font-size: 11px;
+
+    line-height: 1.65;
+}
+
+
+.spectra-signup-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 14px;
+
+    margin-top: 18px;
+}
+
+
+.spectra-signup-submit.MuiButton-root {
+    height: 50px;
+
+    margin-top: 18px;
+
+    border-radius: 12px;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF861F,
+            #FF6A00 55%,
+            #F45500
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.28),
+        0 14px 30px
+            rgba(255,106,0,0.25);
+
+    font-size: 11px;
+    font-weight: 750;
+}
+
+
+.spectra-signup-back.MuiButton-root {
+    margin-top: 8px;
+
+    color: #A9B2BD;
+
+    text-transform: none;
+}
+
+
+.spectra-signup-security.MuiTypography-root {
+    margin-top: 12px;
+
+    color: #778390;
+
+    font-size: 9.5px;
+
+    text-align: center;
+}
+
+
+.spectra-signup-security.MuiTypography-root::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 5px;
+    height: 5px;
+
+    margin-right: 7px;
+
+    border-radius: 50%;
+
+    background: #40D98B;
+
+    box-shadow:
+        0 0 8px
+        rgba(64,217,139,0.50);
+}
+
+
+.spectra-signup-copyright.MuiTypography-root {
+    margin-top: 8px;
+
+    color:
+        rgba(255,255,255,0.40);
+
+    font-size: 8.5px;
+
+    text-align: center;
+}
+
+
+@media (max-width: 680px) {
+
+    .spectra-signup-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* SIGNUP ACTION TEXT POLISH */
+
+.spectra-signup-card [class*="tagline"],
+.spectra-signup-card [class*="tagline"] * {
+    font-family:
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        sans-serif !important;
+
+    font-style: normal !important;
+
+    font-weight: 500 !important;
+
+    letter-spacing: 0.2px !important;
+}
+
+
+/* SUBMIT FOR APPROVAL */
+
+.spectra-signup-submit.MuiButton-root {
+    font-size: 15px !important;
+
+    font-weight: 800 !important;
+
+    letter-spacing: 0.65px !important;
+}
+
+
+/* BACK TO LOGIN */
+
+.spectra-signup-back.MuiButton-root {
+    font-size: 14px !important;
+
+    font-weight: 650 !important;
+
+    letter-spacing: 0.2px !important;
+}
+
+.spectra-signup-back.MuiButton-root .MuiSvgIcon-root {
+    font-size: 20px !important;
+}

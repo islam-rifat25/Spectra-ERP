@@ -1,0 +1,1544 @@
+.spectra-business-ayah-card.MuiPaper-root {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 242px !important;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 17px 25px !important;
+
+    margin: 0 !important;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.15);
+
+    border-radius: 17px;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(255,106,0,0.075),
+            transparent 39%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(24,30,38,0.97),
+            rgba(12,17,24,0.99)
+        );
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.04),
+        0 16px 40px
+            rgba(0,0,0,0.26);
+}
+
+
+.spectra-ayah-decoration {
+    width: 64%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 5px;
+
+    color: #ff7a12;
+}
+
+
+.spectra-ayah-decoration span {
+    flex: 1;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,106,0,0.65)
+        );
+}
+
+
+.spectra-ayah-decoration span:last-child {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,106,0,0.65),
+            transparent
+        );
+}
+
+
+.spectra-ayah-decoration strong {
+    color: #ff7a12;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+
+/* Arabic */
+
+.spectra-ayah-arabic.MuiTypography-root {
+    width: 100%;
+    max-width: 620px;
+
+    margin: 0 auto !important;
+
+    color: #ffb064;
+
+    text-align: center;
+
+    font-family:
+        "Traditional Arabic",
+        "Noto Naskh Arabic",
+        "Segoe UI",
+        Tahoma,
+        Arial,
+        sans-serif;
+
+    font-size: 23px !important;
+    font-weight: 600 !important;
+    line-height: 1.62 !important;
+
+    letter-spacing: 0 !important;
+
+    text-shadow:
+        0 0 14px
+        rgba(255,106,0,0.08);
+}
+
+
+/* Orange divider */
+
+.spectra-ayah-separator {
+    width: 52%;
+    height: 1px;
+
+    flex: 0 0 1px;
+
+    margin: 4px 0 7px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,106,0,0.75),
+            transparent
+        );
+}
+
+
+/* Bangla */
+
+.spectra-ayah-bangla.MuiTypography-root {
+    width: 100%;
+    max-width: 660px;
+
+    margin: 0 auto !important;
+
+    color: #f5f6f8;
+
+    text-align: center;
+
+    font-family:
+        "Nirmala UI",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 13.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.52 !important;
+}
+
+
+/* English */
+
+.spectra-ayah-english.MuiTypography-root {
+    width: 100%;
+    max-width: 650px;
+
+    margin: 6px auto 0 !important;
+
+    color: #d9dee5;
+
+    text-align: center;
+
+    font-size: 12.5px !important;
+    font-weight: 500 !important;
+    line-height: 1.48 !important;
+}
+
+
+/* Reference */
+
+.spectra-ayah-reference {
+    width: 62%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    margin-top: 7px;
+}
+
+
+.spectra-ayah-reference span {
+    flex: 1;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,106,0,0.55)
+        );
+}
+
+
+.spectra-ayah-reference span:last-child {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,106,0,0.55),
+            transparent
+        );
+}
+
+
+.spectra-ayah-reference
+.MuiTypography-root {
+    color: #ff7a12;
+
+    font-size: 11.5px !important;
+    font-weight: 750 !important;
+
+    white-space: nowrap;
+}
+
+/* SPECTRA AYAH 242PX CONTENT FIT START */
+
+/*
+   Fit the complete verse inside the locked dashboard card
+   without cutting Bangla, English or the reference.
+*/
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root {
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    justify-content:
+        center !important;
+
+    padding:
+        9px 20px !important;
+
+    overflow:
+        hidden !important;
+
+    box-sizing:
+        border-box !important;
+}
+
+
+/* Top ornament */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-decoration {
+    width:
+        52% !important;
+
+    gap:
+        7px !important;
+
+    margin-bottom:
+        2px !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-decoration strong {
+    font-size:
+        14px !important;
+
+    line-height:
+        1 !important;
+}
+
+
+/* Arabic */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-arabic.MuiTypography-root {
+    width:
+        100% !important;
+
+    max-width:
+        100% !important;
+
+    margin:
+        0 auto !important;
+
+    font-size:
+        19px !important;
+
+    font-weight:
+        600 !important;
+
+    line-height:
+        1.34 !important;
+}
+
+
+/* Divider */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-separator {
+    width:
+        46% !important;
+
+    margin:
+        3px 0 4px !important;
+}
+
+
+/* Bangla */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-bangla.MuiTypography-root {
+    width:
+        100% !important;
+
+    max-width:
+        100% !important;
+
+    margin:
+        0 auto !important;
+
+    font-size:
+        11.6px !important;
+
+    font-weight:
+        650 !important;
+
+    line-height:
+        1.34 !important;
+}
+
+
+/* English */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-english.MuiTypography-root {
+    width:
+        100% !important;
+
+    max-width:
+        100% !important;
+
+    margin:
+        3px auto 0 !important;
+
+    font-size:
+        10.4px !important;
+
+    font-weight:
+        500 !important;
+
+    line-height:
+        1.30 !important;
+}
+
+
+/* Reference */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference {
+    width:
+        54% !important;
+
+    gap:
+        6px !important;
+
+    margin-top:
+        3px !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference
+.MuiTypography-root {
+    font-size:
+        9.8px !important;
+
+    font-weight:
+        750 !important;
+
+    line-height:
+        1.1 !important;
+
+    white-space:
+        nowrap !important;
+}
+
+/* SPECTRA AYAH 242PX CONTENT FIT END */
+
+/* SPECTRA DASHBOARD LOGIN AYAH FORMAT START */
+
+
+/* ============================================================
+   CARD
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root {
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 15px 24px !important;
+
+    overflow: hidden !important;
+}
+
+
+/* ============================================================
+   LOGIN-STYLE TOP ACCENT
+   Replace dashboard star + long decoration
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-decoration {
+    width: 42px !important;
+    height: 2px !important;
+
+    display: block !important;
+
+    flex: 0 0 2px !important;
+
+    margin: 0 auto 10px !important;
+
+    border-radius: 999px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,106,0,0.10),
+            #FF6A00,
+            rgba(255,106,0,0.10)
+        ) !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-decoration span,
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-decoration strong {
+    display: none !important;
+}
+
+
+/* ============================================================
+   ARABIC
+   Same premium hierarchy as Login quote
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-arabic.MuiTypography-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 auto !important;
+
+    color: #FF9A55 !important;
+
+    text-align: center !important;
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Amiri",
+        "Times New Roman",
+        serif !important;
+
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.42 !important;
+
+    letter-spacing: 0 !important;
+
+    text-shadow:
+        0 0 14px rgba(255,154,85,0.16),
+        0 2px 18px rgba(255,106,0,0.07) !important;
+}
+
+
+/* Login Quote Card does not need a divider here */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-separator {
+    display: none !important;
+}
+
+
+/* ============================================================
+   BANGLA
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-bangla.MuiTypography-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 8px auto 0 !important;
+
+    color: #F3F5F7 !important;
+
+    text-align: center !important;
+
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+    line-height: 1.38 !important;
+}
+
+
+/* ============================================================
+   ENGLISH
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-english.MuiTypography-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 6px auto 0 !important;
+
+    color: #D8DEE6 !important;
+
+    text-align: center !important;
+
+    font-size: 11.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.35 !important;
+}
+
+
+/* ============================================================
+   REFERENCE
+   Login-style centered orange reference
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference {
+    width: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 7px auto 0 !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference span {
+    display: none !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference
+.MuiTypography-root {
+    color: #FF7F1A !important;
+
+    font-size: 10.5px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* ============================================================
+   SMALLER DESKTOP SAFETY
+============================================================ */
+
+@media (max-width: 1250px) {
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-arabic.MuiTypography-root {
+        font-size: 22px !important;
+    }
+
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-bangla.MuiTypography-root {
+        font-size: 11.8px !important;
+    }
+
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-english.MuiTypography-root {
+        font-size: 10.8px !important;
+    }
+}
+
+
+/* SPECTRA DASHBOARD LOGIN AYAH FORMAT END */
+
+/* SPECTRA AYAH TEXT POLISH START */
+
+
+/* ============================================================
+   BANGLA
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-bangla.MuiTypography-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin:
+        7px auto 0 !important;
+
+    color:
+        #F7F9FC !important;
+
+    text-align:
+        center !important;
+
+    font-size:
+        13.4px !important;
+
+    font-weight:
+        750 !important;
+
+    line-height:
+        1.42 !important;
+
+    letter-spacing:
+        0.05px !important;
+
+    text-shadow:
+        0 1px 10px
+        rgba(255,255,255,0.045) !important;
+}
+
+
+/* ============================================================
+   ENGLISH
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-english.MuiTypography-root {
+    width:
+        96% !important;
+
+    max-width:
+        96% !important;
+
+    margin:
+        6px auto 0 !important;
+
+    color:
+        #E3E8EF !important;
+
+    text-align:
+        center !important;
+
+    font-size:
+        12.4px !important;
+
+    font-weight:
+        600 !important;
+
+    line-height:
+        1.40 !important;
+
+    letter-spacing:
+        0.08px !important;
+}
+
+
+/* ============================================================
+   SURAH REFERENCE
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference {
+    margin:
+        7px auto 0 !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference
+.MuiTypography-root {
+    color:
+        #FF8A32 !important;
+
+    font-size:
+        11.4px !important;
+
+    font-weight:
+        850 !important;
+
+    line-height:
+        1.15 !important;
+
+    letter-spacing:
+        0.15px !important;
+
+    white-space:
+        nowrap !important;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,106,0,0.12) !important;
+}
+
+
+/* ============================================================
+   KEEP COMPLETE CONTENT INSIDE 242PX CARD
+============================================================ */
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root {
+    padding:
+        12px 23px !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-decoration {
+    margin-bottom:
+        7px !important;
+}
+
+
+/* ============================================================
+   MEDIUM DESKTOP SAFETY
+============================================================ */
+
+@media (max-width: 1250px) {
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-bangla.MuiTypography-root {
+        font-size:
+            12.6px !important;
+
+        line-height:
+            1.38 !important;
+    }
+
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-english.MuiTypography-root {
+        font-size:
+            11.6px !important;
+
+        line-height:
+            1.36 !important;
+    }
+
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-reference
+    .MuiTypography-root {
+        font-size:
+            10.8px !important;
+    }
+}
+
+
+/* SPECTRA AYAH TEXT POLISH END */
+
+/* SPECTRA AYAH REFERENCE STRIPS START */
+
+
+/* Move reference slightly lower */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference {
+    width:
+        68% !important;
+
+    display:
+        flex !important;
+
+    align-items:
+        center !important;
+
+    justify-content:
+        center !important;
+
+    gap:
+        10px !important;
+
+    margin:
+        11px auto 0 !important;
+}
+
+
+/* Restore both side strips */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference span {
+    display:
+        block !important;
+
+    flex:
+        1 1 auto !important;
+
+    height:
+        1px !important;
+
+    min-width:
+        38px;
+
+    max-width:
+        110px;
+
+    border-radius:
+        999px;
+
+    opacity:
+        1 !important;
+}
+
+
+/* Left strip */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference span:first-child {
+    background:
+        linear-gradient(
+            90deg,
+            transparent 0%,
+            rgba(255,106,0,0.30) 35%,
+            #FF6A00 100%
+        ) !important;
+
+    box-shadow:
+        0 0 7px
+        rgba(255,106,0,0.13);
+}
+
+
+/* Right strip */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference span:last-child {
+    background:
+        linear-gradient(
+            90deg,
+            #FF6A00 0%,
+            rgba(255,106,0,0.30) 65%,
+            transparent 100%
+        ) !important;
+
+    box-shadow:
+        0 0 7px
+        rgba(255,106,0,0.13);
+}
+
+
+/* Reference text */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference
+.MuiTypography-root {
+    flex:
+        0 0 auto;
+
+    color:
+        #FF8A32 !important;
+
+    font-size:
+        11.4px !important;
+
+    font-weight:
+        850 !important;
+
+    line-height:
+        1.15 !important;
+
+    letter-spacing:
+        0.15px !important;
+
+    white-space:
+        nowrap !important;
+
+    text-shadow:
+        0 0 10px
+        rgba(255,106,0,0.14) !important;
+}
+
+
+/* Smaller screen safety */
+
+@media (max-width: 1250px) {
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-reference {
+        width:
+            76% !important;
+
+        gap:
+            8px !important;
+
+        margin-top:
+            9px !important;
+    }
+
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-reference span {
+        min-width:
+            26px;
+    }
+}
+
+
+/* SPECTRA AYAH REFERENCE STRIPS END */
+
+/* SPECTRA_LOGIN_STYLE_AYAH_BOX_START */
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root {
+    position: relative !important;
+    isolation: isolate;
+    overflow: hidden !important;
+
+    border:
+        1px solid
+        rgba(255,106,0,0.18) !important;
+
+    border-radius:
+        16px !important;
+
+    background:
+        radial-gradient(
+            circle at 50% -12%,
+            rgba(255,106,0,0.105),
+            transparent 44%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255,106,0,0.050),
+            rgba(255,106,0,0.015)
+        ),
+        linear-gradient(
+            145deg,
+            rgba(22,28,36,0.94),
+            rgba(13,17,23,0.96)
+        ) !important;
+
+    background-clip:
+        padding-box !important;
+
+    backdrop-filter:
+        blur(20px)
+        saturate(122%);
+
+    -webkit-backdrop-filter:
+        blur(20px)
+        saturate(122%);
+
+    box-shadow:
+        0 18px 44px rgba(0,0,0,0.30),
+        0 0 42px rgba(255,106,0,0.035),
+        inset 0 1px 0 rgba(255,255,255,0.055),
+        inset 0 0 0 1px rgba(255,255,255,0.012) !important;
+
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root:hover {
+    border-color:
+        rgba(255,106,0,0.28) !important;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.34),
+        0 0 48px rgba(255,106,0,0.055),
+        inset 0 1px 0 rgba(255,255,255,0.065) !important;
+}
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    top: 0;
+    left: 16%;
+
+    width: 68%;
+    height: 1px;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,0.24),
+            rgba(255,106,0,0.25),
+            transparent
+        );
+}
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    top: -115px;
+    right: -85px;
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+    pointer-events: none;
+
+    background:
+        var(--spectra-orange);
+
+    opacity: 0.055;
+    filter: blur(72px);
+}
+
+/* SPECTRA_LOGIN_STYLE_AYAH_BOX_END */
+
+/* SPECTRA_AYAH_LOGIN_TYPOGRAPHY_START */
+
+/*
+ * Dashboard typography matched with the Login Quran card.
+ * Sizes are fitted safely inside the fixed 242px dashboard card.
+ */
+
+/* Arabic */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-arabic.MuiTypography-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin:
+        0 auto !important;
+
+    color:
+        #FF9147 !important;
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Amiri",
+        "Segoe UI",
+        serif !important;
+
+    font-size:
+        clamp(
+            21px,
+            1.45vw,
+            25px
+        ) !important;
+
+    font-weight:
+        600 !important;
+
+    line-height:
+        1.52 !important;
+
+    letter-spacing:
+        0 !important;
+
+    text-align:
+        center !important;
+
+    text-shadow:
+        0 0 14px rgba(255,145,71,0.15),
+        0 2px 18px rgba(255,106,0,0.07) !important;
+}
+
+/* Bangla */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-bangla.MuiTypography-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin:
+        7px auto 0 !important;
+
+    color:
+        #F4F6F8 !important;
+
+    font-family:
+        "Nirmala UI",
+        "Noto Sans Bengali",
+        "Hind Siliguri",
+        "SolaimanLipi",
+        "Vrinda",
+        "Segoe UI",
+        sans-serif !important;
+
+    font-size:
+        12.5px !important;
+
+    font-weight:
+        650 !important;
+
+    line-height:
+        1.55 !important;
+
+    letter-spacing:
+        0 !important;
+
+    text-align:
+        center !important;
+
+    text-rendering:
+        optimizeLegibility;
+}
+
+/* English */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-english.MuiTypography-root {
+    width: 96% !important;
+    max-width: 96% !important;
+
+    margin:
+        6px auto 0 !important;
+
+    color:
+        rgba(245,248,251,0.86) !important;
+
+    font-family:
+        "Inter",
+        "Segoe UI",
+        "Roboto",
+        Arial,
+        sans-serif !important;
+
+    font-size:
+        10.8px !important;
+
+    font-style:
+        normal !important;
+
+    font-weight:
+        700 !important;
+
+    line-height:
+        1.50 !important;
+
+    letter-spacing:
+        0.05px !important;
+
+    text-align:
+        center !important;
+}
+
+/*
+ * This Typography element itself owns the reference class.
+ * Using .spectra-ayah-reference.MuiTypography-root fixes
+ * the previous descendant-selector mismatch.
+ */
+
+.spectra-dashboard-feature-ayah
+.spectra-ayah-reference.MuiTypography-root {
+    display:
+        table !important;
+
+    width:
+        auto !important;
+
+    min-width:
+        0 !important;
+
+    margin:
+        10px auto 0 !important;
+
+    padding:
+        3px 11px !important;
+
+    color:
+        #FF8A22 !important;
+
+    border:
+        1px solid
+        rgba(255,106,0,0.22) !important;
+
+    border-radius:
+        999px !important;
+
+    background:
+        rgba(255,106,0,0.06) !important;
+
+    font-family:
+        "Nirmala UI",
+        "Noto Sans Bengali",
+        "Hind Siliguri",
+        "Segoe UI",
+        sans-serif !important;
+
+    font-size:
+        9.5px !important;
+
+    font-style:
+        normal !important;
+
+    font-weight:
+        850 !important;
+
+    line-height:
+        1.35 !important;
+
+    letter-spacing:
+        0.15px !important;
+
+    text-align:
+        center !important;
+
+    white-space:
+        nowrap !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.035),
+        0 0 13px rgba(255,106,0,0.035) !important;
+}
+
+/* Keep the complete content fitted on medium screens */
+
+@media (max-width: 1250px) {
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-arabic.MuiTypography-root {
+        font-size:
+            21.5px !important;
+
+        line-height:
+            1.42 !important;
+    }
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-bangla.MuiTypography-root {
+        font-size:
+            11.8px !important;
+
+        line-height:
+            1.42 !important;
+    }
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-english.MuiTypography-root {
+        font-size:
+            10.2px !important;
+
+        line-height:
+            1.38 !important;
+    }
+
+    .spectra-dashboard-feature-ayah
+    .spectra-ayah-reference.MuiTypography-root {
+        margin-top:
+            7px !important;
+
+        font-size:
+            9px !important;
+    }
+}
+
+/* SPECTRA_AYAH_LOGIN_TYPOGRAPHY_END */
+
+
+/* SPECTRA AYAH READABILITY V2 START */
+
+/*
+   Goal:
+   Arabic  = readable but compact
+   Bangla  = always visible
+   English = always visible
+   Card    = no text clipping
+*/
+
+/* ----------------------------------------------------------
+   CARD CONTENT
+---------------------------------------------------------- */
+
+.business-ayah-card,
+[class*="business-ayah-card"],
+[class*="ayah-card"] {
+    overflow: hidden !important;
+}
+
+/* Reduce unnecessary vertical gaps */
+.business-ayah-card [class*="content"],
+[class*="business-ayah"] [class*="content"],
+[class*="ayah-card"] [class*="content"] {
+    row-gap: 6px !important;
+    gap: 6px !important;
+}
+
+
+/* ----------------------------------------------------------
+   ARABIC
+---------------------------------------------------------- */
+
+.business-ayah-card [dir="rtl"],
+.business-ayah-card [lang="ar"],
+[class*="business-ayah"] [dir="rtl"],
+[class*="business-ayah"] [lang="ar"],
+[class*="ayah-card"] [dir="rtl"],
+[class*="ayah-card"] [lang="ar"],
+[class*="ayah"] .arabic,
+[class*="ayah"] .arabic-text,
+[class*="ayah"] [class*="arabic"] {
+    font-size: clamp(22px, 2.15vw, 29px) !important;
+    line-height: 1.62 !important;
+
+    font-weight: 500 !important;
+
+    margin-top: 3px !important;
+    margin-bottom: 5px !important;
+
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    max-width: 100% !important;
+
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+
+    text-shadow:
+        0 0 10px rgba(255, 122, 18, 0.12) !important;
+}
+
+
+/* ----------------------------------------------------------
+   BANGLA
+---------------------------------------------------------- */
+
+.business-ayah-card [lang="bn"],
+[class*="business-ayah"] [lang="bn"],
+[class*="ayah-card"] [lang="bn"],
+[class*="ayah"] .bangla,
+[class*="ayah"] .bangla-text,
+[class*="ayah"] [class*="bangla"],
+[class*="ayah"] [class*="bengali"] {
+    display: block !important;
+
+    font-size: clamp(12px, 1.05vw, 14px) !important;
+    line-height: 1.55 !important;
+
+    font-weight: 500 !important;
+
+    color: #f1f5f9 !important;
+
+    margin-top: 4px !important;
+    margin-bottom: 3px !important;
+
+    padding: 0 8px !important;
+
+    text-align: center !important;
+
+    opacity: 1 !important;
+
+    visibility: visible !important;
+
+    max-height: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   ENGLISH
+---------------------------------------------------------- */
+
+.business-ayah-card [lang="en"],
+[class*="business-ayah"] [lang="en"],
+[class*="ayah-card"] [lang="en"],
+[class*="ayah"] .english,
+[class*="ayah"] .english-text,
+[class*="ayah"] [class*="english"],
+[class*="ayah"] [class*="translation-en"] {
+    display: block !important;
+
+    font-size: clamp(10.5px, 0.9vw, 12.5px) !important;
+    line-height: 1.5 !important;
+
+    font-weight: 400 !important;
+
+    color: #aebdce !important;
+
+    margin-top: 2px !important;
+    margin-bottom: 3px !important;
+
+    padding: 0 10px !important;
+
+    text-align: center !important;
+
+    opacity: 0.96 !important;
+
+    visibility: visible !important;
+
+    max-height: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   TRANSLATION AREA
+---------------------------------------------------------- */
+
+[class*="ayah"] [class*="translation"],
+[class*="ayah"] [class*="meaning"],
+[class*="business-ayah"] [class*="translation"] {
+    margin-top: 4px !important;
+    margin-bottom: 4px !important;
+
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+
+    max-height: none !important;
+
+    overflow: visible !important;
+}
+
+
+/* ----------------------------------------------------------
+   SOURCE / SURAH BUTTON
+---------------------------------------------------------- */
+
+[class*="business-ayah"] [class*="surah"],
+[class*="business-ayah"] [class*="source"],
+[class*="ayah"] [class*="surah"],
+[class*="ayah"] [class*="source"] {
+    margin-top: 5px !important;
+
+    font-size: 10.5px !important;
+
+    min-height: 25px !important;
+
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+}
+
+
+/* ----------------------------------------------------------
+   HEADER
+---------------------------------------------------------- */
+
+[class*="business-ayah"] [class*="header"],
+[class*="ayah-card"] [class*="header"] {
+    min-height: 26px !important;
+    margin-bottom: 3px !important;
+}
+
+
+/* ----------------------------------------------------------
+   SCROLLABLE SAFETY
+---------------------------------------------------------- */
+
+[class*="business-ayah"] [class*="body"],
+[class*="business-ayah"] [class*="scroll"],
+[class*="ayah-card"] [class*="body"] {
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    scrollbar-width: thin;
+}
+
+
+/* ----------------------------------------------------------
+   1366 / LAPTOP
+---------------------------------------------------------- */
+
+@media (max-width: 1450px) {
+
+    .business-ayah-card [dir="rtl"],
+    .business-ayah-card [lang="ar"],
+    [class*="business-ayah"] [dir="rtl"],
+    [class*="business-ayah"] [lang="ar"],
+    [class*="ayah-card"] [dir="rtl"],
+    [class*="ayah"] [class*="arabic"] {
+        font-size: clamp(20px, 2vw, 27px) !important;
+        line-height: 1.58 !important;
+    }
+
+    [class*="ayah"] [lang="bn"],
+    [class*="ayah"] [class*="bangla"],
+    [class*="ayah"] [class*="bengali"] {
+        font-size: 12px !important;
+        line-height: 1.48 !important;
+    }
+
+    [class*="ayah"] [lang="en"],
+    [class*="ayah"] [class*="english"] {
+        font-size: 10.5px !important;
+        line-height: 1.45 !important;
+    }
+}
+
+
+/* ----------------------------------------------------------
+   SMALLER DASHBOARD CARD
+---------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+
+    .business-ayah-card [dir="rtl"],
+    .business-ayah-card [lang="ar"],
+    [class*="business-ayah"] [dir="rtl"],
+    [class*="business-ayah"] [lang="ar"],
+    [class*="ayah-card"] [dir="rtl"],
+    [class*="ayah"] [class*="arabic"] {
+        font-size: 20px !important;
+        line-height: 1.52 !important;
+    }
+
+    [class*="ayah"] [lang="bn"],
+    [class*="ayah"] [class*="bangla"],
+    [class*="ayah"] [class*="bengali"] {
+        font-size: 11.5px !important;
+    }
+
+    [class*="ayah"] [lang="en"],
+    [class*="ayah"] [class*="english"] {
+        font-size: 10px !important;
+    }
+}
+
+/* SPECTRA AYAH READABILITY V2 END */

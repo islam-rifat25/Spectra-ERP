@@ -1,0 +1,1031 @@
+/* ============================================================
+   SPECTRA AI PHASE 1B
+============================================================ */
+
+.spectra-ai-page-v1 {
+    width: 100%;
+    padding: 22px;
+}
+
+.spectra-ai-header-v1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.spectra-ai-title-row-v1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.spectra-ai-logo-v1 {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border: 1px solid rgba(150,125,255,.28);
+    border-radius: 13px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(132,91,255,.18),
+            rgba(41,148,255,.08)
+        );
+    box-shadow:
+        0 10px 35px rgba(43,27,102,.18);
+}
+
+.spectra-ai-logo-v1 svg {
+    color: #B4A5FF;
+}
+
+.spectra-ai-eyebrow-v1.MuiTypography-root {
+    color: #9486FF;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+}
+
+.spectra-ai-title-v1.MuiTypography-root {
+    color: #F2F5F7;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.spectra-ai-subtitle-v1.MuiTypography-root {
+    margin-top: 7px;
+    color: #73808C;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.spectra-ai-status-row-v1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.spectra-ai-readonly-chip-v1.MuiChip-root {
+    border: 1px solid rgba(76,201,141,.24);
+    background: rgba(76,201,141,.07);
+    color: #88DEB1;
+    font-size: 9px;
+    font-weight: 900;
+}
+
+.spectra-ai-provider-chip-v1.MuiChip-root {
+    border: 1px solid rgba(154,133,255,.22);
+    background: rgba(154,133,255,.07);
+    color: #B5A8FF;
+    font-size: 9px;
+    font-weight: 900;
+}
+
+.spectra-ai-clear-v1.MuiIconButton-root {
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 9px;
+    color: #77838E;
+}
+
+.spectra-ai-layout-v1 {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        285px;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.spectra-ai-chat-card-v1.MuiPaper-root,
+.spectra-ai-panel-v1.MuiPaper-root {
+    border: 1px solid rgba(255,255,255,.055);
+    background:
+        linear-gradient(
+            145deg,
+            rgba(10,15,23,.90),
+            rgba(6,10,16,.82)
+        );
+}
+
+.spectra-ai-chat-card-v1.MuiPaper-root {
+    min-height: 670px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.spectra-ai-chat-scroll-v1 {
+    height: 535px;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.spectra-ai-message-v1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 18px;
+}
+
+.spectra-ai-message-v1.user {
+    flex-direction: row-reverse;
+}
+
+.spectra-ai-message-avatar-v1 {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 31px;
+    height: 31px;
+    border-radius: 9px;
+    background: rgba(143,120,255,.10);
+    color: #AA9BFF;
+}
+
+.spectra-ai-message-v1.user
+.spectra-ai-message-avatar-v1 {
+    background: rgba(54,148,255,.09);
+    color: #76B8FF;
+}
+
+.spectra-ai-message-avatar-v1 svg {
+    font-size: 18px;
+}
+
+.spectra-ai-message-avatar-v1 span {
+    font-size: 7px;
+    font-weight: 900;
+}
+
+.spectra-ai-message-content-v1 {
+    max-width: 78%;
+    padding: 12px 14px;
+    border: 1px solid rgba(255,255,255,.045);
+    border-radius: 5px 13px 13px 13px;
+    background: rgba(255,255,255,.025);
+}
+
+.spectra-ai-message-v1.user
+.spectra-ai-message-content-v1 {
+    border-color: rgba(57,148,255,.10);
+    border-radius: 13px 5px 13px 13px;
+    background: rgba(57,148,255,.07);
+}
+
+.spectra-ai-message-text-v1.MuiTypography-root {
+    color: #C8D1D8;
+    font-size: 11px;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.spectra-ai-message-v1.user
+.spectra-ai-message-text-v1.MuiTypography-root {
+    color: #D8E8F7;
+}
+
+.spectra-ai-warning-v1.MuiTypography-root {
+    margin-top: 9px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255,255,255,.05);
+    color: #E8B56B;
+    font-size: 8px;
+}
+
+.spectra-ai-thinking-v1 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 13px;
+    color: #8794A0;
+    font-size: 10px;
+}
+
+.spectra-ai-input-zone-v1 {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 14px 16px 7px;
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.spectra-ai-input-zone-v1
+.MuiOutlinedInput-root {
+    background: rgba(3,8,14,.62);
+    font-size: 11px;
+}
+
+.spectra-ai-send-v1.MuiButton-root {
+    min-width: 112px;
+    min-height: 53px;
+    border-radius: 10px;
+    text-transform: none;
+    font-size: 10px;
+    font-weight: 900;
+}
+
+.spectra-ai-input-note-v1.MuiTypography-root {
+    padding: 0 17px 13px;
+    color: #596570;
+    font-size: 8px;
+}
+
+.spectra-ai-side-v1 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.spectra-ai-panel-v1.MuiPaper-root {
+    padding: 15px;
+    border-radius: 13px;
+}
+
+.spectra-ai-panel-label-v1.MuiTypography-root {
+    margin-bottom: 12px;
+    color: #737F8A;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: .75px;
+}
+
+.spectra-ai-status-item-v1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,.04);
+}
+
+.spectra-ai-status-item-v1:last-child {
+    border-bottom: 0;
+}
+
+.spectra-ai-status-item-v1 span {
+    color: #697580;
+    font-size: 9px;
+}
+
+.spectra-ai-status-item-v1 strong {
+    color: #BDC7CE;
+    font-size: 9px;
+    text-align: right;
+}
+
+.spectra-ai-status-item-v1 strong.safe {
+    color: #72D9A3;
+}
+
+.spectra-ai-quick-list-v1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.spectra-ai-quick-list-v1
+.MuiButton-root {
+    justify-content: flex-start;
+    padding: 9px 10px;
+    border-color: rgba(154,133,255,.10);
+    border-radius: 9px;
+    color: #9BA6AF;
+    text-align: left;
+    text-transform: none;
+    font-size: 9px;
+    line-height: 1.45;
+}
+
+.spectra-ai-security-v1.MuiPaper-root {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.spectra-ai-security-v1 > svg {
+    margin-top: 1px;
+    color: #69D69C;
+    font-size: 18px;
+}
+
+.spectra-ai-security-title-v1.MuiTypography-root {
+    color: #B9C5CC;
+    font-size: 9px;
+    font-weight: 900;
+}
+
+.spectra-ai-security-text-v1.MuiTypography-root {
+    margin-top: 5px;
+    color: #65717C;
+    font-size: 8px;
+    line-height: 1.55;
+}
+
+@media (max-width: 1050px) {
+
+    .spectra-ai-layout-v1 {
+        grid-template-columns: 1fr;
+    }
+
+    .spectra-ai-side-v1 {
+        display: grid;
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+
+    .spectra-ai-page-v1 {
+        padding: 14px;
+    }
+
+    .spectra-ai-header-v1 {
+        flex-direction: column;
+    }
+
+    .spectra-ai-status-row-v1 {
+        justify-content: flex-start;
+    }
+
+    .spectra-ai-side-v1 {
+        display: flex;
+    }
+
+    .spectra-ai-message-content-v1 {
+        max-width: 88%;
+    }
+
+    .spectra-ai-input-zone-v1 {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .spectra-ai-send-v1.MuiButton-root {
+        min-height: 40px;
+    }
+}
+
+/* ============================================================
+   SPECTRA AI TYPOGRAPHY POLISH V1
+
+   GOALS
+   ------------------------------------------------------------
+   - Larger readable Bangla + English text
+   - Stronger visual hierarchy
+   - Better contrast
+   - More comfortable line-height
+   - Larger status panel
+   - Larger quick questions
+   - Larger input area
+   - Preserve existing Spectra AI architecture
+============================================================ */
+
+
+/* ============================================================
+   PAGE HEADER
+============================================================ */
+
+.spectra-ai-page-v1 {
+    padding: 28px 30px 30px;
+}
+
+
+.spectra-ai-title-row-v1 {
+    gap: 15px;
+}
+
+
+.spectra-ai-logo-v1 {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 15px;
+}
+
+
+.spectra-ai-logo-v1 svg {
+    font-size: 26px;
+}
+
+
+.spectra-ai-eyebrow-v1.MuiTypography-root {
+    margin-bottom: 3px;
+
+    color: #A89BFF;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    line-height: 1.45;
+
+    letter-spacing: 1.2px;
+}
+
+
+.spectra-ai-title-v1.MuiTypography-root {
+    color: #F7F9FC;
+
+    font-size: 36px;
+
+    font-weight: 900;
+
+    line-height: 1.12;
+
+    letter-spacing: -0.7px;
+}
+
+
+.spectra-ai-subtitle-v1.MuiTypography-root {
+    max-width: 760px;
+
+    margin-top: 10px;
+
+    color: #9BA8B5;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   TOP STATUS CHIPS
+============================================================ */
+
+.spectra-ai-status-row-v1 {
+    gap: 10px;
+}
+
+
+.spectra-ai-readonly-chip-v1.MuiChip-root,
+.spectra-ai-provider-chip-v1.MuiChip-root {
+    min-height: 34px;
+
+    font-size: 11px;
+
+    font-weight: 900;
+}
+
+
+.spectra-ai-readonly-chip-v1 .MuiChip-label,
+.spectra-ai-provider-chip-v1 .MuiChip-label {
+    padding-left: 9px;
+    padding-right: 11px;
+}
+
+
+.spectra-ai-readonly-chip-v1 .MuiChip-icon,
+.spectra-ai-provider-chip-v1 .MuiChip-icon {
+    font-size: 17px;
+}
+
+
+.spectra-ai-clear-v1.MuiIconButton-root {
+    width: 36px;
+    height: 36px;
+}
+
+
+/* ============================================================
+   MAIN LAYOUT
+============================================================ */
+
+.spectra-ai-layout-v1 {
+    grid-template-columns:
+        minmax(0, 1fr)
+        330px;
+
+    gap: 18px;
+
+    margin-top: 22px;
+}
+
+
+.spectra-ai-chat-card-v1.MuiPaper-root {
+    min-height: 700px;
+
+    border-radius: 16px;
+}
+
+
+/* ============================================================
+   CHAT SCROLL AREA
+============================================================ */
+
+.spectra-ai-chat-scroll-v1 {
+    height: 555px;
+
+    padding: 24px 26px;
+}
+
+
+/* ============================================================
+   CHAT MESSAGE
+============================================================ */
+
+.spectra-ai-message-v1 {
+    gap: 13px;
+
+    margin-bottom: 22px;
+}
+
+
+.spectra-ai-message-avatar-v1 {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 11px;
+}
+
+
+.spectra-ai-message-avatar-v1 svg {
+    font-size: 21px;
+}
+
+
+.spectra-ai-message-avatar-v1 span {
+    font-size: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: .4px;
+}
+
+
+.spectra-ai-message-content-v1 {
+    max-width: 82%;
+
+    padding: 16px 18px;
+
+    border-radius: 6px 15px 15px 15px;
+}
+
+
+.spectra-ai-message-v1.user
+.spectra-ai-message-content-v1 {
+    border-radius: 15px 6px 15px 15px;
+}
+
+
+/* ============================================================
+   MOST IMPORTANT:
+   AI + USER MESSAGE TEXT
+============================================================ */
+
+.spectra-ai-message-text-v1.MuiTypography-root {
+    color: #E3E8ED;
+
+    font-size: 15px;
+
+    font-weight: 550;
+
+    line-height: 1.85;
+
+    letter-spacing: .05px;
+
+    white-space: pre-wrap;
+
+    overflow-wrap: anywhere;
+}
+
+
+.spectra-ai-message-v1.user
+.spectra-ai-message-text-v1.MuiTypography-root {
+    color: #EAF4FF;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+
+/* ============================================================
+   AI WARNING / FALLBACK NOTE
+============================================================ */
+
+.spectra-ai-warning-v1.MuiTypography-root {
+    margin-top: 13px;
+
+    padding-top: 11px;
+
+    color: #F0BD72;
+
+    font-size: 11px;
+
+    font-weight: 650;
+
+    line-height: 1.65;
+}
+
+
+/* ============================================================
+   THINKING STATE
+============================================================ */
+
+.spectra-ai-thinking-v1 {
+    gap: 11px;
+
+    padding: 13px 16px;
+
+    color: #A0ACB7;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* ============================================================
+   INPUT AREA
+============================================================ */
+
+.spectra-ai-input-zone-v1 {
+    gap: 12px;
+
+    padding: 17px 18px 8px;
+}
+
+
+.spectra-ai-input-zone-v1
+.MuiOutlinedInput-root {
+    min-height: 66px;
+
+    border-radius: 12px;
+
+    background: rgba(3,8,14,.70);
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+.spectra-ai-input-zone-v1
+.MuiInputBase-input {
+    color: #EDF2F7;
+
+    font-size: 15px;
+
+    font-weight: 550;
+
+    line-height: 1.7;
+}
+
+
+.spectra-ai-input-zone-v1
+textarea {
+    color: #EDF2F7;
+
+    font-size: 15px !important;
+
+    font-weight: 550;
+
+    line-height: 1.7 !important;
+}
+
+
+.spectra-ai-input-zone-v1
+textarea::placeholder {
+    color: #73808D;
+
+    opacity: 1;
+
+    font-size: 14px;
+}
+
+
+.spectra-ai-send-v1.MuiButton-root {
+    min-width: 126px;
+
+    min-height: 58px;
+
+    border-radius: 11px;
+
+    font-size: 13px;
+
+    font-weight: 900;
+
+    text-transform: none;
+}
+
+
+.spectra-ai-input-note-v1.MuiTypography-root {
+    padding: 2px 19px 15px;
+
+    color: #71808C;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    line-height: 1.55;
+}
+
+
+/* ============================================================
+   RIGHT SIDE PANELS
+============================================================ */
+
+.spectra-ai-side-v1 {
+    gap: 14px;
+}
+
+
+.spectra-ai-panel-v1.MuiPaper-root {
+    padding: 18px;
+
+    border-radius: 14px;
+}
+
+
+.spectra-ai-panel-label-v1.MuiTypography-root {
+    margin-bottom: 14px;
+
+    color: #909CA7;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    line-height: 1.4;
+
+    letter-spacing: .9px;
+}
+
+
+/* ============================================================
+   STATUS ROWS
+============================================================ */
+
+.spectra-ai-status-item-v1 {
+    gap: 14px;
+
+    min-height: 42px;
+
+    padding: 10px 0;
+}
+
+
+.spectra-ai-status-item-v1 span {
+    color: #8995A0;
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    line-height: 1.5;
+}
+
+
+.spectra-ai-status-item-v1 strong {
+    max-width: 185px;
+
+    color: #DCE3E9;
+
+    font-size: 12px;
+
+    font-weight: 850;
+
+    line-height: 1.5;
+
+    text-align: right;
+}
+
+
+.spectra-ai-status-item-v1 strong.safe {
+    color: #7EE0AE;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   QUICK QUESTION BUTTONS
+============================================================ */
+
+.spectra-ai-quick-list-v1 {
+    gap: 10px;
+}
+
+
+.spectra-ai-quick-list-v1
+.MuiButton-root {
+    justify-content: flex-start;
+
+    min-height: 48px;
+
+    padding: 11px 13px;
+
+    border-color: rgba(154,133,255,.15);
+
+    border-radius: 10px;
+
+    color: #CBD3DA;
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    line-height: 1.6;
+
+    text-align: left;
+
+    text-transform: none;
+}
+
+
+.spectra-ai-quick-list-v1
+.MuiButton-root:hover {
+    border-color: rgba(164,145,255,.34);
+
+    background: rgba(146,123,255,.07);
+
+    color: #F0F2F6;
+}
+
+
+/* ============================================================
+   SECURITY PANEL
+============================================================ */
+
+.spectra-ai-security-v1.MuiPaper-root {
+    gap: 12px;
+}
+
+
+.spectra-ai-security-v1 > svg {
+    margin-top: 2px;
+
+    font-size: 21px;
+}
+
+
+.spectra-ai-security-title-v1.MuiTypography-root {
+    color: #D0D8DE;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    line-height: 1.45;
+}
+
+
+.spectra-ai-security-text-v1.MuiTypography-root {
+    margin-top: 7px;
+
+    color: #8995A0;
+
+    font-size: 11px;
+
+    font-weight: 550;
+
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   SCROLLBAR POLISH
+============================================================ */
+
+.spectra-ai-chat-scroll-v1::-webkit-scrollbar {
+    width: 7px;
+}
+
+
+.spectra-ai-chat-scroll-v1::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+.spectra-ai-chat-scroll-v1::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+
+    background: rgba(147,128,255,.20);
+}
+
+
+.spectra-ai-chat-scroll-v1::-webkit-scrollbar-thumb:hover {
+    background: rgba(147,128,255,.34);
+}
+
+
+/* ============================================================
+   MEDIUM SCREEN
+============================================================ */
+
+@media (max-width: 1250px) {
+
+    .spectra-ai-layout-v1 {
+        grid-template-columns:
+            minmax(0, 1fr)
+            300px;
+    }
+
+
+    .spectra-ai-title-v1.MuiTypography-root {
+        font-size: 33px;
+    }
+
+
+    .spectra-ai-message-text-v1.MuiTypography-root {
+        font-size: 14px;
+    }
+}
+
+
+/* ============================================================
+   TABLET
+============================================================ */
+
+@media (max-width: 1050px) {
+
+    .spectra-ai-layout-v1 {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .spectra-ai-side-v1 {
+        display: grid;
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(
+                    0,
+                    1fr
+                )
+            );
+    }
+}
+
+
+/* ============================================================
+   MOBILE / SMALL
+============================================================ */
+
+@media (max-width: 700px) {
+
+    .spectra-ai-page-v1 {
+        padding: 16px;
+    }
+
+
+    .spectra-ai-title-v1.MuiTypography-root {
+        font-size: 29px;
+    }
+
+
+    .spectra-ai-subtitle-v1.MuiTypography-root {
+        font-size: 13px;
+    }
+
+
+    .spectra-ai-side-v1 {
+        display: flex;
+    }
+
+
+    .spectra-ai-chat-scroll-v1 {
+        padding: 17px 14px;
+    }
+
+
+    .spectra-ai-message-content-v1 {
+        max-width: 90%;
+
+        padding: 13px 14px;
+    }
+
+
+    .spectra-ai-message-text-v1.MuiTypography-root {
+        font-size: 13px;
+
+        line-height: 1.75;
+    }
+
+
+    .spectra-ai-input-zone-v1 {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .spectra-ai-send-v1.MuiButton-root {
+        min-height: 44px;
+    }
+}
+
+
+
+

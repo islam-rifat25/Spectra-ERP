@@ -1,0 +1,242 @@
+/* ============================================================
+   SPECTRA SUPPLIER MANAGEMENT V1
+============================================================ */
+
+.spectra-suppliers-v1 {
+    width: 100%;
+    padding: 22px;
+}
+
+.spectra-suppliers-head-v1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.spectra-suppliers-eyebrow-v1.MuiTypography-root {
+    color: #9B8CFF;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+}
+
+.spectra-suppliers-title-v1.MuiTypography-root {
+    margin-top: 4px;
+    color: #F3F6F8;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.spectra-suppliers-subtitle-v1.MuiTypography-root {
+    margin-top: 5px;
+    color: #7E8B97;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.spectra-suppliers-head-actions-v1 {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.spectra-suppliers-head-actions-v1 .MuiButton-root {
+    min-height: 35px;
+    border-radius: 9px;
+    text-transform: none;
+    font-size: 10px;
+    font-weight: 850;
+}
+
+.spectra-suppliers-kpis-v1 {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    gap: 11px;
+    margin-top: 20px;
+}
+
+.spectra-suppliers-kpis-v1 > .MuiPaper-root {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 86px;
+    padding: 15px 17px;
+    border: 1px solid rgba(155, 140, 255, .13);
+    border-radius: 12px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(14, 18, 29, .86),
+            rgba(7, 11, 18, .72)
+        );
+}
+
+.spectra-suppliers-kpis-v1 > .MuiPaper-root > svg {
+    color: #9B8CFF;
+    font-size: 25px;
+}
+
+.spectra-supplier-kpi-symbol-v1 {
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+    background: rgba(155,140,255,.08);
+    color: #A99DFF;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.spectra-suppliers-kpis-v1 span {
+    display: block;
+    color: #65717D;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: .7px;
+}
+
+.spectra-suppliers-kpis-v1 strong {
+    display: block;
+    margin-top: 6px;
+    color: #E1E7EC;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.spectra-suppliers-filter-v1.MuiPaper-root {
+    display: grid;
+    grid-template-columns:
+        minmax(280px, 1fr)
+        minmax(190px, .38fr)
+        minmax(140px, .25fr);
+    gap: 11px;
+    margin-top: 14px;
+    padding: 13px;
+    border: 1px solid rgba(255,255,255,.055);
+    border-radius: 12px;
+    background: rgba(255,255,255,.015);
+}
+
+.spectra-suppliers-filter-v1 .MuiOutlinedInput-root {
+    background: rgba(5,9,15,.45);
+}
+
+.spectra-suppliers-table-v1.MuiPaper-root {
+    max-height: 560px;
+    margin-top: 14px;
+    overflow: auto;
+    border: 1px solid rgba(255,255,255,.055);
+    border-radius: 12px;
+    background: rgba(5,10,16,.52);
+}
+
+.spectra-suppliers-table-v1 .MuiTableCell-root {
+    border-bottom-color: rgba(255,255,255,.05);
+    color: #C5D0D8;
+    font-size: 10px;
+}
+
+.spectra-suppliers-table-v1 .MuiTableCell-head {
+    background: #09111B;
+    color: #7C8996;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: .55px;
+    text-transform: uppercase;
+}
+
+.spectra-supplier-name-v1.MuiTypography-root {
+    color: #E1E7EC;
+    font-size: 10px;
+    font-weight: 850;
+}
+
+.spectra-supplier-code-v1.MuiTypography-root {
+    margin-top: 2px;
+    color: #687583;
+    font-size: 8px;
+}
+
+.spectra-supplier-contact-v1.MuiTypography-root {
+    color: #AEB9C2;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.spectra-supplier-payable-v1 {
+    color: #FFAA8C;
+    font-weight: 850;
+}
+
+.spectra-supplier-advance-v1 {
+    color: #8DDFAD;
+    font-weight: 850;
+}
+
+.spectra-supplier-active-v1.MuiChip-root {
+    border: 1px solid rgba(111,222,160,.20);
+    background: rgba(111,222,160,.07);
+    color: #87DEAD;
+    font-size: 8px;
+    font-weight: 900;
+}
+
+.spectra-supplier-inactive-v1.MuiChip-root {
+    border: 1px solid rgba(255,118,118,.18);
+    background: rgba(255,118,118,.06);
+    color: #FF9898;
+    font-size: 8px;
+    font-weight: 900;
+}
+
+.spectra-suppliers-empty-v1.MuiTypography-root {
+    padding: 40px 0;
+    color: #687784;
+    font-size: 11px;
+}
+
+.spectra-supplier-form-grid-v1 {
+    display: grid;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding-top: 8px;
+}
+
+.spectra-supplier-form-wide-v1 {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 1000px) {
+
+    .spectra-suppliers-kpis-v1 {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .spectra-suppliers-filter-v1 {
+        grid-template-columns:
+            1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .spectra-suppliers-head-v1 {
+        flex-direction: column;
+    }
+
+    .spectra-suppliers-kpis-v1,
+    .spectra-suppliers-filter-v1,
+    .spectra-supplier-form-grid-v1 {
+        grid-template-columns:
+            1fr;
+    }
+
+    .spectra-supplier-form-wide-v1 {
+        grid-column: auto;
+    }
+}

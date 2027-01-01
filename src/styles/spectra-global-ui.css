@@ -1,0 +1,492 @@
+/* ============================================================
+   SPECTRA ERP — GLOBAL UI STANDARD
+============================================================ */
+
+:root {
+    color-scheme: dark;
+
+    --spectra-font:
+        "Inter",
+        "Segoe UI Variable",
+        "Segoe UI",
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    --spectra-background: #0B0F14;
+    --spectra-background-elevated: #10151C;
+
+    --spectra-surface: #11161D;
+    --spectra-surface-raised: #151B23;
+    --spectra-card: #161C24;
+    --spectra-sidebar: #0F141B;
+    --spectra-header: #0D141D;
+
+    --spectra-glass: rgba(17,22,29,0.88);
+    --spectra-glass-soft: rgba(255,255,255,0.05);
+
+    --spectra-border: rgba(255,255,255,0.08);
+    --spectra-border-strong: rgba(255,255,255,0.12);
+    --spectra-divider: rgba(255,255,255,0.05);
+
+    --spectra-orange: #FF6A00;
+    --spectra-orange-hover: #FF7F1A;
+    --spectra-orange-active: #E65F00;
+    --spectra-orange-soft: rgba(255,106,0,0.12);
+    --spectra-orange-glow: rgba(255,106,0,0.28);
+
+    --spectra-success: #22C55E;
+    --spectra-warning: #F59E0B;
+    --spectra-danger: #EF4444;
+    --spectra-info: #3B82F6;
+    --spectra-design: #8B5CF6;
+
+    --spectra-text: #F5F7FA;
+    --spectra-text-secondary: #C9CDD3;
+    --spectra-muted: #8B949E;
+    --spectra-disabled: #5F6875;
+
+    --spectra-edit: #60A5FA;
+    --spectra-edit-hover: #93C5FD;
+
+    --spectra-radius-sm: 8px;
+    --spectra-radius-md: 12px;
+    --spectra-radius-lg: 16px;
+    --spectra-radius-round: 9999px;
+
+    --spectra-shadow-sm:
+        0 4px 12px rgba(0,0,0,0.20);
+
+    --spectra-shadow-md:
+        0 8px 22px rgba(0,0,0,0.28);
+
+    --spectra-shadow-lg:
+        0 18px 48px rgba(0,0,0,0.36);
+}
+
+
+/* ============================================================
+   GLOBAL FONT FAMILY
+============================================================ */
+
+html,
+body,
+#root,
+button,
+input,
+textarea,
+select,
+option,
+label,
+table,
+thead,
+tbody,
+tfoot,
+tr,
+th,
+td {
+    font-family:
+        var(--spectra-font) !important;
+}
+
+
+/* MUI */
+
+.MuiTypography-root,
+.MuiButton-root,
+.MuiIconButton-root,
+.MuiInputBase-root,
+.MuiInputLabel-root,
+.MuiFormLabel-root,
+.MuiMenuItem-root,
+.MuiTableCell-root,
+.MuiChip-root,
+.MuiTab-root,
+.MuiListItemText-root,
+.MuiListItemText-primary,
+.MuiListItemText-secondary,
+.MuiTooltip-tooltip,
+.MuiDialogTitle-root,
+.MuiDialogContent-root,
+.MuiDialogActions-root,
+.MuiAlert-root,
+.MuiSelect-select,
+.MuiAutocomplete-root {
+    font-family:
+        var(--spectra-font) !important;
+}
+
+
+/* ============================================================
+   TABLE TYPOGRAPHY
+============================================================ */
+
+.MuiTableHead-root
+.MuiTableCell-root {
+    color:
+        #9CA8B6 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        650 !important;
+
+    line-height:
+        1.25 !important;
+
+    letter-spacing:
+        0 !important;
+}
+
+
+.MuiTableBody-root
+.MuiTableCell-root {
+    font-size:
+        12.5px !important;
+
+    font-weight:
+        475 !important;
+
+    line-height:
+        1.35 !important;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/*
+   Do not force every inner Typography to one size.
+   Module-specific secondary labels may remain smaller,
+   but all use the same font family.
+*/
+
+.MuiTableBody-root
+.MuiTableCell-root
+.MuiTypography-root {
+    font-family:
+        var(--spectra-font) !important;
+}
+
+
+/* ============================================================
+   FORMS
+============================================================ */
+
+.MuiInputBase-input,
+.MuiSelect-select {
+    font-family:
+        var(--spectra-font) !important;
+
+    font-size:
+        12.5px !important;
+
+    font-weight:
+        450 !important;
+}
+
+
+.MuiInputLabel-root,
+.MuiFormLabel-root {
+    font-family:
+        var(--spectra-font) !important;
+
+    font-size:
+        12px;
+}
+
+
+/* ============================================================
+   NORMAL BUTTON FONT
+============================================================ */
+
+.MuiButton-root {
+    font-family:
+        var(--spectra-font) !important;
+
+    font-size:
+        12px;
+
+    font-weight:
+        650;
+}
+
+
+/* ============================================================
+   GLOBAL EDIT ACTION = BLUE
+============================================================ */
+
+/*
+   Primary detection:
+   aria-label="Edit ..."
+   title="Edit ..."
+*/
+
+button[aria-label*="edit" i],
+button[title*="edit" i],
+
+.MuiIconButton-root[aria-label*="edit" i],
+.MuiIconButton-root[title*="edit" i],
+
+.MuiButton-root[aria-label*="edit" i],
+.MuiButton-root[title*="edit" i],
+
+.MuiIconButton-root[class*="action-edit" i] {
+
+    color:
+        #60A5FA !important;
+
+    border-color:
+        rgba(96,165,250,0.52) !important;
+
+    background:
+        rgba(59,130,246,0.065) !important;
+
+    box-shadow:
+        none !important;
+}
+
+
+/* Also detect MUI Edit icons when parent lacks aria-label */
+
+.MuiIconButton-root:has(
+    .MuiSvgIcon-root[data-testid*="Edit" i]
+) {
+
+    color:
+        #60A5FA !important;
+
+    border-color:
+        rgba(96,165,250,0.52) !important;
+
+    background:
+        rgba(59,130,246,0.065) !important;
+
+    box-shadow:
+        none !important;
+}
+
+
+/* ============================================================
+   EDIT HOVER
+============================================================ */
+
+button[aria-label*="edit" i]:hover,
+button[title*="edit" i]:hover,
+
+.MuiIconButton-root[aria-label*="edit" i]:hover,
+.MuiIconButton-root[title*="edit" i]:hover,
+
+.MuiButton-root[aria-label*="edit" i]:hover,
+.MuiButton-root[title*="edit" i]:hover,
+
+.MuiIconButton-root[class*="action-edit" i]:hover,
+
+.MuiIconButton-root:has(
+    .MuiSvgIcon-root[data-testid*="Edit" i]
+):hover {
+
+    color:
+        #93C5FD !important;
+
+    border-color:
+        #60A5FA !important;
+
+    background:
+        rgba(59,130,246,0.15) !important;
+}
+
+
+/* ============================================================
+   EDIT ICON INHERITS BLUE
+============================================================ */
+
+.MuiIconButton-root[aria-label*="edit" i]
+.MuiSvgIcon-root,
+
+.MuiIconButton-root[title*="edit" i]
+.MuiSvgIcon-root,
+
+.MuiIconButton-root[class*="action-edit" i]
+.MuiSvgIcon-root {
+
+    color:
+        inherit !important;
+}
+
+
+/* ============================================================
+   EDIT ACTION SIZE
+============================================================ */
+
+.MuiIconButton-root[aria-label*="edit" i],
+.MuiIconButton-root[title*="edit" i],
+.MuiIconButton-root[class*="action-edit" i],
+.MuiIconButton-root:has(
+    .MuiSvgIcon-root[data-testid*="Edit" i]
+) {
+
+    width:
+        31px;
+
+    height:
+        31px;
+
+    min-width:
+        31px;
+
+    padding:
+        0;
+
+    border-radius:
+        9px;
+}
+
+
+/* SPECTRA TABLE ACTION BUTTONS V1 START */
+
+.MuiTableCell-root .MuiIconButton-root {
+    border: 1px solid currentColor;
+    border-radius: 10px;
+    padding: 6px;
+    background: rgba(255,255,255,0.02);
+    transition:
+        background 0.18s ease,
+        box-shadow 0.18s ease,
+        transform 0.18s ease,
+        border-color 0.18s ease;
+}
+
+.MuiTableCell-root .MuiIconButton-root:hover {
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 0 0 1px currentColor inset;
+    transform: translateY(-1px);
+}
+
+.MuiTableCell-root .MuiIconButton-root:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 1px currentColor inset;
+}
+
+.MuiTableCell-root .MuiIconButton-root.Mui-disabled {
+    border-color: rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.02);
+    box-shadow: none;
+    transform: none;
+}
+
+/* SPECTRA TABLE ACTION BUTTONS V1 END */
+
+/* SPECTRA COLOR ACTION BUTTONS V2 START */
+
+/*
+ * Table icon actions:
+ * View / Edit / Delete / Add / Receive / Close etc.
+ *
+ * currentColor preserves each module's existing color.
+ */
+
+.MuiTableCell-root .MuiIconButton-root {
+    border: 1px solid currentColor !important;
+
+    border-radius: 8px !important;
+
+    background:
+        rgba(255,255,255,0.018) !important;
+
+    transition:
+        background 0.16s ease,
+        border-color 0.16s ease,
+        box-shadow 0.16s ease,
+        transform 0.16s ease !important;
+}
+
+
+.MuiTableCell-root .MuiIconButton-root:hover {
+    border-color:
+        currentColor !important;
+
+    background:
+        rgba(255,255,255,0.065) !important;
+
+    box-shadow:
+        0 0 0 1px currentColor inset !important;
+
+    transform:
+        translateY(-1px);
+}
+
+
+/*
+ * Text action buttons inside tables.
+ * Excludes already-contained buttons.
+ */
+
+.MuiTableCell-root
+.MuiButton-root:not(.MuiButton-contained) {
+    border:
+        1px solid currentColor !important;
+
+    border-radius:
+        8px !important;
+
+    background:
+        rgba(255,255,255,0.018) !important;
+}
+
+
+.MuiTableCell-root
+.MuiButton-root:not(.MuiButton-contained):hover {
+    border-color:
+        currentColor !important;
+
+    background:
+        rgba(255,255,255,0.065) !important;
+
+    box-shadow:
+        0 0 0 1px currentColor inset !important;
+}
+
+
+.MuiTableCell-root
+.MuiIconButton-root.Mui-disabled,
+.MuiTableCell-root
+.MuiButton-root.Mui-disabled {
+    border-color:
+        rgba(148,163,184,0.20) !important;
+
+    box-shadow:
+        none !important;
+
+    transform:
+        none !important;
+}
+
+/* SPECTRA COLOR ACTION BUTTONS V2 END */
+
+/* SPECTRA REMOVE NUMBER INPUT SPINNER */
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield !important;
+}
+
+
+/* SPECTRA REMOVE NUMBER INPUT SPINNER */
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield !important;
+}
+

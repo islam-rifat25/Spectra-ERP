@@ -1,0 +1,45 @@
+.spectra-person-photo-field {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    padding: 14px 16px;
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 14px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(8, 47, 73, 0.34),
+            rgba(15, 23, 42, 0.72)
+        );
+}
+
+.spectra-person-photo-avatar {
+    width: 68px !important;
+    height: 68px !important;
+    color: #e0f2fe !important;
+    border: 2px solid rgba(56, 189, 248, 0.58);
+    background: #0b1726 !important;
+    box-shadow: 0 0 24px rgba(34, 211, 238, 0.16);
+}
+
+.spectra-person-photo-title {
+    color: #f8fafc;
+    font-size: 14px !important;
+    font-weight: 850 !important;
+}
+
+.spectra-person-photo-help {
+    margin: 2px 0 7px !important;
+    color: #8290a5;
+    font-size: 11px !important;
+}
+
+.spectra-person-photo-button {
+    min-height: 32px !important;
+    color: #38d7ff !important;
+    border: 1px solid rgba(56, 189, 248, 0.34) !important;
+    border-radius: 9px !important;
+    background: rgba(8, 47, 73, 0.35) !important;
+}
+

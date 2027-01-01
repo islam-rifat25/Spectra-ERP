@@ -1,0 +1,397 @@
+/* ============================================================
+   SPECTRA ERP - COMPACT USER DASHBOARD CARD
+   ============================================================ */
+
+.spectra-user-card-slot {
+    width: 100% !important;
+
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+
+    margin:
+        10px 0
+        14px !important;
+}
+
+
+.spectra-user-card-compact.MuiPaper-root {
+    position: relative !important;
+
+    width: 318px !important;
+    height: 232px !important;
+
+    flex: 0 0 318px !important;
+
+    overflow: hidden !important;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.15) !important;
+
+    border-radius:
+        18px !important;
+
+    color:
+        #FFFFFF !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(31,40,51,0.88) 0%,
+            rgba(12,18,25,0.92) 52%,
+            rgba(16,19,23,0.92) 100%
+        ) !important;
+
+    backdrop-filter:
+        blur(24px)
+        saturate(165%) !important;
+
+    -webkit-backdrop-filter:
+        blur(24px)
+        saturate(165%) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.13),
+        inset 0 -1px 0
+            rgba(255,255,255,0.03),
+        0 16px 36px
+            rgba(0,0,0,0.34),
+        0 0 28px
+            rgba(255,106,0,0.045) !important;
+}
+
+
+/* SOFT GLASS REFLECTION */
+
+.spectra-user-card-compact.MuiPaper-root::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            125deg,
+            rgba(255,255,255,0.12) 0%,
+            rgba(255,255,255,0.035) 18%,
+            transparent 42%
+        );
+
+    opacity: 0.70;
+}
+
+
+/* ORANGE CORNER GLOW */
+
+.spectra-user-card-compact.MuiPaper-root::after {
+    content: "";
+
+    position: absolute;
+
+    top: -45px;
+    right: -45px;
+
+    width: 130px;
+    height: 130px;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,133,38,0.28) 0%,
+            rgba(255,106,0,0.11) 38%,
+            transparent 70%
+        );
+
+    filter: blur(13px);
+}
+
+
+/* ============================================================
+   TOP SECTION
+   ============================================================ */
+
+.spectra-user-card-top {
+    position: relative;
+
+    z-index: 2;
+
+    height: 132px;
+
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 14px;
+
+    padding:
+        22px 20px
+        17px !important;
+}
+
+
+.spectra-user-card-identity {
+    min-width: 0;
+
+    flex: 1;
+}
+
+
+.spectra-user-card-welcome.MuiTypography-root {
+    color:
+        rgba(255,255,255,0.90) !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        550 !important;
+
+    line-height:
+        1.2 !important;
+
+    letter-spacing:
+        -0.01em !important;
+}
+
+
+.spectra-user-card-name.MuiTypography-root {
+    max-width:
+        205px;
+
+    margin-top:
+        8px !important;
+
+    overflow: hidden;
+
+    color:
+        #FFFFFF !important;
+
+    font-size:
+        18px !important;
+
+    font-weight:
+        750 !important;
+
+    line-height:
+        1.16 !important;
+
+    letter-spacing:
+        -0.025em !important;
+
+    text-overflow:
+        ellipsis;
+}
+
+
+.spectra-user-card-designation.MuiTypography-root {
+    margin-top:
+        6px !important;
+
+    overflow: hidden;
+
+    color:
+        #9DA6B1 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        500 !important;
+
+    line-height:
+        1.2 !important;
+
+    text-overflow:
+        ellipsis;
+
+    white-space:
+        nowrap;
+}
+
+
+/* AVATAR */
+
+.spectra-user-card-avatar.MuiAvatar-root {
+    width:
+        48px !important;
+
+    height:
+        48px !important;
+
+    flex-shrink: 0;
+
+    border:
+        2px solid
+        rgba(255,159,83,0.70) !important;
+
+    color:
+        #FFFFFF !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FF8A25,
+            #FF5A00
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.25),
+        0 6px 18px
+            rgba(255,106,0,0.24),
+        0 0 20px
+            rgba(255,106,0,0.10) !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        800 !important;
+}
+
+
+/* ============================================================
+   BOTTOM SECTION
+   ============================================================ */
+
+.spectra-user-card-bottom {
+    position: relative;
+
+    z-index: 2;
+
+    height:
+        100px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 14px;
+
+    padding:
+        17px 20px !important;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.09) !important;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.018),
+            rgba(255,255,255,0.035)
+        );
+}
+
+
+.spectra-user-card-pending.MuiTypography-root {
+    max-width:
+        195px;
+
+    color:
+        #D7DCE2 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        500 !important;
+
+    line-height:
+        1.55 !important;
+
+    letter-spacing:
+        -0.006em !important;
+}
+
+
+/* ORANGE LOCK */
+
+.spectra-user-card-lock {
+    width:
+        42px !important;
+
+    height:
+        42px !important;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border:
+        1px solid
+        rgba(255,122,24,0.44) !important;
+
+    border-radius:
+        11px !important;
+
+    color:
+        #FF7A18 !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,106,0,0.13),
+            rgba(255,106,0,0.035)
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.10),
+        0 0 18px
+            rgba(255,106,0,0.10) !important;
+}
+
+
+.spectra-user-card-lock
+.MuiSvgIcon-root {
+    font-size:
+        20px !important;
+}
+
+
+/* HOVER */
+
+.spectra-user-card-compact.MuiPaper-root:hover {
+    border-color:
+        rgba(255,255,255,0.19) !important;
+
+    box-shadow:
+        inset 0 1px 0
+            rgba(255,255,255,0.16),
+        0 18px 40px
+            rgba(0,0,0,0.37),
+        0 0 32px
+            rgba(255,106,0,0.07) !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 520px) {
+
+    .spectra-user-card-compact.MuiPaper-root {
+        width:
+            100% !important;
+
+        max-width:
+            318px !important;
+
+        flex-basis:
+            auto !important;
+    }
+}

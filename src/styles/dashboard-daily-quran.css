@@ -1,0 +1,961 @@
+/* ============================================================
+   SPECTRA DAILY QURAN VERSE CARD V1
+   ============================================================ */
+
+.spectra-daily-quran-card {
+
+    position:
+        relative;
+
+    overflow:
+        hidden;
+
+    box-sizing:
+        border-box;
+
+    flex:
+        1 1 390px;
+
+    width:
+        clamp(300px, 32vw, 565px);
+
+    min-width:
+        285px;
+
+    max-width:
+        565px;
+
+    padding:
+        11px 13px 10px;
+
+    border:
+        1px solid rgba(255,122,26,.21);
+
+    border-radius:
+        15px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(14,24,37,.96),
+            rgba(7,14,24,.985)
+        );
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.025),
+        0 12px 30px rgba(0,0,0,.16);
+
+    text-align:
+        left;
+}
+
+
+.spectra-daily-quran-glow {
+
+    position:
+        absolute;
+
+    top:
+        -75px;
+
+    right:
+        -60px;
+
+    width:
+        165px;
+
+    height:
+        165px;
+
+    border-radius:
+        50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,122,26,.14),
+            rgba(255,122,26,0) 70%
+        );
+
+    pointer-events:
+        none;
+}
+
+
+.spectra-daily-quran-header {
+
+    position:
+        relative;
+
+    z-index:
+        1;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        flex-start;
+
+    gap:
+        10px;
+}
+
+
+.spectra-daily-quran-kicker.MuiTypography-root {
+
+    color:
+        #FF9850;
+
+    font-size:
+        8.8px;
+
+    line-height:
+        1.15;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        .9px;
+}
+
+
+.spectra-daily-quran-reference.MuiTypography-root {
+
+    margin-top:
+        3px;
+
+    color:
+        #879AAF;
+
+    font-size:
+        9.2px;
+
+    line-height:
+        1.25;
+
+    font-weight:
+        750;
+}
+
+
+.spectra-daily-quran-speaker {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    width:
+        35px;
+
+    height:
+        35px;
+
+    flex:
+        0 0 35px;
+
+    padding:
+        0;
+
+    border:
+        1px solid rgba(255,122,26,.28);
+
+    border-radius:
+        11px;
+
+    color:
+        #FF9A52;
+
+    background:
+        rgba(255,122,26,.075);
+
+    cursor:
+        pointer;
+
+    transition:
+        transform .16s ease,
+        background .16s ease,
+        border-color .16s ease;
+}
+
+
+.spectra-daily-quran-speaker:hover:not(:disabled) {
+
+    transform:
+        translateY(-1px);
+
+    border-color:
+        rgba(255,122,26,.52);
+
+    background:
+        rgba(255,122,26,.13);
+}
+
+
+.spectra-daily-quran-speaker:disabled {
+
+    opacity:
+        .56;
+
+    cursor:
+        wait;
+}
+
+
+.spectra-daily-quran-speaker svg {
+
+    width:
+        18px;
+
+    height:
+        18px;
+
+    fill:
+        currentColor;
+}
+
+
+.spectra-daily-quran-arabic.MuiTypography-root {
+
+    position:
+        relative;
+
+    z-index:
+        1;
+
+    margin-top:
+        6px;
+
+    padding:
+        5px 2px 6px;
+
+    color:
+        #F8FAFC;
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Segoe UI",
+        serif;
+
+    font-size:
+        18px;
+
+    line-height:
+        1.72;
+
+    font-weight:
+        650;
+
+    text-align:
+        right;
+}
+
+
+.spectra-daily-quran-meanings {
+
+    position:
+        relative;
+
+    z-index:
+        1;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap:
+        7px;
+}
+
+
+.spectra-daily-quran-meaning {
+
+    min-width:
+        0;
+
+    padding:
+        6px 8px;
+
+    border:
+        1px solid rgba(148,163,184,.09);
+
+    border-radius:
+        9px;
+
+    background:
+        rgba(255,255,255,.018);
+}
+
+
+.spectra-daily-quran-language.MuiTypography-root {
+
+    color:
+        #FF9A52;
+
+    font-size:
+        8px;
+
+    line-height:
+        1.2;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        .15px;
+}
+
+
+.spectra-daily-quran-bangla.MuiTypography-root,
+.spectra-daily-quran-english.MuiTypography-root {
+
+    margin-top:
+        3px;
+
+    color:
+        #B8C6D4;
+
+    font-size:
+        9.2px;
+
+    line-height:
+        1.45;
+
+    font-weight:
+        650;
+}
+
+
+.spectra-daily-quran-audio-note.MuiTypography-root {
+
+    position:
+        relative;
+
+    z-index:
+        1;
+
+    margin-top:
+        6px;
+
+    color:
+        #61758A;
+
+    font-size:
+        7.8px;
+
+    line-height:
+        1.2;
+
+    font-weight:
+        650;
+}
+
+
+@media (max-width: 1200px) {
+
+    .spectra-daily-quran-card {
+
+        min-width:
+            245px;
+    }
+
+
+    .spectra-daily-quran-meanings {
+
+        grid-template-columns:
+            1fr;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-daily-quran-card {
+
+        width:
+            100%;
+
+        min-width:
+            0;
+
+        max-width:
+            none;
+    }
+
+
+    .spectra-daily-quran-meanings {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 560px) {
+
+    .spectra-daily-quran-meanings {
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .spectra-daily-quran-arabic.MuiTypography-root {
+
+        font-size:
+            16.5px;
+    }
+}
+
+
+/* SPECTRA_QURAN_ARABIC_CENTER_START */
+
+
+/* Arabic ayah - centered prominently */
+.spectra-daily-quran-arabic.MuiTypography-root {
+
+    display:
+        block !important;
+
+    width:
+        100% !important;
+
+    max-width:
+        100% !important;
+
+    margin-left:
+        auto !important;
+
+    margin-right:
+        auto !important;
+
+    text-align:
+        center !important;
+
+    direction:
+        rtl !important;
+
+    unicode-bidi:
+        isolate !important;
+
+    padding-left:
+        12px !important;
+
+    padding-right:
+        12px !important;
+
+    box-sizing:
+        border-box !important;
+}
+
+
+/* API / network warning */
+.spectra-daily-quran-error.MuiTypography-root {
+
+    margin-top:
+        7px;
+
+    padding:
+        6px 8px;
+
+    border-radius:
+        8px;
+
+    color:
+        #FCA5A5;
+
+    background:
+        rgba(239,68,68,.055);
+
+    border:
+        1px solid rgba(239,68,68,.12);
+
+    font-size:
+        8.5px;
+
+    line-height:
+        1.35;
+}
+
+
+/* SPECTRA_QURAN_ARABIC_CENTER_END */
+
+
+/* SPECTRA_QURAN_FINAL_TEXT_POLISH_START */
+
+
+/* ============================================================
+   CARD
+============================================================ */
+
+.spectra-daily-quran-card {
+
+    padding:
+        14px 16px 13px !important;
+}
+
+
+/* ============================================================
+   REFERENCE
+============================================================ */
+
+.spectra-daily-quran-kicker.MuiTypography-root {
+
+    font-size:
+        9.8px !important;
+
+    font-weight:
+        900 !important;
+
+    letter-spacing:
+        1px !important;
+}
+
+
+.spectra-daily-quran-reference.MuiTypography-root {
+
+    margin-top:
+        4px !important;
+
+    color:
+        #A0B0C1 !important;
+
+    font-size:
+        10.8px !important;
+
+    line-height:
+        1.35 !important;
+
+    font-weight:
+        800 !important;
+}
+
+
+/* ============================================================
+   SPEAKER BUTTON
+============================================================ */
+
+.spectra-daily-quran-speaker {
+
+    width:
+        42px !important;
+
+    height:
+        42px !important;
+
+    min-width:
+        42px !important;
+
+    flex:
+        0 0 42px !important;
+
+    border-radius:
+        12px !important;
+
+    border:
+        1px solid rgba(255,122,26,.48) !important;
+
+    color:
+        #FFA05C !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,122,26,.15),
+            rgba(255,122,26,.055)
+        ) !important;
+
+    box-shadow:
+        0 7px 20px rgba(255,122,26,.08),
+        inset 0 1px 0 rgba(255,255,255,.07) !important;
+}
+
+
+.spectra-daily-quran-speaker svg {
+
+    width:
+        21px !important;
+
+    height:
+        21px !important;
+}
+
+
+.spectra-daily-quran-speaker:hover:not(:disabled) {
+
+    transform:
+        translateY(-1px) scale(1.04) !important;
+
+    background:
+        rgba(255,122,26,.20) !important;
+
+    border-color:
+        rgba(255,122,26,.80) !important;
+}
+
+
+.spectra-daily-quran-speaker:disabled {
+
+    opacity:
+        .65 !important;
+}
+
+
+/* ============================================================
+   ARABIC
+============================================================ */
+
+.spectra-daily-quran-arabic.MuiTypography-root {
+
+    display:
+        block !important;
+
+    width:
+        100% !important;
+
+    margin:
+        10px auto 9px !important;
+
+    padding:
+        10px 14px 11px !important;
+
+    color:
+        #FFFFFF !important;
+
+    font-family:
+        "Noto Naskh Arabic",
+        "Traditional Arabic",
+        "Arabic Typesetting",
+        "Segoe UI",
+        serif !important;
+
+    font-size:
+        clamp(
+            23px,
+            1.65vw,
+            29px
+        ) !important;
+
+    line-height:
+        1.9 !important;
+
+    font-weight:
+        600 !important;
+
+    text-align:
+        center !important;
+
+    direction:
+        rtl !important;
+
+    unicode-bidi:
+        isolate !important;
+
+    text-shadow:
+        0 2px 15px rgba(255,255,255,.045) !important;
+}
+
+
+/* ============================================================
+   TRANSLATION BOXES
+============================================================ */
+
+.spectra-daily-quran-meaning {
+
+    padding:
+        9px 11px 10px !important;
+
+    border:
+        1px solid rgba(148,163,184,.12) !important;
+
+    border-radius:
+        11px !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.032),
+            rgba(255,255,255,.012)
+        ) !important;
+}
+
+
+.spectra-daily-quran-language.MuiTypography-root {
+
+    color:
+        #FF9C57 !important;
+
+    font-size:
+        9.6px !important;
+
+    line-height:
+        1.3 !important;
+
+    font-weight:
+        900 !important;
+
+    letter-spacing:
+        .2px !important;
+}
+
+
+/* ============================================================
+   BANGLA
+============================================================ */
+
+.spectra-daily-quran-bangla.MuiTypography-root {
+
+    margin-top:
+        5px !important;
+
+    color:
+        #EDF2F7 !important;
+
+    font-family:
+        "Noto Sans Bengali",
+        "Nirmala UI",
+        "Vrinda",
+        "Segoe UI",
+        sans-serif !important;
+
+    font-size:
+        12.4px !important;
+
+    line-height:
+        1.68 !important;
+
+    font-weight:
+        650 !important;
+
+    letter-spacing:
+        .05px !important;
+}
+
+
+/* ============================================================
+   ENGLISH
+============================================================ */
+
+.spectra-daily-quran-english.MuiTypography-root {
+
+    margin-top:
+        5px !important;
+
+    color:
+        #D9E2EC !important;
+
+    font-size:
+        11.8px !important;
+
+    line-height:
+        1.62 !important;
+
+    font-weight:
+        600 !important;
+
+    letter-spacing:
+        .03px !important;
+}
+
+
+/* ============================================================
+   AUDIO STATUS
+============================================================ */
+
+.spectra-daily-quran-audio-note.MuiTypography-root {
+
+    margin-top:
+        8px !important;
+
+    color:
+        #899DB0 !important;
+
+    font-size:
+        8.8px !important;
+
+    line-height:
+        1.35 !important;
+
+    font-weight:
+        700 !important;
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-daily-quran-arabic.MuiTypography-root {
+
+        font-size:
+            23px !important;
+    }
+
+
+    .spectra-daily-quran-bangla.MuiTypography-root {
+
+        font-size:
+            12px !important;
+    }
+
+
+    .spectra-daily-quran-english.MuiTypography-root {
+
+        font-size:
+            11.5px !important;
+    }
+}
+
+
+/* SPECTRA_QURAN_FINAL_TEXT_POLISH_END */
+
+
+/* SPECTRA_QURAN_TEXT_SIZE_RESTORE_START */
+
+
+/* AYAH OF THE DAY */
+.spectra-daily-quran-kicker.MuiTypography-root {
+
+    font-size:
+        8.8px !important;
+}
+
+
+/* Surah reference */
+.spectra-daily-quran-reference.MuiTypography-root {
+
+    font-size:
+        9.2px !important;
+
+    line-height:
+        1.25 !important;
+}
+
+
+/* Arabic - original compact size, but KEEP CENTER */
+.spectra-daily-quran-arabic.MuiTypography-root {
+
+    font-size:
+        18px !important;
+
+    line-height:
+        1.72 !important;
+
+    text-align:
+        center !important;
+}
+
+
+/* বাংলা অর্থ / English Meaning heading */
+.spectra-daily-quran-language.MuiTypography-root {
+
+    font-size:
+        8px !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+/* Bangla meaning */
+.spectra-daily-quran-bangla.MuiTypography-root {
+
+    font-size:
+        9.2px !important;
+
+    line-height:
+        1.45 !important;
+}
+
+
+/* English meaning */
+.spectra-daily-quran-english.MuiTypography-root {
+
+    font-size:
+        9.2px !important;
+
+    line-height:
+        1.45 !important;
+}
+
+
+/* Speaker status text */
+.spectra-daily-quran-audio-note.MuiTypography-root {
+
+    font-size:
+        7.8px !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-daily-quran-arabic.MuiTypography-root {
+
+        font-size:
+            18px !important;
+    }
+
+
+    .spectra-daily-quran-bangla.MuiTypography-root,
+    .spectra-daily-quran-english.MuiTypography-root {
+
+        font-size:
+            9.2px !important;
+    }
+}
+
+
+/* SPECTRA_QURAN_TEXT_SIZE_RESTORE_END */
+
+
+/* SPECTRA_QURAN_ARABIC_SMALLER_START */
+
+.spectra-daily-quran-arabic.MuiTypography-root {
+
+    font-size:
+        15.5px !important;
+
+    line-height:
+        1.62 !important;
+
+    text-align:
+        center !important;
+}
+
+
+@media (max-width: 900px) {
+
+    .spectra-daily-quran-arabic.MuiTypography-root {
+
+        font-size:
+            15px !important;
+    }
+}
+
+/* SPECTRA_QURAN_ARABIC_SMALLER_END */
+
+/* Hide Quran speaker icon only */
+
+.spectra-daily-quran-speaker {
+    display: none !important;
+}
+
+.spectra-daily-quran-audio-note {
+    display: none !important;
+}
+

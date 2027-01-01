@@ -1,0 +1,4 @@
+/* SPECTRA SUPPLIER INVOICE PAYMENT AUTHORIZATION & AP SETTLEMENT V1 - FRONTEND */
+function api():any{const x=(window as any).api?.supplierInvoiceAp;if(!x)throw new Error("Supplier Invoice AP Settlement API is not loaded. Fully restart Electron.");return x;}
+export const SupplierInvoiceApSettlementService={dashboard:()=>api().dashboard(),lookups:()=>api().lookups(),list:(x:any={})=>api().list(x),details:(id:number)=>api().details(id),authorize:(id:number,x:any)=>api().authorize(id,x),revoke:(id:number,x:any)=>api().revoke(id,x),settle:(id:number,x:any)=>api().settle(id,x)};
+export default SupplierInvoiceApSettlementService;

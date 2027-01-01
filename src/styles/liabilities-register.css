@@ -1,0 +1,661 @@
+/*
+ * SPECTRA LIABILITIES REGISTER POLISH V1
+ *
+ * Matches the visual language of Payments / Expenses.
+ */
+
+
+/* ============================================================
+   PAGE FONT + CANVAS
+============================================================ */
+
+.spectra-liabilities-page,
+.spectra-liabilities-page .MuiTypography-root,
+.spectra-liabilities-page .MuiButton-root,
+.spectra-liabilities-page .MuiTableCell-root,
+.spectra-liabilities-page .MuiInputBase-root,
+.spectra-liabilities-page .MuiInputLabel-root,
+.spectra-liabilities-page .MuiChip-root,
+.spectra-liabilities-page .MuiMenuItem-root,
+.spectra-liabilities-page .MuiFormLabel-root {
+    font-family:
+        var(
+            --spectra-font,
+            "Segoe UI Variable",
+            "Segoe UI",
+            Arial,
+            sans-serif
+        ) !important;
+}
+
+
+/* ============================================================
+   REGISTER SHELL
+============================================================ */
+
+.spectra-liability-register.MuiPaper-root {
+    width: 100%;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        #223041 !important;
+
+    border-radius:
+        14px !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(17,24,33,0.99),
+            rgba(11,18,27,0.99)
+        ) !important;
+
+    box-shadow:
+        0
+        14px
+        40px
+        rgba(0,0,0,0.18) !important;
+}
+
+
+/* ============================================================
+   REGISTER TOOLBAR
+============================================================ */
+
+.spectra-liability-register-toolbar {
+    min-height:
+        64px !important;
+
+    padding:
+        11px
+        14px !important;
+
+    display:
+        flex !important;
+
+    align-items:
+        center !important;
+
+    justify-content:
+        space-between !important;
+
+    gap:
+        18px !important;
+
+    border-bottom:
+        1px solid
+        #202c3a !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20,27,37,0.96),
+            rgba(12,19,28,0.96)
+        ) !important;
+}
+
+
+/* Title */
+
+.spectra-liability-register-toolbar
+> .MuiBox-root
+> .MuiTypography-root:first-of-type {
+    margin: 0 !important;
+
+    color:
+        #f1f5f9 !important;
+
+    font-size:
+        14px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+/* Record count */
+
+.spectra-liability-register-toolbar
+> .MuiBox-root
+> .MuiTypography-root:last-of-type {
+    margin-top:
+        4px !important;
+
+    color:
+        #778497 !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        500 !important;
+
+    line-height:
+        1.15 !important;
+}
+
+
+/* ============================================================
+   FILTER ROW
+============================================================ */
+
+.spectra-liability-filter-row {
+    width:
+        min(760px, 72%) !important;
+
+    display:
+        flex !important;
+
+    align-items:
+        center !important;
+
+    justify-content:
+        flex-end !important;
+
+    gap:
+        9px !important;
+}
+
+
+/* Inputs */
+
+.spectra-liability-filter-row
+.MuiOutlinedInput-root {
+    height:
+        36px !important;
+
+    border-radius:
+        15px !important;
+
+    color:
+        #eef2f7 !important;
+
+    background:
+        #0b121b !important;
+
+    font-size:
+        11px !important;
+}
+
+
+.spectra-liability-filter-row
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        #29384a !important;
+}
+
+
+.spectra-liability-filter-row
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        #3a4b60 !important;
+}
+
+
+.spectra-liability-filter-row
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color:
+        #f97316 !important;
+}
+
+
+/* Search icon */
+
+.spectra-liability-filter-row
+.MuiInputAdornment-root
+.MuiSvgIcon-root {
+    color:
+        #a8b2c0 !important;
+
+    font-size:
+        18px !important;
+}
+
+
+/* Placeholder */
+
+.spectra-liability-filter-row
+input::placeholder {
+    color:
+        #78869a !important;
+
+    opacity:
+        1 !important;
+}
+
+
+/* Select arrow */
+
+.spectra-liability-filter-row
+.MuiSelect-icon {
+    color:
+        #cbd5e1 !important;
+}
+
+
+/* ============================================================
+   TABLE
+============================================================ */
+
+.spectra-liability-table {
+    min-width:
+        1260px !important;
+
+    table-layout:
+        auto;
+}
+
+
+.spectra-liability-table
+.MuiTableCell-root {
+    border-color:
+        #202c3a !important;
+}
+
+
+/* Header */
+
+.spectra-liability-table
+.MuiTableHead-root
+.MuiTableRow-root {
+    height:
+        31px !important;
+
+    background:
+        linear-gradient(
+            180deg,
+            #18222e,
+            #151e29
+        ) !important;
+}
+
+
+.spectra-liability-table
+.MuiTableHead-root
+.MuiTableCell-root {
+    height:
+        31px !important;
+
+    padding:
+        6px
+        14px !important;
+
+    color:
+        #9aa6b4 !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        700 !important;
+
+    line-height:
+        1.15 !important;
+
+    letter-spacing:
+        0.1px !important;
+
+    white-space:
+        nowrap !important;
+
+    text-transform:
+        none !important;
+}
+
+
+/* ============================================================
+   BODY ROWS
+============================================================ */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableRow-root {
+    min-height:
+        46px !important;
+
+    background:
+        #0d151f !important;
+
+    transition:
+        background-color
+        120ms
+        ease;
+}
+
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableRow-root:nth-of-type(even) {
+    background:
+        #0f1822 !important;
+}
+
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableRow-root:hover {
+    background:
+        #131e2b !important;
+}
+
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root {
+    padding:
+        9px
+        14px !important;
+
+    color:
+        #d7dee7 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        450 !important;
+
+    line-height:
+        1.28 !important;
+
+    font-variant-numeric:
+        tabular-nums;
+}
+
+
+/* Liability number */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:first-child
+.MuiTypography-root:first-of-type {
+    color:
+        #f1f5f9 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        700 !important;
+
+    line-height:
+        1.25 !important;
+}
+
+
+/* Liability title */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:first-child
+.MuiTypography-root:last-of-type {
+    margin-top:
+        2px !important;
+
+    color:
+        #7f8b99 !important;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        450 !important;
+
+    line-height:
+        1.2 !important;
+}
+
+
+/* Creditor main */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(3)
+.MuiTypography-root:first-of-type {
+    color:
+        #f1f5f9 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        650 !important;
+}
+
+
+/* Creditor company */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(3)
+.MuiTypography-root:last-of-type:not(:first-of-type) {
+    margin-top:
+        2px !important;
+
+    color:
+        #7f8b99 !important;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        450 !important;
+}
+
+
+/* ============================================================
+   AMOUNTS
+============================================================ */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(6),
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(7),
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(8),
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(9) {
+    white-space:
+        nowrap !important;
+
+    font-family:
+        "Nirmala UI",
+        var(
+            --spectra-font,
+            "Segoe UI Variable",
+            "Segoe UI",
+            Arial,
+            sans-serif
+        ) !important;
+
+    font-weight:
+        700 !important;
+}
+
+
+/* Principal Paid */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(7) {
+    color:
+        #32d875 !important;
+}
+
+
+/* Interest */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableCell-root:nth-child(8) {
+    color:
+        #b66cff !important;
+}
+
+
+/* ============================================================
+   STATUS CHIP
+============================================================ */
+
+.spectra-liability-table
+.MuiChip-root {
+    height:
+        22px !important;
+
+    border-radius:
+        999px !important;
+
+    font-size:
+        9px !important;
+
+    font-weight:
+        700 !important;
+}
+
+
+.spectra-liability-table
+.MuiChip-label {
+    padding-left:
+        8px !important;
+
+    padding-right:
+        8px !important;
+}
+
+
+/* ============================================================
+   VIEW ACTION
+============================================================ */
+
+.spectra-liability-table
+.MuiTableCell-root:last-child
+.MuiButton-root {
+    min-width:
+        68px !important;
+
+    height:
+        28px !important;
+
+    padding:
+        0
+        9px !important;
+
+    border:
+        1px solid
+        rgba(255,122,24,0.55) !important;
+
+    border-radius:
+        9px !important;
+
+    color:
+        #ff7a18 !important;
+
+    background:
+        rgba(255,122,24,0.035) !important;
+
+    font-size:
+        10px !important;
+
+    font-weight:
+        700 !important;
+
+    text-transform:
+        none !important;
+}
+
+
+.spectra-liability-table
+.MuiTableCell-root:last-child
+.MuiButton-root:hover {
+    border-color:
+        #ff7a18 !important;
+
+    background:
+        rgba(255,122,24,0.10) !important;
+}
+
+
+/* ============================================================
+   EMPTY STATE
+============================================================ */
+
+.spectra-liability-table
+.MuiTableBody-root
+.MuiTableRow-root:only-child
+.MuiTableCell-root[colspan] {
+    height:
+        105px !important;
+
+    padding:
+        0 !important;
+
+    color:
+        #7f8b99 !important;
+
+    font-size:
+        11px !important;
+
+    font-weight:
+        450 !important;
+
+    text-align:
+        center !important;
+
+    vertical-align:
+        middle !important;
+
+    background:
+        #0c141d !important;
+}
+
+
+/* ============================================================
+   RESPONSIVE TOOLBAR
+============================================================ */
+
+@media (max-width: 1200px) {
+
+    .spectra-liability-register-toolbar {
+        align-items:
+            stretch !important;
+
+        flex-direction:
+            column !important;
+    }
+
+
+    .spectra-liability-filter-row {
+        width:
+            100% !important;
+    }
+}
+
+
+@media (max-width: 760px) {
+
+    .spectra-liability-filter-row {
+        flex-direction:
+            column !important;
+
+        align-items:
+            stretch !important;
+    }
+
+
+    .spectra-liability-filter-row
+    .MuiFormControl-root {
+        width:
+            100% !important;
+    }
+}

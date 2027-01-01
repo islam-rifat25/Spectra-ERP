@@ -1,0 +1,2548 @@
+:root {
+  --nova-cyan: #38e8ff;
+  --nova-violet: #8b5cff;
+  --nova-blue: #376dff;
+  --nova-ink: #081227;
+  --nova-panel: rgba(8, 18, 39, 0.94);
+  --nova-border: rgba(125, 220, 255, 0.22);
+  --nova-text: #eefaff;
+  --nova-muted: #9db0c9;
+}
+
+.spectra-nova {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2147483000;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: var(--nova-text);
+}
+
+.spectra-nova *,
+.spectra-nova *::before,
+.spectra-nova *::after {
+  box-sizing: border-box;
+}
+
+.spectra-nova__launcher {
+  position: relative;
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  padding: 0;
+  overflow: visible;
+  cursor: pointer;
+  border: 1px solid rgba(154, 235, 255, 0.5);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 24%, rgba(82, 237, 255, 0.36), transparent 35%),
+    linear-gradient(145deg, #142f63, #16102f);
+  box-shadow:
+    0 18px 50px rgba(0, 18, 46, 0.48),
+    0 0 30px rgba(56, 232, 255, 0.22),
+    inset 0 1px 1px rgba(255, 255, 255, 0.24);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.spectra-nova__launcher:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow:
+    0 22px 56px rgba(0, 18, 46, 0.55),
+    0 0 42px rgba(56, 232, 255, 0.34);
+}
+
+.spectra-nova__launcher:focus-visible,
+.spectra-nova button:focus-visible,
+.spectra-nova input:focus-visible {
+  outline: 3px solid rgba(56, 232, 255, 0.48);
+  outline-offset: 3px;
+}
+
+.spectra-nova__badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: grid;
+  min-width: 27px;
+  height: 27px;
+  place-items: center;
+  padding: 0 5px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--nova-cyan), var(--nova-violet));
+  box-shadow: 0 5px 16px rgba(56, 232, 255, 0.4);
+  color: #07142a;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.spectra-nova__panel {
+  position: absolute;
+  right: 0;
+  bottom: 92px;
+  display: grid;
+  width: min(390px, calc(100vw - 32px));
+  height: min(610px, calc(100vh - 135px));
+  grid-template-rows: auto 1fr auto auto;
+  overflow: hidden;
+  border: 1px solid var(--nova-border);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 88% 4%, rgba(139, 92, 255, 0.19), transparent 32%),
+    radial-gradient(circle at 8% 2%, rgba(56, 232, 255, 0.16), transparent 30%),
+    var(--nova-panel);
+  box-shadow:
+    0 28px 90px rgba(0, 8, 28, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(22px);
+  animation: nova-panel-in 220ms cubic-bezier(0.2, 0.85, 0.3, 1);
+}
+
+.spectra-nova__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 82px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(130, 213, 255, 0.13);
+}
+
+.spectra-nova__identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spectra-nova__identity > div {
+  display: grid;
+  gap: 4px;
+}
+
+.spectra-nova__identity strong {
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.spectra-nova__identity span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--nova-muted);
+  font-size: 11px;
+}
+
+.spectra-nova__identity span i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #59f5b3;
+  box-shadow: 0 0 12px #59f5b3;
+}
+
+.spectra-nova__header-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.spectra-nova__icon-button,
+.spectra-nova__mic,
+.spectra-nova__send {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  border: 0;
+  color: var(--nova-text);
+}
+
+.spectra-nova__icon-button {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 18px;
+}
+
+.spectra-nova__icon-button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.spectra-nova__messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  padding: 18px;
+  overflow-y: auto;
+  scrollbar-color: rgba(79, 218, 255, 0.32) transparent;
+}
+
+.spectra-nova__message {
+  max-width: 87%;
+  padding: 11px 13px;
+  border-radius: 16px;
+  font-size: 13px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  animation: nova-message-in 180ms ease both;
+}
+
+.spectra-nova__message--assistant {
+  align-self: flex-start;
+  border: 1px solid rgba(119, 222, 255, 0.16);
+  border-bottom-left-radius: 5px;
+  background: rgba(255, 255, 255, 0.075);
+  color: #eafaff;
+}
+
+.spectra-nova__message--user {
+  align-self: flex-end;
+  border-bottom-right-radius: 5px;
+  background: linear-gradient(135deg, #217bd5, #6748e7);
+  box-shadow: 0 7px 20px rgba(45, 92, 214, 0.22);
+  color: #fff;
+}
+
+.spectra-nova__thinking {
+  display: flex;
+  align-self: flex-start;
+  gap: 5px;
+  padding: 12px 14px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.spectra-nova__thinking span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--nova-cyan);
+  animation: nova-thinking 900ms infinite ease-in-out;
+}
+
+.spectra-nova__thinking span:nth-child(2) {
+  animation-delay: 130ms;
+}
+
+.spectra-nova__thinking span:nth-child(3) {
+  animation-delay: 260ms;
+}
+
+.spectra-nova__composer {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 8px;
+  padding: 12px 14px;
+  border-top: 1px solid rgba(130, 213, 255, 0.12);
+  background: rgba(1, 8, 24, 0.35);
+}
+
+.spectra-nova__composer input {
+  min-width: 0;
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid rgba(139, 214, 255, 0.16);
+  border-radius: 13px;
+  outline: 0;
+  background: rgba(255, 255, 255, 0.065);
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+}
+
+.spectra-nova__composer input::placeholder {
+  color: #8296b3;
+}
+
+.spectra-nova__composer input:focus {
+  border-color: rgba(56, 232, 255, 0.55);
+  box-shadow: 0 0 0 3px rgba(56, 232, 255, 0.08);
+}
+
+.spectra-nova__mic,
+.spectra-nova__send {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+}
+
+.spectra-nova__mic {
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.spectra-nova__send {
+  background: linear-gradient(135deg, var(--nova-cyan), var(--nova-violet));
+  box-shadow: 0 7px 18px rgba(80, 118, 255, 0.28);
+  color: #07142a;
+  font-size: 18px;
+}
+
+.spectra-nova__send:disabled {
+  cursor: not-allowed;
+  filter: grayscale(0.7);
+  opacity: 0.43;
+}
+
+.spectra-nova__footer {
+  padding: 0 14px 11px;
+  background: rgba(1, 8, 24, 0.35);
+  color: #778aa7;
+  font-size: 9px;
+  text-align: center;
+}
+
+.nova-avatar {
+  position: relative;
+  display: block;
+  width: 58px;
+  height: 58px;
+  filter: drop-shadow(0 8px 8px rgba(0, 7, 24, 0.34));
+  animation: nova-float 3.2s ease-in-out infinite;
+}
+
+.nova-avatar--compact {
+  width: 49px;
+  height: 49px;
+}
+
+.nova-avatar__antenna {
+  position: absolute;
+  top: 1px;
+  left: 50%;
+  width: 3px;
+  height: 11px;
+  border-radius: 4px;
+  background: #d8e8f3;
+  transform: translateX(-50%);
+  transform-origin: bottom;
+}
+
+.nova-avatar__antenna i {
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--nova-cyan);
+  box-shadow: 0 0 12px var(--nova-cyan);
+  transform: translateX(-50%);
+}
+
+.nova-avatar__head {
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  z-index: 2;
+  width: 45px;
+  height: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 48% 48% 44% 44%;
+  background:
+    radial-gradient(circle at 31% 19%, #fff 0 12%, transparent 30%),
+    linear-gradient(145deg, #ffffff, #d7e5ec 76%);
+  box-shadow:
+    inset -5px -5px 9px rgba(91, 119, 143, 0.18),
+    inset 3px 3px 5px rgba(255, 255, 255, 0.9);
+  transform: translateX(-50%);
+}
+
+.nova-avatar__face {
+  position: absolute;
+  inset: 7px 6px 6px;
+  overflow: hidden;
+  border-radius: 45% 45% 40% 40%;
+  background: linear-gradient(145deg, #101c36, #071022);
+  box-shadow: inset 0 0 12px rgba(56, 232, 255, 0.16);
+}
+
+.nova-avatar__eye {
+  position: absolute;
+  top: 8px;
+  width: 6px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--nova-cyan);
+  box-shadow:
+    0 0 6px var(--nova-cyan),
+    0 0 12px rgba(139, 92, 255, 0.8);
+  animation: nova-blink 4.8s infinite;
+}
+
+.nova-avatar__eye--left {
+  left: 8px;
+}
+
+.nova-avatar__eye--right {
+  right: 8px;
+}
+
+.nova-avatar__mouth {
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  width: 9px;
+  height: 3px;
+  border-bottom: 2px solid var(--nova-violet);
+  border-radius: 0 0 10px 10px;
+  transform: translateX(-50%);
+}
+
+.nova-avatar__body {
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  width: 34px;
+  height: 24px;
+  border-radius: 45% 45% 40% 40%;
+  background: linear-gradient(145deg, #fff, #ccdce5);
+  box-shadow:
+    inset -5px -4px 8px rgba(85, 111, 136, 0.2),
+    0 7px 10px rgba(0, 8, 28, 0.23);
+  transform: translateX(-50%);
+}
+
+.nova-avatar__core {
+  position: absolute;
+  top: 7px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--nova-cyan), var(--nova-violet));
+  box-shadow: 0 0 12px rgba(56, 232, 255, 0.8);
+  transform: translateX(-50%);
+}
+
+.nova-avatar__arm {
+  position: absolute;
+  top: 3px;
+  width: 10px;
+  height: 18px;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #f7fbff, #c9dae4);
+  transform-origin: top center;
+}
+
+.nova-avatar__arm--left {
+  left: -7px;
+  transform: rotate(20deg);
+}
+
+.nova-avatar__arm--right {
+  right: -7px;
+  transform: rotate(-20deg);
+}
+
+.spectra-nova--listening .nova-avatar__eye,
+.spectra-nova--thinking .nova-avatar__eye,
+.spectra-nova--speaking .nova-avatar__eye {
+  background: #fff;
+  box-shadow:
+    0 0 8px var(--nova-cyan),
+    0 0 20px var(--nova-violet);
+}
+
+.spectra-nova--listening .nova-avatar__antenna {
+  animation: nova-antenna 550ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--listening .nova-avatar {
+  animation: nova-listening 850ms ease-in-out infinite;
+}
+
+.spectra-nova--thinking .nova-avatar__core {
+  animation: nova-core-thinking 650ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--thinking .nova-avatar__eye--left,
+.spectra-nova--thinking .nova-avatar__eye--right {
+  animation: nova-look-thinking 900ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--speaking .nova-avatar__mouth {
+  height: 5px;
+  border: 2px solid var(--nova-violet);
+  border-top-width: 1px;
+  border-radius: 50%;
+  animation: nova-speaking 260ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--speaking .nova-avatar__arm--right {
+  animation: nova-wave 550ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--success .nova-avatar__core {
+  background: #59f5b3;
+  box-shadow: 0 0 18px #59f5b3;
+}
+
+.spectra-nova--error .nova-avatar__eye {
+  background: #ff7185;
+  box-shadow: 0 0 12px #ff7185;
+}
+
+@keyframes nova-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes nova-message-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nova-thinking {
+  0%,
+  80%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+
+  40% {
+    opacity: 1;
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes nova-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes nova-blink {
+  0%,
+  46%,
+  50%,
+  100% {
+    transform: scaleY(1);
+  }
+
+  48% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes nova-antenna {
+  from {
+    transform: translateX(-50%) rotate(-9deg);
+  }
+
+  to {
+    transform: translateX(-50%) rotate(9deg);
+  }
+}
+
+@keyframes nova-listening {
+  0%,
+  100% {
+    filter: drop-shadow(0 8px 8px rgba(0, 7, 24, 0.34));
+    transform: scale(1);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 15px rgba(56, 232, 255, 0.6));
+    transform: scale(1.04);
+  }
+}
+
+@keyframes nova-core-thinking {
+  from {
+    transform: translateX(-50%) scale(0.8);
+  }
+
+  to {
+    transform: translateX(-50%) scale(1.25);
+  }
+}
+
+@keyframes nova-look-thinking {
+  from {
+    transform: translateX(-2px);
+  }
+
+  to {
+    transform: translateX(2px);
+  }
+}
+
+@keyframes nova-speaking {
+  from {
+    transform: translateX(-50%) scaleY(0.65);
+  }
+
+  to {
+    transform: translateX(-50%) scaleY(1.35);
+  }
+}
+
+@keyframes nova-wave {
+  from {
+    transform: rotate(-22deg);
+  }
+
+  to {
+    transform: rotate(-58deg);
+  }
+}
+
+@media (max-width: 560px) {
+  .spectra-nova {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .spectra-nova__panel {
+    position: fixed;
+    inset: 12px 12px 104px;
+    width: auto;
+    height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spectra-nova *,
+  .spectra-nova *::before,
+  .spectra-nova *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+
+/* SPECTRA_NOVA_FACE_HANDS_V5_START */
+
+/* Borderless launcher */
+.spectra-nova__launcher {
+  width: 136px !important;
+  height: 136px !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  isolation: isolate;
+}
+
+.spectra-nova__launcher:hover {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: translateY(-4px) scale(1.025);
+}
+
+.spectra-nova__badge {
+  display: none !important;
+}
+
+.spectra-nova__panel {
+  bottom: 146px;
+}
+
+/* Compact face used inside assistant header */
+.nova-avatar {
+  position: relative;
+  display: block;
+  width: 54px;
+  height: 57px;
+  filter: drop-shadow(0 7px 7px rgba(0, 6, 20, 0.36));
+}
+
+.nova-avatar__antenna {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 3px;
+  height: 12px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #849ba9, #fff, #9eb3bf);
+  transform: translateX(-50%);
+  transform-origin: bottom;
+}
+
+.nova-avatar__antenna i {
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #fff, #60efff 35%, #6750dc);
+  box-shadow:
+    0 0 7px #59eaff,
+    0 0 13px rgba(91, 99, 255, 0.7);
+  transform: translateX(-50%);
+}
+
+.nova-avatar__head {
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  width: 45px;
+  height: 36px;
+  border: 0;
+  border-radius: 48% 48% 44% 44% / 47% 47% 49% 49%;
+  background:
+    radial-gradient(circle at 26% 14%, #fff 0 8%, transparent 24%),
+    linear-gradient(145deg, #fff 0%, #eaf3f7 56%, #a8bdc9 100%);
+  box-shadow:
+    inset 4px 4px 6px rgba(255, 255, 255, 0.95),
+    inset -5px -6px 7px rgba(63, 88, 107, 0.28),
+    0 5px 7px rgba(0, 6, 20, 0.36);
+  transform: translateX(-50%);
+}
+
+.nova-avatar__head::before {
+  position: absolute;
+  top: 3px;
+  right: 9px;
+  left: 9px;
+  height: 7px;
+  border-radius: 50%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  content: "";
+}
+
+.nova-avatar__face {
+  position: absolute;
+  inset: 7px 6px 6px;
+  overflow: hidden;
+  border-radius: 45% 45% 41% 41%;
+  background:
+    radial-gradient(circle at 25% 23%, rgba(82, 229, 255, 0.2), transparent 28%),
+    radial-gradient(circle at 73% 74%, rgba(139, 82, 255, 0.2), transparent 36%),
+    linear-gradient(155deg, #183049, #081321 52%, #02060d);
+  box-shadow:
+    inset 0 1px 2px rgba(212, 250, 255, 0.28),
+    inset 0 -5px 10px rgba(0, 0, 0, 0.57);
+}
+
+.nova-avatar__face::before {
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  width: 20px;
+  height: 7px;
+  border-radius: 50%;
+  background: linear-gradient(
+    130deg,
+    rgba(255, 255, 255, 0.27),
+    transparent
+  );
+  content: "";
+  transform: rotate(-8deg);
+}
+
+.nova-avatar__eye {
+  position: absolute;
+  top: 8px;
+  width: 6px;
+  height: 8px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 28%, #fff, #75f6ff 34%, #3188e7);
+  box-shadow:
+    0 0 5px #72f3ff,
+    0 0 11px rgba(75, 218, 255, 0.9);
+  animation: nova-v5-blink 4.6s infinite;
+}
+
+.nova-avatar__eye--left {
+  left: 8px;
+}
+
+.nova-avatar__eye--right {
+  right: 8px;
+}
+
+.nova-avatar__mouth {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 10px;
+  height: 3px;
+  border-bottom: 2px solid #a97cff;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 2px 4px rgba(142, 92, 255, 0.65);
+  transform: translateX(-50%);
+}
+
+/* Independent floating hands—there is no body element */
+.nova-avatar__hand {
+  position: absolute;
+  bottom: 0;
+  width: 15px;
+  height: 14px;
+  transform-origin: center;
+}
+
+.nova-avatar__hand--left {
+  left: 1px;
+  animation: nova-v5-compact-left 2.7s ease-in-out infinite;
+}
+
+.nova-avatar__hand--right {
+  right: 1px;
+  animation: nova-v5-compact-right 2.7s ease-in-out infinite 180ms;
+}
+
+.nova-avatar__palm {
+  position: absolute;
+  inset: 0;
+  border-radius: 49% 49% 44% 44% / 58% 58% 42% 42%;
+  background:
+    radial-gradient(circle at 28% 20%, #fff 0 10%, transparent 27%),
+    linear-gradient(145deg, #fff, #dce9ef 57%, #9db4c1);
+  box-shadow:
+    inset -3px -3px 4px rgba(63, 88, 106, 0.24),
+    0 3px 5px rgba(0, 6, 20, 0.35);
+}
+
+.nova-avatar__palm::after {
+  position: absolute;
+  right: 3px;
+  bottom: 2px;
+  left: 3px;
+  height: 4px;
+  border-radius: 0 0 6px 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 3px,
+    rgba(66, 94, 112, 0.22) 3px 4px
+  );
+  content: "";
+}
+
+.nova-avatar__thumb {
+  position: absolute;
+  top: 5px;
+  width: 6px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #fff, #a9bdc8);
+  box-shadow: inset -2px -2px 2px rgba(64, 89, 106, 0.2);
+}
+
+.nova-avatar__hand--left .nova-avatar__thumb {
+  right: -3px;
+  transform: rotate(-24deg);
+}
+
+.nova-avatar__hand--right .nova-avatar__thumb {
+  left: -3px;
+  transform: rotate(24deg);
+}
+
+/* Large launcher version */
+.spectra-nova__launcher .nova-avatar {
+  width: 122px;
+  height: 126px;
+  filter:
+    drop-shadow(0 18px 14px rgba(0, 5, 18, 0.55))
+    drop-shadow(0 0 9px rgba(66, 226, 255, 0.25));
+  animation: nova-v5-avatar-float 3.1s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__antenna {
+  top: 2px;
+  width: 4px;
+  height: 23px;
+}
+
+.spectra-nova__launcher .nova-avatar__antenna i {
+  top: -5px;
+  width: 14px;
+  height: 14px;
+}
+
+.spectra-nova__launcher .nova-avatar__head {
+  top: 20px;
+  width: 101px;
+  height: 77px;
+  border-radius: 48% 48% 43% 43% / 47% 47% 49% 49%;
+  background:
+    radial-gradient(circle at 25% 13%, #fff 0 7%, transparent 22%),
+    radial-gradient(circle at 77% 82%, rgba(102, 131, 148, 0.23), transparent 30%),
+    linear-gradient(145deg, #fff 0%, #f8fcfe 25%, #dce9ef 59%, #9eb4c1 100%);
+  box-shadow:
+    inset 10px 8px 12px rgba(255, 255, 255, 0.98),
+    inset -12px -13px 17px rgba(58, 82, 101, 0.32),
+    0 13px 18px rgba(0, 6, 21, 0.44);
+  animation: nova-v5-head-idle 4s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__head::before {
+  top: 5px;
+  right: 19px;
+  left: 19px;
+  height: 13px;
+}
+
+.spectra-nova__launcher .nova-avatar__face {
+  inset: 11px 10px 10px;
+  box-shadow:
+    inset 0 2px 3px rgba(214, 250, 255, 0.3),
+    inset 0 -10px 19px rgba(0, 0, 0, 0.64),
+    0 5px 8px rgba(0, 5, 17, 0.4);
+}
+
+.spectra-nova__launcher .nova-avatar__face::before {
+  top: 4px;
+  left: 11px;
+  width: 41px;
+  height: 15px;
+  animation: nova-v5-visor-shine 5.2s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__eye {
+  top: 17px;
+  width: 11px;
+  height: 15px;
+  box-shadow:
+    0 0 7px #78f5ff,
+    0 0 17px rgba(54, 224, 255, 0.92),
+    0 0 28px rgba(121, 72, 255, 0.52);
+}
+
+.spectra-nova__launcher .nova-avatar__eye--left {
+  left: 20px;
+}
+
+.spectra-nova__launcher .nova-avatar__eye--right {
+  right: 20px;
+}
+
+.spectra-nova__launcher .nova-avatar__mouth {
+  bottom: 9px;
+  width: 19px;
+  height: 7px;
+  border-bottom-width: 3px;
+}
+
+.spectra-nova__launcher .nova-avatar__hand {
+  bottom: 1px;
+  width: 34px;
+  height: 30px;
+}
+
+.spectra-nova__launcher .nova-avatar__hand--left {
+  left: 0;
+  animation: nova-v5-left-idle 2.7s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__hand--right {
+  right: 0;
+  animation: nova-v5-right-idle 2.7s ease-in-out infinite 220ms;
+}
+
+.spectra-nova__launcher .nova-avatar__thumb {
+  top: 10px;
+  width: 11px;
+  height: 16px;
+}
+
+/* Soft shadow and atmospheric glow—no circle */
+.spectra-nova__launcher::before {
+  position: absolute;
+  right: 12px;
+  bottom: 2px;
+  left: 12px;
+  z-index: -2;
+  height: 19px;
+  border-radius: 50%;
+  background: rgba(0, 6, 20, 0.76);
+  content: "";
+  filter: blur(12px);
+  opacity: 0.68;
+  transform: scaleX(0.72);
+}
+
+.spectra-nova__launcher::after {
+  position: absolute;
+  inset: 20px 5px 9px;
+  z-index: -3;
+  border-radius: 45%;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(62, 232, 255, 0.34), transparent 40%),
+    radial-gradient(circle at 72% 68%, rgba(143, 75, 255, 0.31), transparent 48%);
+  content: "";
+  filter: blur(23px);
+  opacity: 0.75;
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.spectra-nova__launcher:hover::after {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Curious hover */
+.spectra-nova__launcher:hover .nova-avatar__head {
+  animation: nova-v5-curious-head 760ms ease-in-out infinite alternate;
+}
+
+.spectra-nova__launcher:hover .nova-avatar__hand--right {
+  animation: nova-v5-wave 430ms ease-in-out infinite alternate !important;
+}
+
+/* Listening */
+.spectra-nova--listening .nova-avatar__antenna {
+  animation: nova-v5-antenna-listen 460ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--listening
+  .spectra-nova__launcher
+  .nova-avatar__hand--left {
+  animation: nova-v5-listen-left 560ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--listening
+  .spectra-nova__launcher
+  .nova-avatar__hand--right {
+  animation: nova-v5-listen-right 560ms ease-in-out infinite alternate !important;
+}
+
+/* Thinking */
+.spectra-nova--thinking
+  .spectra-nova__launcher
+  .nova-avatar__head {
+  animation: nova-v5-thinking-head 900ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--thinking
+  .spectra-nova__launcher
+  .nova-avatar__hand--right {
+  animation: nova-v5-thinking-hand 760ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--thinking
+  .spectra-nova__launcher
+  .nova-avatar__eye {
+  animation: nova-v5-thinking-eyes 720ms ease-in-out infinite alternate;
+}
+
+/* Speaking */
+.spectra-nova--speaking
+  .spectra-nova__launcher
+  .nova-avatar__hand--left {
+  animation: nova-v5-talk-left 390ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--speaking
+  .spectra-nova__launcher
+  .nova-avatar__hand--right {
+  animation: nova-v5-talk-right 390ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--speaking
+  .spectra-nova__launcher
+  .nova-avatar__mouth {
+  animation: nova-v5-mouth 190ms ease-in-out infinite alternate;
+}
+
+/* Success */
+.spectra-nova--success
+  .spectra-nova__launcher
+  .nova-avatar__hand--left {
+  animation: nova-v5-success-left 360ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--success
+  .spectra-nova__launcher
+  .nova-avatar__hand--right {
+  animation: nova-v5-success-right 360ms ease-in-out infinite alternate !important;
+}
+
+/* Animations */
+@keyframes nova-v5-avatar-float {
+  0%,
+  100% {
+    transform: translateY(2px) rotate(-0.5deg);
+  }
+
+  38% {
+    transform: translateY(-7px) rotate(0.7deg);
+  }
+
+  72% {
+    transform: translateY(-3px) rotate(-0.2deg);
+  }
+}
+
+@keyframes nova-v5-head-idle {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(-1.3deg);
+  }
+
+  50% {
+    transform: translateX(-50%) rotate(1.3deg);
+  }
+}
+
+@keyframes nova-v5-left-idle {
+  0%,
+  100% {
+    transform: translateY(1px) rotate(12deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(3deg);
+  }
+}
+
+@keyframes nova-v5-right-idle {
+  0%,
+  100% {
+    transform: translateY(-3px) rotate(-12deg);
+  }
+
+  50% {
+    transform: translateY(5px) rotate(-3deg);
+  }
+}
+
+@keyframes nova-v5-compact-left {
+  0%,
+  100% {
+    transform: translateY(0) rotate(10deg);
+  }
+
+  50% {
+    transform: translateY(-3px) rotate(3deg);
+  }
+}
+
+@keyframes nova-v5-compact-right {
+  0%,
+  100% {
+    transform: translateY(-2px) rotate(-10deg);
+  }
+
+  50% {
+    transform: translateY(2px) rotate(-3deg);
+  }
+}
+
+@keyframes nova-v5-blink {
+  0%,
+  44%,
+  48%,
+  76%,
+  80%,
+  100% {
+    transform: scaleY(1);
+  }
+
+  46%,
+  78% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes nova-v5-visor-shine {
+  0%,
+  30%,
+  100% {
+    opacity: 0.32;
+    transform: translateX(-10px) rotate(-8deg);
+  }
+
+  56% {
+    opacity: 0.88;
+    transform: translateX(23px) rotate(-8deg);
+  }
+}
+
+@keyframes nova-v5-curious-head {
+  from {
+    transform: translateX(-50%) rotate(-2deg);
+  }
+
+  to {
+    transform: translateX(-50%) translateY(-3px) rotate(5deg);
+  }
+}
+
+@keyframes nova-v5-wave {
+  from {
+    transform: translate(-3px, -9px) rotate(-15deg);
+  }
+
+  to {
+    transform: translate(8px, -25px) rotate(-55deg);
+  }
+}
+
+@keyframes nova-v5-antenna-listen {
+  from {
+    transform: translateX(-50%) rotate(-10deg);
+  }
+
+  to {
+    transform: translateX(-50%) rotate(10deg);
+  }
+}
+
+@keyframes nova-v5-listen-left {
+  from {
+    transform: translate(0, -6px) rotate(13deg);
+  }
+
+  to {
+    transform: translate(13px, -29px) rotate(47deg);
+  }
+}
+
+@keyframes nova-v5-listen-right {
+  from {
+    transform: translate(0, -6px) rotate(-13deg);
+  }
+
+  to {
+    transform: translate(-13px, -29px) rotate(-47deg);
+  }
+}
+
+@keyframes nova-v5-thinking-head {
+  from {
+    transform: translateX(-50%) rotate(-3deg);
+  }
+
+  to {
+    transform: translateX(-50%) translateY(-2px) rotate(4deg);
+  }
+}
+
+@keyframes nova-v5-thinking-hand {
+  from {
+    transform: translate(-4px, -13px) rotate(-25deg);
+  }
+
+  to {
+    transform: translate(-19px, -40px) rotate(-50deg);
+  }
+}
+
+@keyframes nova-v5-thinking-eyes {
+  from {
+    transform: translateX(-3px);
+  }
+
+  to {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes nova-v5-talk-left {
+  from {
+    transform: translate(-2px, -4px) rotate(14deg);
+  }
+
+  to {
+    transform: translate(8px, -19px) rotate(40deg);
+  }
+}
+
+@keyframes nova-v5-talk-right {
+  from {
+    transform: translate(4px, -19px) rotate(-39deg);
+  }
+
+  to {
+    transform: translate(-4px, -4px) rotate(-13deg);
+  }
+}
+
+@keyframes nova-v5-mouth {
+  from {
+    height: 5px;
+    transform: translateX(-50%) scaleX(0.78);
+  }
+
+  to {
+    height: 12px;
+    transform: translateX(-50%) scaleX(1.13);
+  }
+}
+
+@keyframes nova-v5-success-left {
+  from {
+    transform: translate(2px, -13px) rotate(30deg);
+  }
+
+  to {
+    transform: translate(12px, -32px) rotate(60deg);
+  }
+}
+
+@keyframes nova-v5-success-right {
+  from {
+    transform: translate(-2px, -13px) rotate(-30deg);
+  }
+
+  to {
+    transform: translate(-12px, -32px) rotate(-60deg);
+  }
+}
+
+@media (max-width: 560px) {
+  .spectra-nova__launcher {
+    width: 116px !important;
+    height: 116px !important;
+  }
+
+  .spectra-nova__launcher .nova-avatar {
+    transform: scale(0.88);
+  }
+
+  .spectra-nova__panel {
+    bottom: 128px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nova-avatar,
+  .nova-avatar *,
+  .nova-avatar *::before,
+  .nova-avatar *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* SPECTRA_NOVA_FACE_HANDS_V5_END */
+
+
+/* SPECTRA_NOVA_INTERACTIVE_V6_START */
+
+/* Smaller footprint than V5 */
+.spectra-nova {
+  width: 112px;
+  height: 112px;
+}
+
+.spectra-nova__launcher {
+  width: 112px !important;
+  height: 112px !important;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Remove rectangular focus/hover border completely */
+.spectra-nova .spectra-nova__launcher:hover,
+.spectra-nova .spectra-nova__launcher:focus,
+.spectra-nova .spectra-nova__launcher:focus-visible,
+.spectra-nova .spectra-nova__launcher:active {
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  outline-offset: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.spectra-nova .spectra-nova__launcher:focus-visible .nova-avatar__head {
+  filter: drop-shadow(0 0 8px rgba(83, 231, 255, 0.45));
+}
+
+.spectra-nova--dragging {
+  z-index: 2147483646;
+}
+
+.spectra-nova--dragging .spectra-nova__launcher {
+  cursor: grabbing !important;
+}
+
+.spectra-nova--dragging .nova-avatar {
+  animation-play-state: paused !important;
+  filter:
+    drop-shadow(0 20px 15px rgba(0, 4, 16, 0.62))
+    drop-shadow(0 0 13px rgba(74, 232, 255, 0.4));
+  transform: scale(1.045);
+}
+
+/* Smaller launcher character */
+.spectra-nova__launcher .nova-avatar {
+  width: 100px;
+  height: 104px;
+  animation: nova-v6-float 3.25s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__antenna {
+  top: 2px;
+  height: 19px;
+}
+
+.spectra-nova__launcher .nova-avatar__antenna i {
+  width: 12px;
+  height: 12px;
+}
+
+.spectra-nova__launcher .nova-avatar__head {
+  top: 17px;
+  width: 83px;
+  height: 64px;
+  animation: nova-v6-head-life 4.1s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__face {
+  inset: 9px 8px 8px;
+  background:
+    radial-gradient(
+      circle at 23% 20%,
+      rgba(129, 244, 255, 0.22),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 76% 77%,
+      rgba(148, 84, 255, 0.23),
+      transparent 37%
+    ),
+    linear-gradient(155deg, #1c3752 0%, #081525 48%, #02060d 100%);
+}
+
+/* Friendly cheek lights */
+.spectra-nova__launcher .nova-avatar__face::after {
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  left: 8px;
+  height: 6px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 10% 50%, rgba(255, 116, 188, 0.42), transparent 20%),
+    radial-gradient(circle at 90% 50%, rgba(255, 116, 188, 0.42), transparent 20%);
+  content: "";
+  filter: blur(2px);
+  opacity: 0.56;
+}
+
+/* Eyes remain animated independently */
+.spectra-nova__launcher .nova-avatar__eye {
+  top: 14px;
+  width: 9px;
+  height: 13px;
+  animation: nova-v6-eyes 5.4s infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__eye--left {
+  left: 16px;
+}
+
+.spectra-nova__launcher .nova-avatar__eye--right {
+  right: 16px;
+}
+
+/* Mouth always has subtle life */
+.spectra-nova__launcher .nova-avatar__mouth {
+  bottom: 7px;
+  width: 16px;
+  height: 6px;
+  animation: nova-v6-mouth-idle 4.2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Slightly smaller floating hands */
+.spectra-nova__launcher .nova-avatar__hand {
+  bottom: 1px;
+  width: 27px;
+  height: 24px;
+}
+
+.spectra-nova__launcher .nova-avatar__hand--left {
+  left: 1px;
+  animation: nova-v6-left-hand 2.75s ease-in-out infinite;
+}
+
+.spectra-nova__launcher .nova-avatar__hand--right {
+  right: 1px;
+  animation: nova-v6-right-hand 2.75s ease-in-out infinite 210ms;
+}
+
+.spectra-nova__launcher .nova-avatar__thumb {
+  top: 8px;
+  width: 9px;
+  height: 13px;
+}
+
+/* No rectangular hover effect—only character reacts */
+.spectra-nova__launcher:hover .nova-avatar__head {
+  animation: nova-v6-curious 650ms ease-in-out infinite alternate;
+}
+
+.spectra-nova__launcher:hover .nova-avatar__eye--left {
+  transform: translate(1px, -1px) rotate(-4deg) scaleY(0.9);
+}
+
+.spectra-nova__launcher:hover .nova-avatar__eye--right {
+  transform: translate(1px, -1px) rotate(4deg) scaleY(0.9);
+}
+
+.spectra-nova__launcher:hover .nova-avatar__mouth {
+  width: 22px;
+  height: 9px;
+  border-bottom-width: 3px;
+  animation: nova-v6-friendly-smile 520ms ease-in-out infinite alternate;
+}
+
+.spectra-nova__launcher:hover .nova-avatar__hand--right {
+  animation: nova-v6-funny-wave 420ms ease-in-out infinite alternate !important;
+}
+
+/* Listening expression */
+.spectra-nova--listening
+  .spectra-nova__launcher
+  .nova-avatar__mouth {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #ad84ff;
+  border-radius: 50%;
+  animation: nova-v6-mouth-listening 650ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--listening
+  .spectra-nova__launcher
+  .nova-avatar__eye {
+  height: 15px;
+}
+
+/* Thinking expression */
+.spectra-nova--thinking
+  .spectra-nova__launcher
+  .nova-avatar__mouth {
+  width: 13px;
+  height: 3px;
+  border-bottom-width: 2px;
+  animation: nova-v6-mouth-thinking 720ms ease-in-out infinite alternate;
+}
+
+/* Speaking expression */
+.spectra-nova--speaking
+  .spectra-nova__launcher
+  .nova-avatar__mouth {
+  width: 16px;
+  border: 2px solid #ad84ff;
+  border-radius: 45%;
+  animation: nova-v6-mouth-speaking 180ms ease-in-out infinite alternate;
+}
+
+/* Happy success expression */
+.spectra-nova--success
+  .spectra-nova__launcher
+  .nova-avatar__mouth {
+  width: 24px;
+  height: 11px;
+  border-bottom-width: 4px;
+  animation: nova-v6-happy-mouth 390ms ease-in-out infinite alternate;
+}
+
+.spectra-nova--success
+  .spectra-nova__launcher
+  .nova-avatar__eye {
+  height: 7px;
+  border-radius: 50% 50% 25% 25%;
+}
+
+/* Error expression */
+.spectra-nova--error
+  .spectra-nova__launcher
+  .nova-avatar__mouth {
+  width: 17px;
+  height: 6px;
+  border-top: 3px solid #ff7185;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0;
+  animation: nova-v6-sad-mouth 550ms ease-in-out infinite alternate;
+}
+
+/* Panel follows whichever side the avatar is placed */
+.spectra-nova--dock-left .spectra-nova__panel {
+  right: auto;
+  left: 0;
+}
+
+.spectra-nova--dock-right .spectra-nova__panel {
+  right: 0;
+  left: auto;
+}
+
+.spectra-nova--dock-top .spectra-nova__panel {
+  top: 122px;
+  bottom: auto;
+}
+
+.spectra-nova--dock-bottom .spectra-nova__panel {
+  top: auto;
+  bottom: 122px;
+}
+
+/* Small restore tab shown after hiding Nova */
+.spectra-nova__restore-tab {
+  position: fixed;
+  right: 0;
+  bottom: 84px;
+  z-index: 2147483647;
+  display: grid;
+  width: 31px;
+  min-width: 31px;
+  height: 65px;
+  place-items: center;
+  gap: 1px;
+  padding: 7px 3px;
+  cursor: pointer;
+  border: 0 !important;
+  border-radius: 16px 0 0 16px;
+  outline: 0 !important;
+  background:
+    linear-gradient(
+      160deg,
+      rgba(27, 50, 76, 0.94),
+      rgba(9, 16, 31, 0.96)
+    );
+  box-shadow:
+    -5px 7px 18px rgba(0, 5, 20, 0.42),
+    0 0 14px rgba(72, 224, 255, 0.22);
+  color: #71efff;
+  font-family: inherit;
+  transition:
+    width 180ms ease,
+    background 180ms ease;
+}
+
+.spectra-nova__restore-tab:hover {
+  width: 45px;
+  background:
+    linear-gradient(
+      160deg,
+      rgba(38, 77, 111, 0.98),
+      rgba(14, 23, 43, 0.98)
+    );
+}
+
+.spectra-nova__restore-tab:focus,
+.spectra-nova__restore-tab:focus-visible {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow:
+    -5px 7px 18px rgba(0, 5, 20, 0.42),
+    0 0 18px rgba(72, 224, 255, 0.5);
+}
+
+.spectra-nova__restore-tab span {
+  font-size: 18px;
+  animation: nova-v6-restore-glow 1.7s ease-in-out infinite alternate;
+}
+
+.spectra-nova__restore-tab small {
+  writing-mode: vertical-rl;
+  color: #a7bcd0;
+  font-size: 8px;
+  letter-spacing: 0.08em;
+}
+
+/* Animations */
+@keyframes nova-v6-float {
+  0%,
+  100% {
+    transform: translateY(1px) rotate(-0.4deg);
+  }
+
+  38% {
+    transform: translateY(-5px) rotate(0.6deg);
+  }
+
+  72% {
+    transform: translateY(-2px) rotate(-0.15deg);
+  }
+}
+
+@keyframes nova-v6-head-life {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(-1deg);
+  }
+
+  45% {
+    transform: translateX(-50%) translateY(-1px) rotate(1deg);
+  }
+
+  70% {
+    transform: translateX(-50%) rotate(0.2deg);
+  }
+}
+
+@keyframes nova-v6-eyes {
+  0%,
+  40%,
+  45%,
+  72%,
+  77%,
+  100% {
+    transform: translateX(0) scaleY(1);
+  }
+
+  42%,
+  74% {
+    transform: translateX(0) scaleY(0.08);
+  }
+
+  55% {
+    transform: translateX(2px) scaleY(1);
+  }
+
+  62% {
+    transform: translateX(-2px) scaleY(1);
+  }
+}
+
+@keyframes nova-v6-mouth-idle {
+  0%,
+  100% {
+    width: 16px;
+    transform: translateX(-50%) scaleY(1);
+  }
+
+  35% {
+    width: 18px;
+    transform: translateX(-50%) scaleY(1.12);
+  }
+
+  68% {
+    width: 15px;
+    transform: translateX(-50%) translateY(-1px) scaleY(0.85);
+  }
+}
+
+@keyframes nova-v6-left-hand {
+  0%,
+  100% {
+    transform: translateY(1px) rotate(11deg);
+  }
+
+  50% {
+    transform: translateY(-5px) rotate(3deg);
+  }
+}
+
+@keyframes nova-v6-right-hand {
+  0%,
+  100% {
+    transform: translateY(-2px) rotate(-11deg);
+  }
+
+  50% {
+    transform: translateY(4px) rotate(-3deg);
+  }
+}
+
+@keyframes nova-v6-curious {
+  from {
+    transform: translateX(-50%) rotate(-2deg);
+  }
+
+  to {
+    transform: translateX(-50%) translateY(-2px) rotate(4deg);
+  }
+}
+
+@keyframes nova-v6-friendly-smile {
+  from {
+    transform: translateX(-50%) scaleX(0.94);
+  }
+
+  to {
+    transform: translateX(-50%) scaleX(1.08) translateY(-1px);
+  }
+}
+
+@keyframes nova-v6-funny-wave {
+  from {
+    transform: translate(-2px, -7px) rotate(-12deg);
+  }
+
+  to {
+    transform: translate(6px, -20px) rotate(-54deg);
+  }
+}
+
+@keyframes nova-v6-mouth-listening {
+  from {
+    transform: translateX(-50%) scale(0.8);
+  }
+
+  to {
+    transform: translateX(-50%) scale(1.12);
+  }
+}
+
+@keyframes nova-v6-mouth-thinking {
+  from {
+    transform: translateX(-65%) rotate(-7deg);
+  }
+
+  to {
+    transform: translateX(-35%) rotate(7deg);
+  }
+}
+
+@keyframes nova-v6-mouth-speaking {
+  from {
+    height: 5px;
+    transform: translateX(-50%) scaleX(0.78);
+  }
+
+  to {
+    height: 13px;
+    transform: translateX(-50%) scaleX(1.12);
+  }
+}
+
+@keyframes nova-v6-happy-mouth {
+  from {
+    transform: translateX(-50%) scaleX(0.9);
+  }
+
+  to {
+    transform: translateX(-50%) scaleX(1.1) translateY(-1px);
+  }
+}
+
+@keyframes nova-v6-sad-mouth {
+  from {
+    transform: translateX(-50%) rotate(-3deg);
+  }
+
+  to {
+    transform: translateX(-50%) rotate(3deg);
+  }
+}
+
+@keyframes nova-v6-restore-glow {
+  from {
+    opacity: 0.55;
+    text-shadow: 0 0 4px #5defff;
+  }
+
+  to {
+    opacity: 1;
+    text-shadow:
+      0 0 7px #5defff,
+      0 0 14px #775eff;
+  }
+}
+
+@media (max-width: 560px) {
+  .spectra-nova {
+    width: 98px;
+    height: 98px;
+  }
+
+  .spectra-nova__launcher {
+    width: 98px !important;
+    height: 98px !important;
+  }
+
+  .spectra-nova__launcher .nova-avatar {
+    transform: scale(0.89);
+  }
+
+  .spectra-nova--dock-top .spectra-nova__panel {
+    top: 105px;
+  }
+
+  .spectra-nova--dock-bottom .spectra-nova__panel {
+    bottom: 105px;
+  }
+}
+
+/* SPECTRA_NOVA_INTERACTIVE_V6_END */
+
+/* SPECTRA_NOVA_V7_START */
+
+/* V7: compact, borderless, expressive head-and-hands avatar */
+.spectra-nova {
+  width: 94px !important;
+  height: 94px !important;
+}
+
+.spectra-nova__launcher {
+  width: 94px !important;
+  min-width: 94px !important;
+  height: 94px !important;
+  min-height: 94px !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  cursor: grab;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  appearance: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.spectra-nova .spectra-nova__launcher:hover,
+.spectra-nova .spectra-nova__launcher:focus,
+.spectra-nova .spectra-nova__launcher:focus-visible,
+.spectra-nova .spectra-nova__launcher:active {
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  outline-offset: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.spectra-nova--dragging {
+  z-index: 2147483646;
+}
+
+.spectra-nova--dragging .spectra-nova__launcher {
+  cursor: grabbing !important;
+}
+
+.spectra-nova--dragging .nova-avatar {
+  animation-play-state: paused !important;
+  filter:
+    drop-shadow(0 15px 12px rgba(0, 4, 16, 0.66))
+    drop-shadow(0 0 12px rgba(74, 232, 255, 0.4));
+}
+
+.spectra-nova__launcher .nova-avatar {
+  width: 88px !important;
+  height: 91px !important;
+  filter:
+    drop-shadow(0 14px 12px rgba(0, 4, 18, 0.56))
+    drop-shadow(0 0 8px rgba(70, 226, 255, 0.28));
+  animation: nova-v7-float 3.15s ease-in-out infinite !important;
+}
+
+.spectra-nova__launcher .nova-avatar__antenna {
+  top: 2px !important;
+  width: 3px !important;
+  height: 17px !important;
+}
+
+.spectra-nova__launcher .nova-avatar__antenna i {
+  width: 10px !important;
+  height: 10px !important;
+  box-shadow:
+    0 0 7px #61efff,
+    0 0 15px rgba(99, 105, 255, 0.78) !important;
+}
+
+.spectra-nova__launcher .nova-avatar__head {
+  top: 15px !important;
+  width: 72px !important;
+  height: 56px !important;
+  border: 0 !important;
+  border-radius: 49% 49% 44% 44% / 48% 48% 49% 49% !important;
+  background:
+    radial-gradient(circle at 25% 12%, #fff 0 8%, transparent 24%),
+    radial-gradient(circle at 76% 82%, rgba(137, 166, 181, 0.34), transparent 38%),
+    linear-gradient(145deg, #fff 0%, #edf5f8 47%, #b4c7d0 100%) !important;
+  box-shadow:
+    inset 5px 5px 8px rgba(255, 255, 255, 0.98),
+    inset -7px -7px 10px rgba(56, 82, 101, 0.27),
+    0 7px 11px rgba(0, 6, 21, 0.47) !important;
+  animation: nova-v7-head-life 4s ease-in-out infinite !important;
+}
+
+.spectra-nova__launcher .nova-avatar__head::before {
+  top: 3px !important;
+  right: 12px !important;
+  left: 12px !important;
+  height: 9px !important;
+  opacity: 0.9;
+}
+
+.spectra-nova__launcher .nova-avatar__face {
+  inset: 8px 7px 7px !important;
+  border-radius: 46% 46% 42% 42% !important;
+  background:
+    radial-gradient(circle at 23% 19%, rgba(119, 242, 255, 0.23), transparent 28%),
+    radial-gradient(circle at 77% 78%, rgba(151, 87, 255, 0.25), transparent 38%),
+    linear-gradient(154deg, #1d3a56 0%, #091728 48%, #02060d 100%) !important;
+  box-shadow:
+    inset 0 1px 2px rgba(220, 252, 255, 0.32),
+    inset 0 -7px 12px rgba(0, 0, 0, 0.61),
+    0 0 0 1px rgba(108, 223, 255, 0.08) !important;
+}
+
+.spectra-nova__launcher .nova-avatar__face::after {
+  right: 7px !important;
+  bottom: 5px !important;
+  left: 7px !important;
+  height: 6px !important;
+  background:
+    radial-gradient(circle at 10% 50%, rgba(255, 116, 188, 0.46), transparent 22%),
+    radial-gradient(circle at 90% 50%, rgba(255, 116, 188, 0.46), transparent 22%) !important;
+  opacity: 0.6 !important;
+}
+
+.spectra-nova__launcher .nova-avatar__eye {
+  top: 12px !important;
+  width: 8px !important;
+  height: 12px !important;
+  background: radial-gradient(circle at 38% 27%, #fff, #7af8ff 34%, #2789e7) !important;
+  box-shadow:
+    0 0 5px #74f3ff,
+    0 0 12px rgba(62, 208, 255, 0.92),
+    0 0 18px rgba(137, 83, 255, 0.54) !important;
+  animation: nova-v7-eyes 5.25s infinite !important;
+}
+
+.spectra-nova__launcher .nova-avatar__eye--left {
+  left: 14px !important;
+}
+
+.spectra-nova__launcher .nova-avatar__eye--right {
+  right: 14px !important;
+}
+
+.spectra-nova__launcher .nova-avatar__mouth {
+  bottom: 6px !important;
+  width: 15px !important;
+  height: 6px !important;
+  border: 0 !important;
+  border-bottom: 3px solid #b07dff !important;
+  border-radius: 0 0 14px 14px !important;
+  box-shadow: 0 3px 5px rgba(139, 79, 255, 0.68) !important;
+  transform-origin: center;
+  animation: nova-v7-mouth-idle 3.8s ease-in-out infinite !important;
+}
+
+.spectra-nova__launcher .nova-avatar__hand {
+  bottom: 0 !important;
+  width: 23px !important;
+  height: 21px !important;
+}
+
+.spectra-nova__launcher .nova-avatar__hand--left {
+  left: 1px !important;
+  animation: nova-v7-left-hand 2.65s ease-in-out infinite !important;
+}
+
+.spectra-nova__launcher .nova-avatar__hand--right {
+  right: 1px !important;
+  animation: nova-v7-right-hand 2.65s ease-in-out infinite 180ms !important;
+}
+
+.spectra-nova__launcher .nova-avatar__palm {
+  background:
+    radial-gradient(circle at 27% 18%, #fff 0 11%, transparent 27%),
+    linear-gradient(145deg, #fff, #e1edf1 54%, #9eb4c0) !important;
+  box-shadow:
+    inset -4px -4px 5px rgba(53, 80, 98, 0.27),
+    0 4px 7px rgba(0, 5, 19, 0.43) !important;
+}
+
+.spectra-nova__launcher .nova-avatar__thumb {
+  top: 7px !important;
+  width: 8px !important;
+  height: 11px !important;
+}
+
+/* The panel follows Nova's current dock edge. */
+.spectra-nova--dock-left .spectra-nova__panel {
+  right: auto !important;
+  left: 0 !important;
+}
+
+.spectra-nova--dock-right .spectra-nova__panel {
+  right: 0 !important;
+  left: auto !important;
+}
+
+.spectra-nova--dock-top .spectra-nova__panel {
+  top: 103px !important;
+  bottom: auto !important;
+}
+
+.spectra-nova--dock-bottom .spectra-nova__panel {
+  top: auto !important;
+  bottom: 103px !important;
+}
+
+/* Settings inserted between header and messages. */
+.spectra-nova__panel--settings {
+  grid-template-rows: auto auto 1fr auto auto !important;
+}
+
+.spectra-nova__settings {
+  display: grid;
+  gap: 10px;
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(130, 213, 255, 0.13);
+  background: rgba(5, 14, 31, 0.78);
+}
+
+.spectra-nova__settings > label:not(.spectra-nova__toggle-row) {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  color: #dcecf7;
+  font-size: 11px;
+}
+
+.spectra-nova__settings input[type="date"] {
+  width: 132px;
+  height: 33px;
+  padding: 0 8px;
+  border: 1px solid rgba(111, 222, 255, 0.25);
+  border-radius: 9px;
+  outline: 0;
+  background: rgba(255, 255, 255, 0.07);
+  color: #eefaff;
+  color-scheme: dark;
+  font: inherit;
+}
+
+.spectra-nova__toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  color: #dcecf7;
+  font-size: 11px;
+}
+
+.spectra-nova__toggle-row input {
+  width: 15px;
+  height: 15px;
+  accent-color: #4be7f8;
+}
+
+.spectra-nova__settings small {
+  color: #8399b2;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+/* Bangladesh flag: left hand holds it, right hand salutes periodically. */
+.nova-avatar__flag {
+  position: absolute;
+  bottom: 9px;
+  left: 8px;
+  z-index: 5;
+  width: 43px;
+  height: 65px;
+  pointer-events: none;
+  transform: rotate(-9deg);
+  transform-origin: 7px bottom;
+  animation: nova-v7-flag-sway 2.25s ease-in-out infinite;
+}
+
+.nova-avatar__flag-pole {
+  position: absolute;
+  bottom: 0;
+  left: 5px;
+  width: 3px;
+  height: 63px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #8d642d, #f2cc78 50%, #805724);
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.42);
+}
+
+.nova-avatar__flag-cloth {
+  position: absolute;
+  top: 3px;
+  left: 7px;
+  width: 34px;
+  height: 22px;
+  overflow: hidden;
+  border-radius: 1px 4px 4px 1px;
+  background: linear-gradient(105deg, #006a4e 0%, #009b72 48%, #006a4e 100%);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.28);
+  transform-origin: left center;
+  animation: nova-v7-flag-wave 760ms ease-in-out infinite alternate;
+}
+
+.nova-avatar__flag-cloth b {
+  position: absolute;
+  top: 50%;
+  left: 47%;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #f42a41;
+  box-shadow: inset -2px -1px 2px rgba(122, 0, 13, 0.18);
+  transform: translate(-50%, -50%);
+}
+
+.nova-avatar--compact .nova-avatar__flag {
+  display: none;
+}
+
+.spectra-nova--national-day .spectra-nova__launcher .nova-avatar__hand--left {
+  z-index: 7;
+  animation: nova-v7-flag-hand 2.25s ease-in-out infinite !important;
+}
+
+.spectra-nova--national-day .spectra-nova__launcher .nova-avatar__hand--right {
+  z-index: 7;
+  animation: nova-v7-salute 12s ease-in-out infinite !important;
+}
+
+/* More expressive state reactions. */
+.spectra-nova__launcher:hover .nova-avatar__head {
+  animation: nova-v7-curious 620ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova__launcher:hover .nova-avatar__mouth {
+  width: 21px !important;
+  height: 9px !important;
+  animation: nova-v7-grin 480ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova__launcher:hover .nova-avatar__hand--right {
+  animation: nova-v7-funny-wave 420ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--listening .spectra-nova__launcher .nova-avatar__mouth {
+  width: 9px !important;
+  height: 9px !important;
+  border: 2px solid #b386ff !important;
+  border-radius: 50% !important;
+  animation: nova-v7-mouth-listening 620ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--thinking .spectra-nova__launcher .nova-avatar__mouth {
+  width: 12px !important;
+  height: 3px !important;
+  animation: nova-v7-mouth-thinking 670ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--speaking .spectra-nova__launcher .nova-avatar__mouth {
+  width: 14px !important;
+  height: 7px !important;
+  border: 2px solid #b386ff !important;
+  border-radius: 48% !important;
+  animation: nova-v7-mouth-speaking 155ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--success .spectra-nova__launcher .nova-avatar__mouth {
+  width: 22px !important;
+  height: 10px !important;
+  border-bottom-width: 4px !important;
+  animation: nova-v7-grin 390ms ease-in-out infinite alternate !important;
+}
+
+.spectra-nova--success .spectra-nova__launcher .nova-avatar__eye {
+  height: 7px !important;
+  border-radius: 50% 50% 30% 30% !important;
+}
+
+.spectra-nova--error .spectra-nova__launcher .nova-avatar__mouth {
+  width: 16px !important;
+  height: 6px !important;
+  border-top: 3px solid #ff7185 !important;
+  border-bottom: 0 !important;
+  border-radius: 50% 50% 0 0 !important;
+}
+
+.spectra-nova__restore-tab {
+  width: 28px !important;
+  min-width: 28px !important;
+  height: 58px !important;
+  padding: 6px 2px !important;
+}
+
+@keyframes nova-v7-float {
+  0%, 100% { transform: translateY(1px) rotate(-0.5deg); }
+  36% { transform: translateY(-5px) rotate(0.8deg); }
+  72% { transform: translateY(-2px) rotate(-0.25deg); }
+}
+
+@keyframes nova-v7-head-life {
+  0%, 100% { transform: translateX(-50%) rotate(-1deg); }
+  42% { transform: translateX(-50%) translateY(-1px) rotate(1.1deg); }
+  69% { transform: translateX(-50%) rotate(0.25deg); }
+}
+
+@keyframes nova-v7-eyes {
+  0%, 39%, 44%, 71%, 76%, 100% { transform: translateX(0) scaleY(1); }
+  41%, 73% { transform: translateX(0) scaleY(0.07); }
+  54% { transform: translateX(2px) scaleY(1); }
+  62% { transform: translateX(-2px) scaleY(1); }
+}
+
+@keyframes nova-v7-mouth-idle {
+  0%, 100% { width: 15px; transform: translateX(-50%) scaleY(1); }
+  34% { width: 18px; transform: translateX(-50%) scaleY(1.15); }
+  67% { width: 14px; transform: translateX(-50%) translateY(-1px) scaleY(0.83); }
+}
+
+@keyframes nova-v7-left-hand {
+  0%, 100% { transform: translateY(1px) rotate(12deg); }
+  50% { transform: translateY(-5px) rotate(3deg); }
+}
+
+@keyframes nova-v7-right-hand {
+  0%, 100% { transform: translateY(-2px) rotate(-12deg); }
+  50% { transform: translateY(4px) rotate(-3deg); }
+}
+
+@keyframes nova-v7-curious {
+  from { transform: translateX(-50%) rotate(-3deg); }
+  to { transform: translateX(-50%) translateY(-2px) rotate(4deg); }
+}
+
+@keyframes nova-v7-grin {
+  from { transform: translateX(-50%) scaleX(0.92); }
+  to { transform: translateX(-50%) translateY(-1px) scaleX(1.09); }
+}
+
+@keyframes nova-v7-funny-wave {
+  from { transform: translate(-2px, -6px) rotate(-12deg); }
+  to { transform: translate(5px, -17px) rotate(-53deg); }
+}
+
+@keyframes nova-v7-mouth-listening {
+  from { transform: translateX(-50%) scale(0.78); }
+  to { transform: translateX(-50%) scale(1.12); }
+}
+
+@keyframes nova-v7-mouth-thinking {
+  from { transform: translateX(-65%) rotate(-7deg); }
+  to { transform: translateX(-35%) rotate(7deg); }
+}
+
+@keyframes nova-v7-mouth-speaking {
+  from { height: 4px; transform: translateX(-50%) scaleX(0.75); }
+  to { height: 12px; transform: translateX(-50%) scaleX(1.12); }
+}
+
+@keyframes nova-v7-flag-sway {
+  0%, 100% { transform: rotate(-11deg); }
+  50% { transform: rotate(-6deg); }
+}
+
+@keyframes nova-v7-flag-wave {
+  from { transform: perspective(50px) rotateY(-8deg) skewY(-2deg); }
+  to { transform: perspective(50px) rotateY(16deg) skewY(3deg); }
+}
+
+@keyframes nova-v7-flag-hand {
+  0%, 100% { transform: translate(4px, -5px) rotate(7deg); }
+  50% { transform: translate(3px, -8px) rotate(2deg); }
+}
+
+@keyframes nova-v7-salute {
+  0%, 57%, 100% { transform: translateY(-2px) rotate(-12deg); }
+  61%, 79% { transform: translate(-14px, -31px) rotate(-72deg); }
+  65%, 75% { transform: translate(-12px, -33px) rotate(-67deg); }
+  83% { transform: translate(-4px, -10px) rotate(-25deg); }
+}
+
+@media (max-width: 560px) {
+  .spectra-nova,
+  .spectra-nova__launcher {
+    width: 86px !important;
+    min-width: 86px !important;
+    height: 86px !important;
+    min-height: 86px !important;
+  }
+
+  .spectra-nova__launcher .nova-avatar {
+    transform: scale(0.91);
+    transform-origin: center bottom;
+  }
+
+  .spectra-nova--dock-top .spectra-nova__panel {
+    top: 94px !important;
+  }
+
+  .spectra-nova--dock-bottom .spectra-nova__panel {
+    bottom: 94px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spectra-nova--national-day .nova-avatar__flag,
+  .spectra-nova--national-day .nova-avatar__flag-cloth,
+  .spectra-nova--national-day .nova-avatar__hand {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* SPECTRA_NOVA_V7_END */
+
+/* SPECTRA_NOVA_V7_5_COMPACT_START */
+
+.spectra-nova,
+.spectra-nova__launcher {
+  width: 76px !important;
+  min-width: 76px !important;
+  height: 76px !important;
+  min-height: 76px !important;
+}
+
+.spectra-nova__launcher .nova-avatar {
+  scale: 0.8;
+  transform-origin: center center;
+}
+
+.spectra-nova--dock-top .spectra-nova__panel {
+  top: 84px !important;
+}
+
+.spectra-nova--dock-bottom .spectra-nova__panel {
+  bottom: 84px !important;
+}
+
+@media (max-width: 560px) {
+  .spectra-nova,
+  .spectra-nova__launcher {
+    width: 70px !important;
+    min-width: 70px !important;
+    height: 70px !important;
+    min-height: 70px !important;
+  }
+
+  .spectra-nova__launcher .nova-avatar {
+    scale: 0.74;
+  }
+
+  .spectra-nova--dock-top .spectra-nova__panel {
+    top: 78px !important;
+  }
+
+  .spectra-nova--dock-bottom .spectra-nova__panel {
+    bottom: 78px !important;
+  }
+}
+
+/* SPECTRA_NOVA_V7_5_COMPACT_END */
+
+/* SPECTRA_NOVA_LEFT_DEFAULT_START */
+
+/*
+ * Default: bottom-left of the main workspace.
+ * Saved drag positions continue to override this default.
+ */
+
+.spectra-nova {
+    left: 254px;
+    right: auto;
+    bottom: 18px;
+}
+
+.spectra-nova--dock-left
+.spectra-nova__panel {
+    right: auto !important;
+    left: 0 !important;
+}
+
+.spectra-nova--dock-bottom
+.spectra-nova__panel {
+    top: auto !important;
+    bottom: 103px !important;
+}
+
+.spectra-nova__restore-tab {
+    right: auto;
+    left: 0;
+
+    border-radius:
+        0 16px 16px 0;
+
+    box-shadow:
+        5px 7px 18px rgba(0,5,20,0.42),
+        0 0 14px rgba(72,224,255,0.22);
+}
+
+.spectra-nova__restore-tab:focus,
+.spectra-nova__restore-tab:focus-visible {
+    box-shadow:
+        5px 7px 18px rgba(0,5,20,0.42),
+        0 0 18px rgba(72,224,255,0.50);
+}
+
+@media (max-width: 900px) {
+    .spectra-nova {
+        left: 16px;
+        right: auto;
+        bottom: 16px;
+    }
+}
+
+@media (max-width: 560px) {
+    .spectra-nova {
+        left: 12px;
+        right: auto;
+        bottom: 12px;
+    }
+}
+
+/* SPECTRA_NOVA_LEFT_DEFAULT_END */
+
+
+
+
+
+
+/* SPECTRA NOVA VOICE BUTTON VISIBILITY FIX */
+
+.spectra-nova__icon-button {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    min-height: 34px;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.spectra-nova__icon-button:hover {
+    transform: scale(1.05);
+}
+
+
+.spectra-nova__header-actions {
+    display: flex !important;
+    align-items: center;
+    gap: 6px;
+}
+

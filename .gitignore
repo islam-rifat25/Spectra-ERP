@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+release/
+SETUP/
+_ERP_DATA/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3

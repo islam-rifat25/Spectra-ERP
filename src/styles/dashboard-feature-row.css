@@ -1,0 +1,833 @@
+/* ============================================================
+   DASHBOARD FEATURE ROW - FINAL ALIGNMENT
+============================================================ */
+
+.spectra-dashboard-feature-row {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(300px, 0.90fr)
+        minmax(470px, 1.42fr)
+        minmax(350px, 1fr);
+
+    gap: 14px;
+
+    align-items: stretch;
+
+    margin:
+        18px 0 24px !important;
+
+    padding: 0 !important;
+}
+
+
+.spectra-dashboard-feature-welcome,
+.spectra-dashboard-feature-ayah,
+.spectra-dashboard-feature-clock {
+    position: relative;
+
+    min-width: 0;
+
+    width: 100%;
+
+    height: 242px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    align-self: stretch;
+}
+
+
+/* ============================================================
+   WELCOME CARD
+============================================================ */
+
+.spectra-dashboard-feature-welcome {
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-slot {
+    width: 100% !important;
+    height: 242px !important;
+
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-slot > * {
+    width: 100% !important;
+    height: 242px !important;
+
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Common likely welcome-card roots */
+
+.spectra-dashboard-feature-welcome
+.spectra-user-welcome-card,
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card,
+
+.spectra-dashboard-feature-welcome
+.MuiPaper-root {
+    width: 100% !important;
+    height: 242px !important;
+
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* ============================================================
+   AYAH CARD
+============================================================ */
+
+.spectra-dashboard-feature-ayah {
+    display: flex;
+    align-items: stretch;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card {
+    width: 100% !important;
+    height: 242px !important;
+
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+}
+
+
+/* ============================================================
+   CLOCK CARD
+============================================================ */
+
+.spectra-dashboard-feature-clock {
+    display: flex;
+    align-items: stretch;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-card {
+    width: 100% !important;
+    height: 242px !important;
+
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+
+    grid-template-columns:
+        minmax(136px, 42%)
+        1px
+        minmax(190px, 58%) !important;
+
+    padding:
+        19px 17px !important;
+
+    border:
+        1px solid
+        rgba(255,106,0,0.78) !important;
+
+    border-radius:
+        17px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-analog-clock {
+    width: 132px !important;
+    height: 132px !important;
+
+    flex:
+        0 0 132px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-divider {
+    height: 174px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-digital-side {
+    min-width: 0 !important;
+
+    padding-left: 15px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-live-time-value.MuiTypography-root {
+    font-size: 29px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-clock-date-row {
+    grid-template-columns:
+        17px
+        minmax(70px, 1fr)
+        auto !important;
+
+    column-gap: 5px !important;
+
+    min-height: 25px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-clock-date-label.MuiTypography-root {
+    font-size: 10px !important;
+
+    white-space: nowrap !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-clock-date-value.MuiTypography-root {
+    font-size: 10.5px !important;
+
+    white-space: nowrap !important;
+
+    word-break: keep-all !important;
+}
+
+
+/* ============================================================
+   REMOVE OLD OFFSET / SLOT RULES
+============================================================ */
+
+.spectra-dashboard-feature-row
+.spectra-dashboard-live-clock-slot {
+    margin: 0 !important;
+}
+
+
+.spectra-dashboard-feature-row > * {
+    transform: none !important;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1280px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            minmax(290px, 0.9fr)
+            minmax(430px, 1.35fr)
+            minmax(340px, 1fr);
+    }
+}
+
+
+@media (max-width: 1100px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .spectra-dashboard-feature-clock {
+        grid-column:
+            1 / -1;
+
+        max-width:
+            430px;
+    }
+}
+
+
+@media (max-width: 760px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            1fr;
+    }
+
+    .spectra-dashboard-feature-clock {
+        grid-column:
+            auto;
+
+        max-width:
+            none;
+    }
+}
+/* ============================================================
+   DASHBOARD FEATURE ROW - EQUAL GAP FINAL
+============================================================ */
+
+.spectra-dashboard-feature-row {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(318px, 0.92fr)
+        minmax(0, 1.42fr)
+        minmax(350px, 1fr) !important;
+
+    column-gap: 20px !important;
+    row-gap: 20px !important;
+
+    align-items: stretch !important;
+
+    box-sizing: border-box !important;
+
+    margin: 18px 0 24px !important;
+    padding: 0 !important;
+}
+
+
+/* Every column stays inside its own grid area */
+
+.spectra-dashboard-feature-welcome,
+.spectra-dashboard-feature-ayah,
+.spectra-dashboard-feature-clock {
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+
+    overflow: hidden;
+}
+
+
+/* Welcome card must never overflow into the gap */
+
+.spectra-dashboard-feature-welcome {
+    min-width: 318px !important;
+}
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-slot,
+.spectra-dashboard-feature-welcome
+.spectra-user-card-slot > *,
+.spectra-dashboard-feature-welcome
+.MuiPaper-root {
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Middle card */
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card {
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Clock card */
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-card {
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Prevent old transforms / offsets from eating the gaps */
+
+.spectra-dashboard-feature-row > *,
+.spectra-dashboard-feature-row > * > * {
+    transform: none !important;
+}
+
+
+/* Laptop */
+
+@media (max-width: 1180px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            minmax(318px, 1fr)
+            minmax(390px, 1.35fr) !important;
+
+        gap: 20px !important;
+    }
+
+    .spectra-dashboard-feature-clock {
+        grid-column: 1 / -1;
+
+        width: 390px !important;
+    }
+}
+
+
+/* Small screen */
+
+@media (max-width: 780px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            1fr !important;
+
+        gap: 20px !important;
+    }
+
+    .spectra-dashboard-feature-welcome {
+        min-width: 0 !important;
+    }
+
+    .spectra-dashboard-feature-clock {
+        grid-column: auto;
+
+        width: 100% !important;
+    }
+}
+
+
+/* SPECTRA DASHBOARD FEATURE ROW - LOCK START */
+
+/* ============================================================
+   FINAL LOCK
+   Welcome | Quran Ayah | Live Clock
+============================================================ */
+
+.spectra-dashboard-feature-row {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+        318px
+        minmax(0, 1fr)
+        475px !important;
+
+    column-gap: 20px !important;
+    row-gap: 20px !important;
+
+    align-items: stretch !important;
+    justify-items: stretch !important;
+
+    box-sizing: border-box !important;
+
+    margin:
+        18px 0 24px !important;
+
+    padding: 0 !important;
+}
+
+
+/* ============================================================
+   ALL THREE SLOTS
+============================================================ */
+
+.spectra-dashboard-feature-welcome,
+.spectra-dashboard-feature-ayah,
+.spectra-dashboard-feature-clock {
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    height: 242px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+
+    align-self: stretch !important;
+
+    transform: none !important;
+}
+
+
+/* ============================================================
+   WELCOME CARD
+============================================================ */
+
+.spectra-dashboard-feature-welcome {
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-slot {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-compact.MuiPaper-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* ============================================================
+   QURAN CARD
+============================================================ */
+
+.spectra-dashboard-feature-ayah {
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* ============================================================
+   LIVE CLOCK CARD
+============================================================ */
+
+.spectra-dashboard-feature-clock {
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-card {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Prevent old child offsets */
+
+.spectra-dashboard-feature-row > *,
+.spectra-dashboard-feature-row > * > * {
+    transform: none !important;
+}
+
+
+/* ============================================================
+   NORMAL DESKTOP / LAPTOP
+============================================================ */
+
+@media (max-width: 1350px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            318px
+            minmax(0, 1fr)
+            350px !important;
+
+        column-gap:
+            20px !important;
+    }
+}
+
+
+/* ============================================================
+   SMALLER SCREEN
+============================================================ */
+
+@media (max-width: 1050px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            318px
+            minmax(0, 1fr) !important;
+
+        gap:
+            20px !important;
+    }
+
+
+    .spectra-dashboard-feature-clock {
+        grid-column:
+            1 / -1;
+
+        width:
+            420px !important;
+    }
+}
+
+
+@media (max-width: 760px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            1fr !important;
+
+        gap:
+            20px !important;
+    }
+
+
+    .spectra-dashboard-feature-welcome,
+    .spectra-dashboard-feature-clock {
+        width:
+            100% !important;
+    }
+
+
+    .spectra-dashboard-feature-clock {
+        grid-column:
+            auto;
+    }
+}
+
+/* SPECTRA DASHBOARD FEATURE ROW - LOCK END */
+
+/* SPECTRA DASHBOARD AYAH FIT FIX START */
+
+/*
+   Final balance:
+   Welcome | Business Ayah | Live Clock
+
+   Keep equal 242px height.
+   Give the Ayah more horizontal room.
+*/
+
+.spectra-dashboard-feature-row {
+    grid-template-columns:
+        318px
+        minmax(0, 1fr)
+        410px !important;
+
+    column-gap: 20px !important;
+    row-gap: 20px !important;
+}
+
+
+.spectra-dashboard-feature-welcome,
+.spectra-dashboard-feature-ayah,
+.spectra-dashboard-feature-clock {
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+}
+
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-slot,
+
+.spectra-dashboard-feature-welcome
+.spectra-user-card-compact.MuiPaper-root,
+
+.spectra-dashboard-feature-ayah
+.spectra-business-ayah-card.MuiPaper-root,
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-card {
+    height: 242px !important;
+    min-height: 242px !important;
+    max-height: 242px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Compact clock without losing readability */
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-card {
+    grid-template-columns:
+        minmax(126px, 38%)
+        1px
+        minmax(190px, 62%) !important;
+
+    padding:
+        18px 16px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-analog-clock {
+    width: 122px !important;
+    height: 122px !important;
+
+    flex:
+        0 0 122px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-live-clock-divider {
+    height: 168px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-digital-side {
+    padding-left:
+        14px !important;
+}
+
+
+.spectra-dashboard-feature-clock
+.spectra-live-time-value.MuiTypography-root {
+    font-size:
+        27px !important;
+}
+
+
+/* Medium desktop */
+
+@media (max-width: 1350px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            318px
+            minmax(0, 1fr)
+            390px !important;
+    }
+
+
+    .spectra-dashboard-feature-clock
+    .spectra-analog-clock {
+        width: 116px !important;
+        height: 116px !important;
+
+        flex-basis:
+            116px !important;
+    }
+
+
+    .spectra-dashboard-feature-clock
+    .spectra-live-time-value.MuiTypography-root {
+        font-size:
+            25px !important;
+    }
+}
+
+
+/* Move clock below only when genuinely necessary */
+
+@media (max-width: 1100px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            318px
+            minmax(0, 1fr) !important;
+
+        gap:
+            20px !important;
+    }
+
+
+    .spectra-dashboard-feature-clock {
+        grid-column:
+            1 / -1;
+
+        width:
+            410px !important;
+    }
+}
+
+
+@media (max-width: 760px) {
+
+    .spectra-dashboard-feature-row {
+        grid-template-columns:
+            1fr !important;
+    }
+
+
+    .spectra-dashboard-feature-welcome,
+    .spectra-dashboard-feature-ayah,
+    .spectra-dashboard-feature-clock {
+        width:
+            100% !important;
+
+        min-width:
+            0 !important;
+    }
+
+
+    .spectra-dashboard-feature-clock {
+        grid-column:
+            auto;
+
+        width:
+            100% !important;
+    }
+}
+
+/* SPECTRA DASHBOARD AYAH FIT FIX END */
